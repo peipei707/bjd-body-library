@@ -1,14 +1,14 @@
 {
   "mode": "rule",
-  "generated_at": "2026-12-29 23:56",
-  "range": "12-23 ~ 12-29",
-  "overview": "本期收录 144 条 BJD/MJD 近期新品（含 10 款单售素体动态），深挖全球 10 个 BJD 论坛与情报源共 120 篇社区热议，监测到 13 场活跃娃社折扣/临期截单及 19 条社区预警。素体图鉴库已扩充至 177 款实测身体档案，支持脖围速配与四体并排对比。",
+  "generated_at": "2026-12-30 00:16",
+  "range": "12-24 ~ 12-30",
+  "overview": "本期收录 143 条 BJD/MJD 近期新品（含 10 款单售素体动态），深挖全球 10 个 BJD 论坛与情报源共 120 篇社区热议，监测到 10 场活跃娃社折扣/临期截单及 19 条社区预警。素体图鉴库已扩充至 177 款实测身体档案，支持脖围速配与四体并排对比。",
   "stats": {
-    "releases_total": 172,
-    "releases_week": 144,
+    "releases_total": 173,
+    "releases_week": 143,
     "bodies_total": 177,
     "forums_total": 120,
-    "events_active": 13,
+    "events_active": 10,
     "psa_count": 19
   },
   "top_brands": [
@@ -18,7 +18,7 @@
     ],
     [
       "Asleep Eidolon",
-      16
+      12
     ],
     [
       "Harmonia bloom",
@@ -29,11 +29,11 @@
       9
     ],
     [
-      "6/7 Wigs",
+      "DollZone",
       7
     ],
     [
-      "7/8 Wigs",
+      "6/7 Wigs",
       7
     ]
   ],
@@ -47,11 +47,11 @@
       16
     ],
     [
-      "三分",
-      10
+      "叔叔体",
+      9
     ],
     [
-      "叔叔体",
+      "三分",
       9
     ],
     [
@@ -114,81 +114,81 @@
   "alerts": [
     {
       "id": "d63500a5d8b7",
-      "day": "2026-12-29",
+      "day": "2026-12-30",
       "type": "closing_soon",
       "severity": "high",
       "k": "LegendDoll/161136",
       "name": "BJD Clothes [Cross Hunter] Outfit Set for 1/4 68cm 75cm Size Ball-jointed Doll",
-      "maker": "Asleep Eidolon",
+      "maker": "",
       "img": "thumbs/releases/LegendDoll/161136.webp",
-      "title": "剩 2 天截单（12-31）",
-      "detail": "Asleep Eidolon · 预订中 · 限定",
+      "title": "明天截单（12-31）",
+      "detail": "LegendDoll · 预订中 · 限定",
       "end_date": "2026-12-31",
-      "left": 2,
+      "left": 1,
       "url": "https://www.legenddoll.net/goods-161136.html",
       "src": "LegendDoll"
     },
     {
       "id": "677fcd6578cc",
-      "day": "2026-12-29",
+      "day": "2026-12-30",
       "type": "closing_soon",
       "severity": "high",
       "k": "BJDCollectasy/153489",
       "name": "iMda 2.6 – Your Choice",
       "maker": "Soom",
       "img": "thumbs/releases/BJDCollectasy/153489.webp",
-      "title": "剩 2 天截单（12-31）",
+      "title": "明天截单（12-31）",
       "detail": "Soom · 新品速报",
       "end_date": "2026-12-31",
-      "left": 2,
+      "left": 1,
       "url": "https://bjdcollectasy.com/2026/12/21/imda-2-6-your-choice-2/",
       "src": "BJDCollectasy"
     },
     {
       "id": "7ec84bfad973",
-      "day": "2026-12-29",
+      "day": "2026-12-30",
       "type": "closing_soon",
       "severity": "high",
       "k": "BJDCollectasy/153443",
       "name": "Ring Grown Adrian",
       "maker": "Ringdoll",
       "img": "thumbs/releases/BJDCollectasy/153443.webp",
-      "title": "剩 3 天截单（01-01）",
+      "title": "剩 2 天截单（01-01）",
       "detail": "Ringdoll · 12% OFF",
       "end_date": "2027-01-01",
-      "left": 3,
+      "left": 2,
       "url": "https://bjdcollectasy.com/2026/12/17/ring-grown-adrian/",
       "src": "BJDCollectasy"
     },
     {
       "id": "6c4e6f3109d1",
-      "day": "2026-12-29",
+      "day": "2026-12-30",
       "type": "closing_soon",
       "severity": "high",
       "k": "BJDCollectasy/153423",
       "name": "Legend Doll Christmas Lucky Bags",
       "maker": "",
       "img": "thumbs/releases/BJDCollectasy/153423.webp",
-      "title": "剩 3 天截单（01-01）",
+      "title": "剩 2 天截单（01-01）",
       "detail": "BJDCollectasy · 新品速报",
       "end_date": "2027-01-01",
-      "left": 3,
+      "left": 2,
       "url": "https://bjdcollectasy.com/2026/12/15/legend-doll-lucky-bags/",
       "src": "BJDCollectasy"
     },
     {
       "id": "2a766442fed1",
-      "day": "2026-12-29",
+      "day": "2026-12-30",
       "type": "closing_soon",
       "severity": "high",
       "k": "BJDCollectasy/153404",
       "name": "Ringdoll Christmas Event",
       "maker": "Ringdoll",
       "img": "thumbs/releases/BJDCollectasy/153404.webp",
-      "title": "剩 3 天截单（01-01）",
+      "title": "剩 2 天截单（01-01）",
       "detail": "Ringdoll · 娃社活动",
       "end_date": "2027-01-01",
-      "left": 3,
+      "left": 2,
       "url": "https://bjdcollectasy.com/2026/12/15/ringdoll-christmas-event-2/",
       "src": "BJDCollectasy"
     }

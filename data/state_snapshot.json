@@ -1,6 +1,12 @@
 {
-  "day": "2026-12-29",
+  "day": "2026-12-30",
   "rows": {
+    "BJDivas/92117": {
+      "price": "130",
+      "currency": "USD",
+      "status": "预订已满 · 限定",
+      "preorder_end": ""
+    },
     "LegendDoll/161136": {
       "price": "68",
       "currency": "USD",
