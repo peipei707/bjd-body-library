@@ -1,0 +1,128 @@
+name: daily
+
+on:
+  schedule:
+    # Three early-morning Beijing triggers; the first run that completes today's scrape
+    # satisfies the day and subsequent triggers exit immediately.
+    - cron: "37 18 * * *"  # 02:37 Beijing time
+    - cron: "29 20 * * *"  # 04:29 Beijing time
+    - cron: "19 22 * * *"  # 06:19 Beijing time
+  workflow_dispatch:
+    inputs:
+      skip_scrape:
+        description: "跳过 7 站新品抓取，仅重跑论坛雷达与网页构建"
+        type: boolean
+        default: false
+      force_push:
+        description: "强制推送今日 Telegram 晨报（忽略当日去重）"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - scrape.py
+      - radar.py
+      - build_site.py
+      - scripts/enrich_bodies.py
+      - page/**
+      - data/raw/**
+      - data/brands.json
+      - data/body_specs_curated.json
+      - requirements.txt
+      - .github/workflows/daily.yml
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  due:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref }}
+          sparse-checkout: data/last_run.json
+          sparse-checkout-cone-mode: false
+
+      - id: check
+        run: |
+          run=true
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ -f data/last_run.json ]; then
+            today=$(TZ=Asia/Shanghai date +%F)
+            if jq -e --arg today "$today" '
+                (.time // "" | startswith($today))
+                and ([.sources[]?.status] | length > 0 and all(. != "error"))
+              ' data/last_run.json > /dev/null; then
+              run=false
+              echo "今天（北京时间 $today）已完成抓取，跳过本次定时触发。" >> "$GITHUB_STEP_SUMMARY"
+            fi
+          fi
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+
+  update:
+    needs: due
+    if: needs.due.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref }}
+          fetch-depth: 2
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Sync body atlas specs
+        run: python scripts/enrich_bodies.py
+
+      - name: Scrape 7 global BJD/MJD release sources
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.skip_scrape) }}
+        run: python scrape.py
+
+      - name: Deep-dive BJD forums & build radar brief
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL || vars.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL || vars.LLM_MODEL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID || vars.TELEGRAM_THREAD_ID }}
+          SITE_URL: ${{ vars.SITE_URL || 'https://peipei707.github.io/bjd-body-library/' }}
+        run: |
+          args=""
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            args="--no-push"
+          fi
+          if [ "${{ github.event_name == 'workflow_dispatch' && inputs.force_push }}" = "true" ]; then
+            args="--force-push"
+          fi
+          python radar.py $args
+
+      - name: Build static archive page (root index.html for GitHub Pages)
+        run: python build_site.py
+
+      - name: Commit & publish to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -m "Daily BJD archive update $(TZ=Asia/Shanghai date +%F)"
+          git pull --rebase || { git rebase --abort; exit 1; }
+          git push

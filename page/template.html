@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>BJD 情报与素体图鉴 · BJD Archive & Body Atlas</title>
+<meta name="description" content="全球 BJD / MJD 新品日报、海外论坛深度情报监控（DollDreaming / Matériel Céleste / BJD-Club / DoA Wiki / Volks）与 140+ 素体全维度实测对比图鉴。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BJD 情报与素体图鉴">
+<meta property="og:description" content="每日追踪全球 BJD/MJD 新品发布、海外论坛爆料与娃社预警，内置脖围速配与四体并排对比台。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-title" content="BJD 图鉴">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<script>
+try {
+  var saved = localStorage.getItem("bjd-theme");
+  if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
+} catch (e) {}
+</script>
+<style>
+__APP_CSS__
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主内容</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="./" aria-label="BJD 情报与素体图鉴">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="5" fill="var(--brand)"/>
+        <circle cx="16" cy="7.5" r="2.6" fill="#fff"/>
+        <path d="M12.2 12.2h7.6l-1.3 6.2h-5z" fill="#fff" opacity=".94"/>
+        <circle cx="16" cy="11" r="1.05" fill="var(--brand)"/>
+        <circle cx="11.2" cy="13.2" r="1.15" fill="#fff" opacity=".82"/>
+        <circle cx="20.8" cy="13.2" r="1.15" fill="#fff" opacity=".82"/>
+        <path d="M13.8 19.8l-.9 6.6M18.2 19.8l.9 6.6" stroke="#fff" stroke-width="1.9" stroke-linecap="round"/>
+        <circle cx="13.3" cy="23.2" r="1.05" fill="var(--brand)"/>
+        <circle cx="18.7" cy="23.2" r="1.05" fill="var(--brand)"/>
+        <circle cx="24.5" cy="7.5" r="1.25" fill="#fff" opacity=".76"/>
+      </svg>
+      <span class="brand-text"><b>BJD 情报与素体图鉴</b><small>ARCHIVE &amp; BODY ATLAS</small></span>
+    </a>
+    <nav class="tabs" id="tabs" role="tablist" aria-label="视图"></nav>
+    <div class="top-side">
+      <p class="fresh" id="fresh"></p>
+      <button type="button" class="icon-btn" id="theme" aria-label="切换深浅色"></button>
+    </div>
+  </div>
+</header>
+
+<section class="lede wrap" aria-label="概览">
+  <div class="lede-row">
+    <div class="headline">
+      <h1 id="headline">BJD 情报与素体图鉴</h1>
+      <p id="subline"></p>
+    </div>
+    <div class="days scroll-x" id="days" role="group" aria-label="快捷导航"></div>
+  </div>
+  <div class="brief-strip" id="brief-strip" aria-label="本周 BJD 雷达快报" hidden></div>
+</section>
+
+<div id="bar-top"></div>
+<div class="bar" id="bar">
+  <div class="wrap bar-in">
+    <div class="bar-row">
+      <label class="search">
+        <span class="sr">搜索</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+        <input id="q" type="search" placeholder="搜娃社、型号、素体、脖围或论坛话题" autocomplete="off" enterkeyhint="search">
+        <kbd class="kbd" aria-hidden="true">/</kbd>
+      </label>
+      <label class="sorter" id="sorter">
+        <span class="sr">排序</span>
+        <svg class="sort-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M8 19l-3-3M8 19l3-3M16 19V5M16 5l-3 3M16 5l3 3"/></svg>
+        <select id="sort" class="select"></select>
+        <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </label>
+      <button type="button" class="btn" id="open-filters">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>
+        <span>筛选</span><b class="badge" id="filter-count" hidden></b>
+      </button>
+      <div class="seg" id="view-seg" role="group" aria-label="显示方式">
+        <button type="button" id="view-grid" aria-label="画廊" aria-pressed="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>
+        </button>
+        <button type="button" id="view-list" aria-label="规格表" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="chips scroll-x" id="chips" role="group" aria-label="分类筛选"></div>
+  </div>
+</div>
+
+<main class="wrap" id="main">
+  <div class="active" id="active" hidden></div>
+  <div id="list"></div>
+  <div class="empty" id="empty" hidden>
+    <p class="empty-title" id="empty-title"></p>
+    <p class="empty-text" id="empty-text"></p>
+    <button type="button" class="btn solid" id="reset">清除筛选</button>
+  </div>
+  <div id="sentinel" aria-hidden="true"></div>
+  <noscript><p class="empty-text">请开启 JavaScript 以浏览 BJD 情报与素体图鉴。完整数据位于仓库 data/ 目录。</p></noscript>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-bar">
+      <div class="foot-meta">
+        <b>BJD 情报与素体图鉴</b>
+        <span>每日自动追踪全球 BJD 新品、海外论坛与素体实测档案</span>
+        <span class="foot-health" id="foot-health"></span>
+      </div>
+      <div class="foot-links">
+        <a href="https://github.com/peipei707/bjd-body-library" rel="noopener">GitHub 仓库</a>
+        <a href="https://github.com/peipei707/bjd-body-library/blob/main/data/bodies.json" rel="noopener">素体数据 (JSON)</a>
+        <a href="https://github.com/peipei707/bjd-body-library/blob/main/data/releases.csv" rel="noopener">新品数据 (CSV)</a>
+      </div>
+    </div>
+
+    <details class="runs-fold" id="runs-fold">
+      <summary>数据源运行状态与论坛采集监控</summary>
+      <div class="runs-body">
+        <div class="tbl">
+          <table id="runs">
+            <thead><tr><th>新品来源</th><th>状态</th><th>当日新增</th><th>备注</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div id="forum-runs-wrap" hidden>
+          <h3 class="runs-sub">论坛深挖与情报源（严格遵守 robots.txt）</h3>
+          <div class="tbl">
+            <table id="forum-runs">
+              <thead><tr><th>论坛 / 情报源</th><th>分类</th><th>状态</th><th>收录条数</th><th>备注</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </details>
+
+    <details class="notes-fold">
+      <summary>收录原则、配头参考说明与声明</summary>
+      <div class="foot-notes">
+        <section>
+          <h2>数据来源与深挖机制</h2>
+          <ul>
+            <li><strong>新品情报</strong>：每日汇总 HPOI 娃娃人偶、Alice's Collections、LegendDoll、BJDivas、Denver Doll、BJD Collectasy 与 DollyInsider 共 7 处公开渠道，自动识别 BJD/MJD、尺寸、截单日期与价格（美元按约 7.15、日元按约 0.047 估算折合人民币）。</li>
+            <li><strong>论坛深挖</strong>：自动追踪 DollDreaming（英）、Matériel Céleste（法）、BJD-Club（俄）、Den of Angels Wiki、Volks 官博及大型代理公告，重点捕捉新品原型、素体配头、肤色树脂与娃社停运/工期预警。</li>
+            <li><strong>素体图鉴与对比台</strong>：收录日/韩/中/欧美俄 60+ 品牌实测素体档案，支持按脖围速配与最多 4 款身体 1:1 身高轮廓 + 全围度并排对比。</li>
+          </ul>
+        </section>
+        <section>
+          <h2>采集规范与免责说明</h2>
+          <ul>
+            <li>所有爬虫程序均标明身份、遵守各站 <code>robots.txt</code> 与 Crawl-delay 限速，绝不绕过登录墙或人机验证（因此如 DoA 封闭版块、小红书/微博登录态内容不作抓取）。</li>
+            <li>图片版权均归原品牌与雕塑工作室所有，本站仅作个人收藏与人体比例参考索引；收藏与对比清单仅保存在本地浏览器。</li>
+          </ul>
+        </section>
+      </div>
+    </details>
+  </div>
+</footer>
+
+<div class="compare-dock" id="compare-dock" hidden aria-live="polite"></div>
+
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-title"></dialog>
+<dialog class="sheet brief-sheet" id="brief-sheet" aria-labelledby="brief-sheet-title"></dialog>
+<dialog class="sheet compare-sheet" id="compare-sheet" aria-labelledby="compare-sheet-title"></dialog>
+<dialog class="panel" id="filters" aria-labelledby="filters-title"></dialog>
+<button type="button" class="newer" id="newer" hidden>有最新一期情报，点此刷新</button>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script id="bjd-data" type="application/json">__BJD_DATA__</script>
+<script>
+__APP_JS__
+</script>
+</body>
+</html>

@@ -1,0 +1,2290 @@
+{
+  "updated": "2026-12-29 23:56",
+  "cats": {
+    "forum": "海外论坛",
+    "official": "官方公告",
+    "media": "情报媒体",
+    "dealer": "代理快讯",
+    "wiki": "百科词条"
+  },
+  "runs": {
+    "DollDreaming": {
+      "name": "DollDreaming 论坛",
+      "cat": "forum",
+      "status": "ok",
+      "count": 30,
+      "note": "3/3 板块"
+    },
+    "MaterielCeleste": {
+      "name": "Matériel Céleste (欧)",
+      "cat": "forum",
+      "status": "ok",
+      "count": 16,
+      "note": "2/2 板块"
+    },
+    "BJDClub": {
+      "name": "BJD-Club (俄)",
+      "cat": "forum",
+      "status": "ok",
+      "count": 14,
+      "note": "2/2 板块"
+    },
+    "DoAWiki": {
+      "name": "DoA BJD Wiki",
+      "cat": "wiki",
+      "status": "ok",
+      "count": 9,
+      "note": ""
+    },
+    "VolksBlog": {
+      "name": "Volks 官博",
+      "cat": "official",
+      "status": "ok",
+      "count": 8,
+      "note": ""
+    },
+    "LegendDollNews": {
+      "name": "LegendDoll 公告/活动",
+      "cat": "dealer",
+      "status": "ok",
+      "count": 11,
+      "note": "3 活动 · 8 公告"
+    },
+    "BJDivasBlog": {
+      "name": "BJDivas 博客",
+      "cat": "dealer",
+      "status": "ok",
+      "count": 10,
+      "note": ""
+    },
+    "DenverDollBlog": {
+      "name": "Denver Doll 博客",
+      "cat": "dealer",
+      "status": "ok",
+      "count": 10,
+      "note": ""
+    },
+    "BJDCollectasy": {
+      "name": "BJD Collectasy 速报",
+      "cat": "media",
+      "status": "ok",
+      "count": 5,
+      "note": ""
+    },
+    "DollyInsider": {
+      "name": "DollyInsider 速报",
+      "cat": "media",
+      "status": "ok",
+      "count": 10,
+      "note": ""
+    }
+  },
+  "items": [
+    {
+      "id": "8b1e640ac837",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "DD 新品与展会",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Dollfie Dream Kaito 2.0",
+      "zh": "【DD 新品热议】Volks Dollfie Dream KAITO 2.0 重制版讨论",
+      "summary": "板块：DD 新品与展会 · 46 条回复讨论",
+      "replies": 46,
+      "url": "https://www.dolldreaming.com/topic/23322-dollfie-dream-kaito-20/",
+      "day": "2026-12-29",
+      "tags": [
+        "胶皮与MJD",
+        "新品爆料",
+        "展会活动"
+      ]
+    },
+    {
+      "id": "8e1b1da97e74",
+      "src": "MaterielCeleste",
+      "src_name": "Matériel Céleste 论坛",
+      "board": "娃社动态与新品",
+      "cat": "forum",
+      "lang": "FR",
+      "title": "IPLE HOUSE : Fermeture?",
+      "zh": "【圈内热议】韩系老牌写实大社 Iplehouse 传出关停/结业动向讨论",
+      "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
+      "replies": 0,
+      "url": "https://www.materielceleste.com/t61758-iple-house-fermeture",
+      "day": "2026-12-29",
+      "tags": [
+        "娃社预警"
+      ]
+    },
+    {
+      "id": "03a123d58591",
+      "src": "MaterielCeleste",
+      "src_name": "Matériel Céleste 论坛",
+      "board": "综合讨论与行业大事",
+      "cat": "forum",
+      "lang": "FR",
+      "title": "Fermeture de Den Of Angels",
+      "zh": "【论坛大事】关于国际最大 BJD 论坛 Den of Angels (DoA) 关停与转型讨论",
+      "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
+      "replies": 0,
+      "url": "https://www.materielceleste.com/t69631-fermeture-de-den-of-angels",
+      "day": "2026-12-29",
+      "tags": [
+        "娃社预警"
+      ]
+    },
+    {
+      "id": "9889623ab511",
+      "src": "BJDClub",
+      "src_name": "BJD-Club 论坛",
+      "board": "新品预售与品牌预警",
+      "cat": "forum",
+      "lang": "RU",
+      "title": "Проблемы с Dollshe",
+      "zh": "【工期预警】Dollshe 长期交付延迟与订单问题集中追踪帖",
+      "summary": "俄语/独联体 BJD 论坛 · 新品预售与品牌预警",
+      "replies": 0,
+      "url": "https://bjdclub.ru/viewtopic.php?f=8&t=133269",
+      "day": "2026-12-29",
+      "tags": [
+        "娃社预警",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "756ae2d348d7",
+      "src": "BJDClub",
+      "src_name": "BJD-Club 论坛",
+      "board": "新品预售与品牌预警",
+      "cat": "forum",
+      "lang": "RU",
+      "title": "Предзаказ на мужскую SD голову Victor от SmilesDolls",
+      "zh": "【独立作者预售】俄系独立雕塑师 SmilesDolls 三分男头 Victor 开仓",
+      "summary": "俄语/独联体 BJD 论坛 · 新品预售与品牌预警",
+      "replies": 0,
+      "url": "https://bjdclub.ru/viewtopic.php?f=8&t=135513",
+      "day": "2026-12-29",
+      "tags": [
+        "娃社预警",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "830915bb5d5b",
+      "src": "BJDClub",
+      "src_name": "BJD-Club 论坛",
+      "board": "新品预售与品牌预警",
+      "cat": "forum",
+      "lang": "RU",
+      "title": "IPLEHOUSE закрывается",
+      "zh": "【圈内热议】韩系老牌写实大社 Iplehouse 传出关停/结业动向讨论",
+      "summary": "俄语/独联体 BJD 论坛 · 新品预售与品牌预警",
+      "replies": 0,
+      "url": "https://bjdclub.ru/viewtopic.php?f=8&t=135917",
+      "day": "2026-12-29",
+      "tags": [
+        "娃社预警",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "720c7dd69db1",
+      "src": "BJDClub",
+      "src_name": "BJD-Club 论坛",
+      "board": "新品预售与品牌预警",
+      "cat": "forum",
+      "lang": "RU",
+      "title": "[Teenie Gem] Myz Teenie Gem – Полный выбор индивидуальных и",
+      "zh": "",
+      "summary": "俄语/独联体 BJD 论坛 · 新品预售与品牌预警",
+      "replies": 0,
+      "url": "https://bjdclub.ru/viewtopic.php?f=8&t=135603",
+      "day": "2026-12-29",
+      "tags": [
+        "娃社预警",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "44a2e9c2b5a5",
+      "src": "BJDClub",
+      "src_name": "BJD-Club 论坛",
+      "board": "新品预售与品牌预警",
+      "cat": "forum",
+      "lang": "RU",
+      "title": "Предзаказ на Атеков [DS Doll] размер 1/4 до 30.11.25",
+      "zh": "",
+      "summary": "俄语/独联体 BJD 论坛 · 新品预售与品牌预警",
+      "replies": 0,
+      "url": "https://bjdclub.ru/viewtopic.php?f=8&t=135563",
+      "day": "2026-12-29",
+      "tags": [
+        "娃社预警",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "c23552bea53d",
+      "src": "BJDClub",
+      "src_name": "BJD-Club 论坛",
+      "board": "新品预售与品牌预警",
+      "cat": "forum",
+      "lang": "RU",
+      "title": "Предзаказ на новую линейку Kids Line от SmilesDolls",
+      "zh": "",
+      "summary": "俄语/独联体 BJD 论坛 · 新品预售与品牌预警",
+      "replies": 0,
+      "url": "https://bjdclub.ru/viewtopic.php?f=8&t=135448",
+      "day": "2026-12-29",
+      "tags": [
+        "娃社预警",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "72d7ac2c5d36",
+      "src": "BJDClub",
+      "src_name": "BJD-Club 论坛",
+      "board": "新品预售与品牌预警",
+      "cat": "forum",
+      "lang": "RU",
+      "title": "Ringdoll Chen Yan",
+      "zh": "",
+      "summary": "俄语/独联体 BJD 论坛 · 新品预售与品牌预警",
+      "replies": 0,
+      "url": "https://bjdclub.ru/viewtopic.php?f=8&t=135054",
+      "day": "2026-12-29",
+      "tags": [
+        "娃社预警",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "5c6473e8f944",
+      "src": "LegendDollNews",
+      "src_name": "LegendDoll 官方公告",
+      "board": "厂务与物流通知",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "📢 Important Update",
+      "zh": "",
+      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
+      "replies": 0,
+      "url": "https://www.legenddoll.net/blog-10056.html",
+      "day": "2026-12-29",
+      "tags": [
+        "娃社预警"
+      ]
+    },
+    {
+      "id": "e408129297a7",
+      "src": "LegendDollNews",
+      "src_name": "LegendDoll 官方公告",
+      "board": "厂务与物流通知",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "DollZone – Arriving in Batches",
+      "zh": "【出货动态】DollZone 娃之领域分批出货进度通知",
+      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
+      "replies": 0,
+      "url": "https://www.legenddoll.net/blog-10053.html",
+      "day": "2026-12-29",
+      "tags": [
+        "娃社预警"
+      ]
+    },
+    {
+      "id": "2622b2deb239",
+      "src": "LegendDollNews",
+      "src_name": "LegendDoll 官方公告",
+      "board": "厂务与物流通知",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "Notice: Changes to Body Blushing for AsleepEidolon Dolls",
+      "zh": "【官宣通知】睡神 Asleep Eidolon 素体体妆服务政策调整公告",
+      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
+      "replies": 0,
+      "url": "https://www.legenddoll.net/news-100087.html",
+      "day": "2026-12-29",
+      "tags": [
+        "娃社预警",
+        "素体与配头",
+        "肤色与树脂"
+      ]
+    },
+    {
+      "id": "ee28ee69cf0a",
+      "src": "LegendDollNews",
+      "src_name": "LegendDoll 官方公告",
+      "board": "厂务与物流通知",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "📢 Important Update",
+      "zh": "",
+      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
+      "replies": 0,
+      "url": "https://www.legenddoll.net/news-100081.html",
+      "day": "2026-12-29",
+      "tags": [
+        "娃社预警"
+      ]
+    },
+    {
+      "id": "a15d14db68cc",
+      "src": "LegendDollNews",
+      "src_name": "LegendDoll 官方公告",
+      "board": "厂务与物流通知",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "DollZone – Arriving in Batches",
+      "zh": "【出货动态】DollZone 娃之领域分批出货进度通知",
+      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
+      "replies": 0,
+      "url": "https://www.legenddoll.net/news-100079.html",
+      "day": "2026-12-29",
+      "tags": [
+        "娃社预警"
+      ]
+    },
+    {
+      "id": "8482dd2f1e54",
+      "src": "LegendDollNews",
+      "src_name": "LegendDoll 官方公告",
+      "board": "厂务与物流通知",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "Regarding U.S. CPSC Shipping Regulations",
+      "zh": "【物流政策】美国 CPSC 玩具进口合规与跨国邮寄规则说明",
+      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
+      "replies": 0,
+      "url": "https://www.legenddoll.net/news-100060.html",
+      "day": "2026-12-29",
+      "tags": [
+        "娃社预警"
+      ]
+    },
+    {
+      "id": "9c241c8f5489",
+      "src": "LegendDollNews",
+      "src_name": "LegendDoll 官方公告",
+      "board": "厂务与物流通知",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "Our Bestselling Doll Recently",
+      "zh": "",
+      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
+      "replies": 0,
+      "url": "https://www.legenddoll.net/news-100044.html",
+      "day": "2026-12-29",
+      "tags": [
+        "娃社预警"
+      ]
+    },
+    {
+      "id": "b7f7e304cd19",
+      "src": "LegendDollNews",
+      "src_name": "LegendDoll 官方公告",
+      "board": "厂务与物流通知",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "Beijing Doll Carnival 28th (BJDP28th)",
+      "zh": "",
+      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
+      "replies": 0,
+      "url": "https://www.legenddoll.net/news-100038.html",
+      "day": "2026-12-29",
+      "tags": [
+        "娃社预警"
+      ]
+    },
+    {
+      "id": "80e2612ddbe3",
+      "src": "MaterielCeleste",
+      "src_name": "Matériel Céleste 论坛",
+      "board": "娃社动态与新品",
+      "cat": "forum",
+      "lang": "FR",
+      "title": "In Memoriam - Compagnies Fermées ou Fusionnées (Ebauche)",
+      "zh": "【娃社档案】已关停或合并的 BJD 历史品牌名录整理（欧洲社区维护）",
+      "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
+      "replies": 0,
+      "url": "https://www.materielceleste.com/t63425-in-memoriam-compagnies-fermees-ou-fusionnees-ebauche",
+      "day": "2026-12-29",
+      "tags": [
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "ca054731cb2b",
+      "src": "MaterielCeleste",
+      "src_name": "Matériel Céleste 论坛",
+      "board": "娃社动态与新品",
+      "cat": "forum",
+      "lang": "FR",
+      "title": "BAMBICRONY - Brava bambi Heart p41",
+      "zh": "",
+      "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
+      "replies": 0,
+      "url": "https://www.materielceleste.com/t3675-bambicrony-brava-bambi-heart-p41",
+      "day": "2026-12-29",
+      "tags": [
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "b90f0567cfbf",
+      "src": "MaterielCeleste",
+      "src_name": "Matériel Céleste 论坛",
+      "board": "娃社动态与新品",
+      "cat": "forum",
+      "lang": "FR",
+      "title": "MISTER MINOU - preorder Mina transparente p10",
+      "zh": "【欧洲独立社】法国独立娃社 Mister Minou 透明特肌 Mina 预售讨论",
+      "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
+      "replies": 0,
+      "url": "https://www.materielceleste.com/t66030-mister-minou-preorder-mina-transparente-p10",
+      "day": "2026-12-29",
+      "tags": [
+        "肤色与树脂",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "b8fb6974c90a",
+      "src": "MaterielCeleste",
+      "src_name": "Matériel Céleste 论坛",
+      "board": "娃社动态与新品",
+      "cat": "forum",
+      "lang": "FR",
+      "title": "ELFDOLL - Elfdoll_story & Rainmanking",
+      "zh": "",
+      "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
+      "replies": 0,
+      "url": "https://www.materielceleste.com/t27584-elfdoll-elfdoll_story-rainmanking",
+      "day": "2026-12-29",
+      "tags": [
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "1aa77957ff53",
+      "src": "MaterielCeleste",
+      "src_name": "Matériel Céleste 论坛",
+      "board": "娃社动态与新品",
+      "cat": "forum",
+      "lang": "FR",
+      "title": "DOLLSTOWN - Modula girl body p26",
+      "zh": "",
+      "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
+      "replies": 0,
+      "url": "https://www.materielceleste.com/t38253-dollstown-modula-girl-body-p26",
+      "day": "2026-12-29",
+      "tags": [
+        "素体与配头"
+      ]
+    },
+    {
+      "id": "548abfd71f59",
+      "src": "MaterielCeleste",
+      "src_name": "Matériel Céleste 论坛",
+      "board": "娃社动态与新品",
+      "cat": "forum",
+      "lang": "FR",
+      "title": "DO DOLLS DREAM - Preorder",
+      "zh": "",
+      "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
+      "replies": 0,
+      "url": "https://www.materielceleste.com/t68183-do-dolls-dream-preorder",
+      "day": "2026-12-29",
+      "tags": [
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "66e96c120f1c",
+      "src": "MaterielCeleste",
+      "src_name": "Matériel Céleste 论坛",
+      "board": "娃社动态与新品",
+      "cat": "forum",
+      "lang": "FR",
+      "title": "LA LEGENDE DE TEMPS - preorder Seraphiel & Mattie p22",
+      "zh": "",
+      "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
+      "replies": 0,
+      "url": "https://www.materielceleste.com/t29736-la-legende-de-temps-preorder-seraphiel-mattie-p22",
+      "day": "2026-12-29",
+      "tags": [
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "02b933eb7c43",
+      "src": "MaterielCeleste",
+      "src_name": "Matériel Céleste 论坛",
+      "board": "综合讨论与行业大事",
+      "cat": "forum",
+      "lang": "FR",
+      "title": "[Identification BJD] Quel est ce modèle?",
+      "zh": "",
+      "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
+      "replies": 0,
+      "url": "https://www.materielceleste.com/t58873-identification-bjd-quel-est-ce-modele",
+      "day": "2026-12-29",
+      "tags": [
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "73a748fad5ac",
+      "src": "MaterielCeleste",
+      "src_name": "Matériel Céleste 论坛",
+      "board": "综合讨论与行业大事",
+      "cat": "forum",
+      "lang": "FR",
+      "title": "Liste alphabétique des noms de BJD",
+      "zh": "",
+      "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
+      "replies": 0,
+      "url": "https://www.materielceleste.com/t32017-liste-alphabetique-des-noms-de-bjd",
+      "day": "2026-12-29",
+      "tags": [
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "8b0696e454a4",
+      "src": "MaterielCeleste",
+      "src_name": "Matériel Céleste 论坛",
+      "board": "综合讨论与行业大事",
+      "cat": "forum",
+      "lang": "FR",
+      "title": "[Spéculation - Estimation] Les cotes du marché",
+      "zh": "【二级市场】BJD 二手行情估值与溢价现象深度讨论",
+      "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
+      "replies": 0,
+      "url": "https://www.materielceleste.com/t65247-speculation-estimation-les-cotes-du-marche",
+      "day": "2026-12-29",
+      "tags": [
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "4ac6d5eae86d",
+      "src": "MaterielCeleste",
+      "src_name": "Matériel Céleste 论坛",
+      "board": "综合讨论与行业大事",
+      "cat": "forum",
+      "lang": "FR",
+      "title": "Combien avez-vous de BJD? (version 2026)",
+      "zh": "",
+      "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
+      "replies": 0,
+      "url": "https://www.materielceleste.com/t69576-combien-avez-vous-de-bjd-version-2026",
+      "day": "2026-12-29",
+      "tags": [
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "3dd47ae2d5ba",
+      "src": "MaterielCeleste",
+      "src_name": "Matériel Céleste 论坛",
+      "board": "综合讨论与行业大事",
+      "cat": "forum",
+      "lang": "FR",
+      "title": "D'où vient le nom de votre BJD ?",
+      "zh": "",
+      "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
+      "replies": 0,
+      "url": "https://www.materielceleste.com/t1192-d-ou-vient-le-nom-de-votre-bjd",
+      "day": "2026-12-29",
+      "tags": [
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "f4183bad5ced",
+      "src": "MaterielCeleste",
+      "src_name": "Matériel Céleste 论坛",
+      "board": "综合讨论与行业大事",
+      "cat": "forum",
+      "lang": "FR",
+      "title": "Une BJD faite en Impression 3D ?",
+      "zh": "",
+      "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
+      "replies": 0,
+      "url": "https://www.materielceleste.com/t69473-une-bjd-faite-en-impression-3d",
+      "day": "2026-12-29",
+      "tags": [
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "7c02fa07e69b",
+      "src": "MaterielCeleste",
+      "src_name": "Matériel Céleste 论坛",
+      "board": "综合讨论与行业大事",
+      "cat": "forum",
+      "lang": "FR",
+      "title": "Diversité dans votre collection ?",
+      "zh": "",
+      "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
+      "replies": 0,
+      "url": "https://www.materielceleste.com/t69638-diversite-dans-votre-collection",
+      "day": "2026-12-29",
+      "tags": [
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "1ee12ef8e24f",
+      "src": "BJDClub",
+      "src_name": "BJD-Club 论坛",
+      "board": "Dollscar 国际娃展",
+      "cat": "forum",
+      "lang": "RU",
+      "title": "XIX Dollscar • 19 июня 2027",
+      "zh": "",
+      "summary": "俄语/独联体 BJD 论坛 · Dollscar 国际娃展",
+      "replies": 0,
+      "url": "https://bjdclub.ru/viewtopic.php?f=127&t=135926",
+      "day": "2026-12-29",
+      "tags": [
+        "展会活动"
+      ]
+    },
+    {
+      "id": "75b3c3a311b1",
+      "src": "BJDClub",
+      "src_name": "BJD-Club 论坛",
+      "board": "Dollscar 国际娃展",
+      "cat": "forum",
+      "lang": "RU",
+      "title": "Dollscar 2026 • 20 июня 2026",
+      "zh": "【国际娃展】莫斯科大型 BJD 展会 Dollscar 参展与日程情报",
+      "summary": "俄语/独联体 BJD 论坛 · Dollscar 国际娃展",
+      "replies": 0,
+      "url": "https://bjdclub.ru/viewtopic.php?f=127&t=135591",
+      "day": "2026-12-29",
+      "tags": [
+        "展会活动"
+      ]
+    },
+    {
+      "id": "99441f50eafc",
+      "src": "BJDClub",
+      "src_name": "BJD-Club 论坛",
+      "board": "Dollscar 国际娃展",
+      "cat": "forum",
+      "lang": "RU",
+      "title": "★ Творческая зона: как регистрироваться и купить билет ★",
+      "zh": "",
+      "summary": "俄语/独联体 BJD 论坛 · Dollscar 国际娃展",
+      "replies": 0,
+      "url": "https://bjdclub.ru/viewtopic.php?f=127&t=133314",
+      "day": "2026-12-29",
+      "tags": [
+        "展会活动"
+      ]
+    },
+    {
+      "id": "78cd1525ab91",
+      "src": "BJDClub",
+      "src_name": "BJD-Club 论坛",
+      "board": "Dollscar 国际娃展",
+      "cat": "forum",
+      "lang": "RU",
+      "title": "Dollscar 2027 – Сбор фан-стендов",
+      "zh": "【国际娃展】莫斯科大型 BJD 展会 Dollscar 参展与日程情报",
+      "summary": "俄语/独联体 BJD 论坛 · Dollscar 国际娃展",
+      "replies": 0,
+      "url": "https://bjdclub.ru/viewtopic.php?f=127&t=135927",
+      "day": "2026-12-29",
+      "tags": [
+        "展会活动"
+      ]
+    },
+    {
+      "id": "63af65a96a82",
+      "src": "BJDClub",
+      "src_name": "BJD-Club 论坛",
+      "board": "Dollscar 国际娃展",
+      "cat": "forum",
+      "lang": "RU",
+      "title": "Отзывы и отчеты о Dollscar 2024",
+      "zh": "",
+      "summary": "俄语/独联体 BJD 论坛 · Dollscar 国际娃展",
+      "replies": 0,
+      "url": "https://bjdclub.ru/viewtopic.php?f=127&t=134215",
+      "day": "2026-12-29",
+      "tags": [
+        "展会活动"
+      ]
+    },
+    {
+      "id": "be82e23bb359",
+      "src": "BJDClub",
+      "src_name": "BJD-Club 论坛",
+      "board": "Dollscar 国际娃展",
+      "cat": "forum",
+      "lang": "RU",
+      "title": "Афтепати Доллскара-2026 — 21 июня",
+      "zh": "",
+      "summary": "俄语/独联体 BJD 论坛 · Dollscar 国际娃展",
+      "replies": 0,
+      "url": "https://bjdclub.ru/viewtopic.php?f=127&t=135767",
+      "day": "2026-12-29",
+      "tags": [
+        "展会活动"
+      ]
+    },
+    {
+      "id": "98aaaceb8a65",
+      "src": "BJDClub",
+      "src_name": "BJD-Club 论坛",
+      "board": "Dollscar 国际娃展",
+      "cat": "forum",
+      "lang": "RU",
+      "title": "Dollscar 2025 • 21 июня 2025",
+      "zh": "",
+      "summary": "俄语/独联体 BJD 论坛 · Dollscar 国际娃展",
+      "replies": 0,
+      "url": "https://bjdclub.ru/viewtopic.php?f=127&t=134675",
+      "day": "2026-12-29",
+      "tags": [
+        "展会活动"
+      ]
+    },
+    {
+      "id": "e3908991b152",
+      "src": "VolksBlog",
+      "src_name": "Volks Dollfie 官博",
+      "board": "Super Dollfie / DD",
+      "cat": "official",
+      "lang": "JA",
+      "title": "商品情報 (SD) 現在お迎え（購入）いただけるドルフィーのご紹介♪ 2026.12.29 READ MORE",
+      "zh": "",
+      "summary": "Volks 官方 Dollfie 博客动态（SD/DD新品、Dolpa展会、天使之里限定）",
+      "replies": 0,
+      "url": "https://dollfie.volks.co.jp/blog/2026/12/29/010575.html",
+      "day": "2026-12-29",
+      "img": "https://dollfie.volks.co.jp/blog/assets_c/2026/12/fuku1229_1-thumb-600xauto-183929.jpg",
+      "thumb": "thumbs/forums/e3908991b152.webp",
+      "tags": [
+        "胶皮与MJD"
+      ]
+    },
+    {
+      "id": "ea83d1ef8cd9",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "DD 新品与展会",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Dollfie Dream Sister Maomao!",
+      "zh": "【DD 新品热议】Volks DDS《药屋少女的呢喃》猫猫 发售讨论",
+      "summary": "板块：DD 新品与展会 · 27 条回复讨论",
+      "replies": 27,
+      "url": "https://www.dolldreaming.com/topic/23496-dollfie-dream-sister-maomao/",
+      "day": "2026-12-28",
+      "tags": [
+        "胶皮与MJD",
+        "新品爆料",
+        "展会活动"
+      ]
+    },
+    {
+      "id": "243be8681947",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "Imomo / TinyFox / 其他胶皮",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Dollymate~PUYOODOLL ♥Misuzu Hataya♥",
+      "zh": "【MJD 新品讨论】Puyoodoll Dollymate 联名系列《学园偶像大师》秦谷美铃",
+      "summary": "板块：Imomo / TinyFox / 其他胶皮 · 0 条回复讨论",
+      "replies": 0,
+      "url": "https://www.dolldreaming.com/topic/23555-dollymate~puyoodoll-%E2%99%A5misuzu-hataya%E2%99%A5/",
+      "day": "2026-12-28",
+      "tags": [
+        "胶皮与MJD",
+        "素体与配头"
+      ]
+    },
+    {
+      "id": "5ff5341109bd",
+      "src": "VolksBlog",
+      "src_name": "Volks Dollfie 官博",
+      "board": "Super Dollfie / DD",
+      "cat": "official",
+      "lang": "JA",
+      "title": "天使の窓 まだまだ受付中♪SDフルチョイスシステム25周年記念特別企画💐 2026.12.28 READ MORE",
+      "zh": "",
+      "summary": "Volks 官方 Dollfie 博客动态（SD/DD新品、Dolpa展会、天使之里限定）",
+      "replies": 0,
+      "url": "https://dollfie.volks.co.jp/blog/2026/12/28/010555.html",
+      "day": "2026-12-28",
+      "img": "https://dollfie.volks.co.jp/blog/assets_c/2026/12/H_260919_fcs25th-thumb-600xauto-183421.jpg",
+      "thumb": "thumbs/forums/5ff5341109bd.webp",
+      "tags": [
+        "胶皮与MJD"
+      ]
+    },
+    {
+      "id": "481fd1576bb1",
+      "src": "DenverDollBlog",
+      "src_name": "Denver Doll 博客",
+      "board": "代理快讯",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "Cocoriang Ornament Niya!",
+      "zh": "",
+      "summary": "New for Christmas 2026: Cocoriang Ornament Niya! Meet the darling new Cocoriang Ornament Niya Full Set, a sweet pale green fox created to commemorate Christmas…",
+      "replies": 0,
+      "url": "https://www.denverdoll.com/cocoriang-ornament-niya/",
+      "day": "2026-12-28",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "展会活动",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "de65dcb3d423",
+      "src": "DollyInsider",
+      "src_name": "DollyInsider 速报",
+      "board": "情报媒体",
+      "cat": "media",
+      "lang": "EN",
+      "title": "Persona 3 Reload’s Protagonist Joins the Nendoroid Doll Series",
+      "zh": "",
+      "summary": "Key DetailsDoll: P3R Protagonist: School Uniform Ver.Series: Persona 3 ReloadPre-Orders: December 24, 2026 – February 10, 2027Arriving: August 2027Where to […]",
+      "replies": 0,
+      "url": "https://www.dollyinsider.com/persona-3-reload-protagonist-nendoroid-doll/",
+      "day": "2026-12-28",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "胶皮与MJD",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "23efc54484ce",
+      "src": "BJDCollectasy",
+      "src_name": "BJD Collectasy 速报",
+      "board": "情报媒体",
+      "cat": "media",
+      "lang": "EN",
+      "title": "SartoriaJ The Art of Chess",
+      "zh": "",
+      "summary": "Complete collection available until January 3rd, discounts on multiple doll purchases... Read more",
+      "replies": 0,
+      "url": "https://bjdcollectasy.com/2026/12/25/sartoriaj-the-art-of-chess/",
+      "day": "2026-12-26",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "71a87c50e80b",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "Imomo / TinyFox / 其他胶皮",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Imomodoll Discussion Thread!",
+      "zh": "【超热长帖】Imomo Doll 软胶素体综合讨论（配头/娃衣/染色/新体）",
+      "summary": "板块：Imomo / TinyFox / 其他胶皮 · 677 条回复讨论",
+      "replies": 677,
+      "url": "https://www.dolldreaming.com/topic/21007-imomodoll-discussion-thread/",
+      "day": "2026-12-25",
+      "tags": [
+        "胶皮与MJD",
+        "素体与配头"
+      ]
+    },
+    {
+      "id": "6420d20cceeb",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "Imomo / TinyFox / 其他胶皮",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "what would your dolls' 'dere' type be?",
+      "zh": "",
+      "summary": "板块：Imomo / TinyFox / 其他胶皮 · 11 条回复讨论",
+      "replies": 11,
+      "url": "https://www.dolldreaming.com/topic/23416-what-would-your-dolls-dere-type-be/",
+      "day": "2026-12-25",
+      "tags": [
+        "胶皮与MJD",
+        "素体与配头"
+      ]
+    },
+    {
+      "id": "619fabe7f255",
+      "src": "VolksBlog",
+      "src_name": "Volks Dollfie 官博",
+      "board": "Super Dollfie / DD",
+      "cat": "official",
+      "lang": "JA",
+      "title": "【想いでの街、原宿】メイクアップアーティスト来店イベント開催のご案内 READ MORE",
+      "zh": "",
+      "summary": "Volks 官方 Dollfie 博客动态（SD/DD新品、Dolpa展会、天使之里限定）",
+      "replies": 0,
+      "url": "https://dollfie.volks.co.jp/blog/2026/12/25/010602.html",
+      "day": "2026-12-25",
+      "img": "https://dollfie.volks.co.jp/blog/assets_c/2026/12/kaj_1225_01-thumb-460x460-184014.jpg",
+      "thumb": "thumbs/forums/619fabe7f255.webp",
+      "tags": [
+        "胶皮与MJD"
+      ]
+    },
+    {
+      "id": "3cd1cd965550",
+      "src": "BJDCollectasy",
+      "src_name": "BJD Collectasy 速报",
+      "board": "情报媒体",
+      "cat": "media",
+      "lang": "EN",
+      "title": "Huajing Qing He",
+      "zh": "",
+      "summary": "1/4 girl, 2 optional face-ups, discount event... Read more",
+      "replies": 0,
+      "url": "https://bjdcollectasy.com/2026/12/24/huajing-qing-he/",
+      "day": "2026-12-25",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "展会活动"
+      ]
+    },
+    {
+      "id": "128a344e9577",
+      "src": "BJDivasBlog",
+      "src_name": "BJDivas 博客",
+      "board": "代理快讯",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "[Dream Valley] The Shadow Tailor – Sever Limited Ordering Period",
+      "zh": "",
+      "summary": "Fullset ordering period final date: January 11, 2027Nude doll ordering period final date: February 16, 2027 Dream Valley’s newest release is Sever, a 1/4 scale…",
+      "replies": 0,
+      "url": "https://bjdivas.com/dream-valley-the-shadow-tailor-sever-limited-ordering-period/",
+      "day": "2026-12-24",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "fd3f198d47dd",
+      "src": "BJDCollectasy",
+      "src_name": "BJD Collectasy 速报",
+      "board": "情报媒体",
+      "cat": "media",
+      "lang": "EN",
+      "title": "Ringdoll Wu Zetian",
+      "zh": "",
+      "summary": "New Grown line female, basic with optional face-up, full-set, discount & gift event... Read more",
+      "replies": 0,
+      "url": "https://bjdcollectasy.com/2026/12/24/ringdoll-wu-zetian/",
+      "day": "2026-12-24",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "展会活动"
+      ]
+    },
+    {
+      "id": "468a7f28e0ae",
+      "src": "BJDCollectasy",
+      "src_name": "BJD Collectasy 速报",
+      "board": "情报媒体",
+      "cat": "media",
+      "lang": "EN",
+      "title": "Migidoll WooYeon",
+      "zh": "",
+      "summary": "New Grace line girl, gifts event, all Grace dolls open for pre-order Read more",
+      "replies": 0,
+      "url": "https://bjdcollectasy.com/2026/12/23/migidoll-wooyeon/",
+      "day": "2026-12-24",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "展会活动",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "0cf2716cfaef",
+      "src": "BJDCollectasy",
+      "src_name": "BJD Collectasy 速报",
+      "board": "情报媒体",
+      "cat": "media",
+      "lang": "EN",
+      "title": "Huajing Winter Event",
+      "zh": "",
+      "summary": "Short discount event on dolls & most bodies... Read more",
+      "replies": 0,
+      "url": "https://bjdcollectasy.com/2026/12/23/huajing-winter-event/",
+      "day": "2026-12-23",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "素体与配头",
+        "展会活动"
+      ]
+    },
+    {
+      "id": "5efe4cacfe77",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "树脂 BJD 讨论区",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Anime BJDs",
+      "zh": "【深度专题】二次元动漫风树脂 BJD 与软胶娃长青综合讨论帖",
+      "summary": "板块：树脂 BJD 讨论区 · 95 条回复讨论",
+      "replies": 95,
+      "url": "https://www.dolldreaming.com/topic/16883-anime-bjds/",
+      "day": "2026-12-21",
+      "tags": [
+        "素体与配头",
+        "肤色与树脂"
+      ]
+    },
+    {
+      "id": "9822ba42c1c4",
+      "src": "DenverDollBlog",
+      "src_name": "Denver Doll 博客",
+      "board": "代理快讯",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "NEW from Dollzone!",
+      "zh": "",
+      "summary": "Introducing DollZone’s Amazing New B75-001 2.0 Male Body! DollZone has taken its popular male body to the next level! The amazing new B75-001 Version 2.0 is be…",
+      "replies": 0,
+      "url": "https://www.denverdoll.com/new-from-dollzone/",
+      "day": "2026-12-20",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "素体与配头",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "f6e09995a065",
+      "src": "DenverDollBlog",
+      "src_name": "Denver Doll 博客",
+      "board": "代理快讯",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "Tianba Art Eyes – IN STOCK NOW!",
+      "zh": "",
+      "summary": "Beautiful Tianba Art Resin Eyes – In Stock Now! The unbelievably beautiful Tianba Art Resin Eyes have arrived and are ready to ship! Each pair is individually…",
+      "replies": 0,
+      "url": "https://www.denverdoll.com/tianba-art-eyes-in-stock-now/",
+      "day": "2026-12-20",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "肤色与树脂"
+      ]
+    },
+    {
+      "id": "47fe8e333979",
+      "src": "DollyInsider",
+      "src_name": "DollyInsider 速报",
+      "board": "情报媒体",
+      "cat": "media",
+      "lang": "EN",
+      "title": "Lil’ Fairy Erunoe Returns with a New Look – Azone International",
+      "zh": "",
+      "summary": "Key DetailsDoll: Erunoe: Little HelperSeries: Lil’ FairyPre-Orders: January 8, 2027Arriving: September 2027Where to Buy: Azone International and participating…",
+      "replies": 0,
+      "url": "https://www.dollyinsider.com/lil-fairy-erunoe-returns-azone/",
+      "day": "2026-12-20",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "胶皮与MJD",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "0f1a6e318c06",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "DD 新品与展会",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Dollfie Dream Megurine Luka 2.0 & MEIKO 2.0",
+      "zh": "【DD 新品热议】Volks DD 巡音流歌 2.0 & MEIKO 2.0 发布讨论",
+      "summary": "板块：DD 新品与展会 · 56 条回复讨论",
+      "replies": 56,
+      "url": "https://www.dolldreaming.com/topic/22696-dollfie-dream-megurine-luka-20-meiko-20/",
+      "day": "2026-12-19",
+      "tags": [
+        "胶皮与MJD",
+        "新品爆料",
+        "展会活动"
+      ]
+    },
+    {
+      "id": "152bc0c5fa16",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "Imomo / TinyFox / 其他胶皮",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Finally got my brown Elle! 🥰 (Stain issues & Wig size questions...)",
+      "zh": "",
+      "summary": "板块：Imomo / TinyFox / 其他胶皮 · 13 条回复讨论",
+      "replies": 13,
+      "url": "https://www.dolldreaming.com/topic/23530-finally-got-my-brown-elle-%F0%9F%A5%B0-stain-issues-wig-size-questions/",
+      "day": "2026-12-19",
+      "tags": [
+        "胶皮与MJD",
+        "素体与配头",
+        "肤色与树脂"
+      ]
+    },
+    {
+      "id": "e052d84213fd",
+      "src": "DenverDollBlog",
+      "src_name": "Denver Doll 博客",
+      "board": "代理快讯",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "Dollzone 73/75cm Jie Cuo Mermaid!",
+      "zh": "",
+      "summary": "PREORDER 73 or 75cm “Jie Cuo” (ends Jan. 5 2027) INTRODUCING JIE CUO – A WONDERFUL NEW 73/75CM MERMAID DOLL FROM DOLLZONE! DollZone has outdone themselves with…",
+      "replies": 0,
+      "url": "https://www.denverdoll.com/dollzone-73-75cm-jie-cuo-mermaid/",
+      "day": "2026-12-17",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "7410649c09ce",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "DD 新品与展会",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "DDH-34/Karin",
+      "zh": "",
+      "summary": "板块：DD 新品与展会 · 29 条回复讨论",
+      "replies": 29,
+      "url": "https://www.dolldreaming.com/topic/23397-ddh-34karin/",
+      "day": "2026-12-16",
+      "tags": [
+        "胶皮与MJD",
+        "新品爆料",
+        "展会活动"
+      ]
+    },
+    {
+      "id": "c349814b328d",
+      "src": "BJDivasBlog",
+      "src_name": "BJDivas 博客",
+      "board": "代理快讯",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "[Kumukuku Doll] Shanon & Naru (caramel brown) Limited Ordering Period",
+      "zh": "",
+      "summary": "Ordering period final date: December 20, 2026 Kumukuku Doll is celebrating Christmas with an adorably festive release! The little deer Shanon and Naru are avai…",
+      "replies": 0,
+      "url": "https://bjdivas.com/kumukuku-doll-shanon-naru-caramel-brown-limited-ordering-period/",
+      "day": "2026-12-13",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "展会活动",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "309cf2c157b8",
+      "src": "DollyInsider",
+      "src_name": "DollyInsider 速报",
+      "board": "情报媒体",
+      "cat": "media",
+      "lang": "EN",
+      "title": "Neo Blythe Una Fresh Bloom Release Details",
+      "zh": "",
+      "summary": "Key DetailsDoll: Una Fresh BloomSeries: Neo BlytheArriving: January 2027Where to Buy: Blythe TOPSHOP Stores Una and Dot are back! The […]",
+      "replies": 0,
+      "url": "https://www.dollyinsider.com/neo-blythe-una-fresh-bloom-release-details/",
+      "day": "2026-12-13",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "胶皮与MJD",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "51e72fd7ee89",
+      "src": "BJDivasBlog",
+      "src_name": "BJDivas 博客",
+      "board": "代理快讯",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "[Ringdoll] Alice 99 2.0 Release Event, Time-Limited Fullsets",
+      "zh": "",
+      "summary": "Release event final date: December 30, 2026Fullset final ordering date: March 30, 2027 Ringdoll is taking us back to Wonderland with a new interpretation of th…",
+      "replies": 0,
+      "url": "https://bjdivas.com/ringdoll-alice-99-2-0-release-event-time-limited-fullsets/",
+      "day": "2026-12-12",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "展会活动",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "a7ac731ee219",
+      "src": "DenverDollBlog",
+      "src_name": "Denver Doll 博客",
+      "board": "代理快讯",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "DreamValley “The Shadow Tailor” Sever!",
+      "zh": "",
+      "summary": "Introducing Dream Valley’s 2026 The Shadow Tailor – Sever! Dream Valley is at it again with another wonderfully quirky creation! Meet Sever, a unique new doll…",
+      "replies": 0,
+      "url": "https://www.denverdoll.com/dreamvalley-the-shadow-tailor-sever/",
+      "day": "2026-12-12",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "展会活动"
+      ]
+    },
+    {
+      "id": "e8612e23436d",
+      "src": "DenverDollBlog",
+      "src_name": "Denver Doll 博客",
+      "board": "代理快讯",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "Luts Winter Event!",
+      "zh": "",
+      "summary": "Luts Winter Event Is Happening Now! The Luts Winter Event is officially underway, and there are several exciting ways to take advantage of this special event!…",
+      "replies": 0,
+      "url": "https://www.denverdoll.com/luts-winter-event/",
+      "day": "2026-12-11",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "展会活动"
+      ]
+    },
+    {
+      "id": "59c5fafee650",
+      "src": "DenverDollBlog",
+      "src_name": "Denver Doll 博客",
+      "board": "代理快讯",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "LatiDoll Moonlit Alchemist Event!",
+      "zh": "",
+      "summary": "Moonlit Alchemist Series — Limited Edition Introducing Moonlit Alchemist, a beautiful limited-edition series featuring the NEW Lizzie sculpt in Misty Lavender…",
+      "replies": 0,
+      "url": "https://www.denverdoll.com/latidoll-moonlit-alchemist-event/",
+      "day": "2026-12-10",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "素体与配头",
+        "展会活动",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "b735c01177ac",
+      "src": "DollyInsider",
+      "src_name": "DollyInsider 速报",
+      "board": "情报媒体",
+      "cat": "media",
+      "lang": "EN",
+      "title": "Essential Tools and Supplies for Miniature Paper Crafts",
+      "zh": "",
+      "summary": "Making miniature paper crafts is a fun way to create little extras for your dolls. From shopping bags and gift […]",
+      "replies": 0,
+      "url": "https://www.dollyinsider.com/miniature-paper-craft-tools-supplies/",
+      "day": "2026-12-10",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "19a899db4986",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "DD 新品与展会",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "No more DHL for shipping to anywhere else than the USA",
+      "zh": "【物流预警】部分日系/海外渠道停用 DHL 国际直邮讨论",
+      "summary": "板块：DD 新品与展会 · 6 条回复讨论",
+      "replies": 6,
+      "url": "https://www.dolldreaming.com/topic/23449-no-more-dhl-for-shipping-to-anywhere-else-than-the-usa/",
+      "day": "2026-12-08",
+      "tags": [
+        "胶皮与MJD",
+        "新品爆料",
+        "娃社预警"
+      ]
+    },
+    {
+      "id": "7723d36260b6",
+      "src": "VolksBlog",
+      "src_name": "Volks Dollfie 官博",
+      "board": "Super Dollfie / DD",
+      "cat": "official",
+      "lang": "JA",
+      "title": "【ドルパ56】DD KAITO2.0のご紹介♪ READ MORE",
+      "zh": "",
+      "summary": "Volks 官方 Dollfie 博客动态（SD/DD新品、Dolpa展会、天使之里限定）",
+      "replies": 0,
+      "url": "https://dollfie.volks.co.jp/blog/2026/12/08/010520.html",
+      "day": "2026-12-08",
+      "img": "https://dollfie.volks.co.jp/blog/assets_c/2026/12/Sig_1208_06-thumb-600xauto-182659.jpg",
+      "thumb": "thumbs/forums/7723d36260b6.webp",
+      "tags": [
+        "胶皮与MJD",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "0e516cd9edf2",
+      "src": "DollyInsider",
+      "src_name": "DollyInsider 速报",
+      "board": "情报媒体",
+      "cat": "media",
+      "lang": "EN",
+      "title": "Behind the Pattern: Sweet Surprise Gable Box for Dolls",
+      "zh": "",
+      "summary": "The Sweet Surprise Gable Box started with my sister and her love of cookies. When my sister buys cookies, she […]",
+      "replies": 0,
+      "url": "https://www.dollyinsider.com/behind-the-pattern-sweet-surprise-gable-box-for-dolls/",
+      "day": "2026-12-08",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "9c7639f78776",
+      "src": "DollyInsider",
+      "src_name": "DollyInsider 速报",
+      "board": "情报媒体",
+      "cat": "media",
+      "lang": "EN",
+      "title": "Azone’s Wakaba Returns in Two Lovely Leaf II Ver.",
+      "zh": "",
+      "summary": "Key DetailsDoll: Wakaba Lovely Leaf II and Wakaba Lovely Leaf II, Osaka 18th Anniversary ver.Series: EX-Cute FamilyPre-Orders: December 8, 2026 […]",
+      "replies": 0,
+      "url": "https://www.dollyinsider.com/wakaba-lovely-leaf-ii-azone/",
+      "day": "2026-12-05",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "胶皮与MJD",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "5221800991d1",
+      "src": "DenverDollBlog",
+      "src_name": "Denver Doll 博客",
+      "board": "代理快讯",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "NEW!! Blue Fairy PREORDER OPEN",
+      "zh": "",
+      "summary": "Welcome Blue Fairy to the DDE Family! We are so excited to announce that Blue Fairy is joining the Denver Doll Emporium family! We couldn’t be happier to add t…",
+      "replies": 0,
+      "url": "https://www.denverdoll.com/new-blue-fairy-preorder-open/",
+      "day": "2026-12-04",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "72c0ee9f9789",
+      "src": "DenverDollBlog",
+      "src_name": "Denver Doll 博客",
+      "board": "代理快讯",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "NEW from MiloDoll!",
+      "zh": "",
+      "summary": "Three Adorable New 1/4 Dolls from Milo Doll! We have three new cuties from Milo Doll, and they are absolutely to die for! Their super-cute anime-inspired look…",
+      "replies": 0,
+      "url": "https://www.denverdoll.com/new-from-milodoll/",
+      "day": "2026-12-04",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "da8bd7a59472",
+      "src": "DenverDollBlog",
+      "src_name": "Denver Doll 博客",
+      "board": "代理快讯",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "NEW from Pandolla Box…..",
+      "zh": "",
+      "summary": "Just in Time for the Holidays! Meet Pearl from Pandolla Box! A brand-new 1/4 doll has arrived, and she’s full of personality! Introducing Pearl, the newest dar…",
+      "replies": 0,
+      "url": "https://www.denverdoll.com/new-from-pandolla-box/",
+      "day": "2026-12-04",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "展会活动"
+      ]
+    },
+    {
+      "id": "734252cb0588",
+      "src": "DollyInsider",
+      "src_name": "DollyInsider 速报",
+      "board": "情报媒体",
+      "cat": "media",
+      "lang": "EN",
+      "title": "Harmonia bloom Emilia & Noah Celebrate Saint Lucia’s Day",
+      "zh": "",
+      "summary": "Key DetailsDoll: Emilia and NoahSeries: Harmonia bloomArriving: September 2027Where to Buy: Good Smile’s official stores and participating partner shops Good […",
+      "replies": 0,
+      "url": "https://www.dollyinsider.com/harmonia-bloom-emilia-noah-saint-lucias-day/",
+      "day": "2026-12-04",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "胶皮与MJD"
+      ]
+    },
+    {
+      "id": "b6c779f8a2cc",
+      "src": "BJDivasBlog",
+      "src_name": "BJDivas 博客",
+      "board": "代理快讯",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "[DollZone] Jie Cuo Release Event + Limited Ordering Period",
+      "zh": "",
+      "summary": "Event final date: January 5, 2027 DollZone has unveiled an unapologetically enormous merman: Jie Cuo! While his human proportions are scaled to those of a 73 c…",
+      "replies": 0,
+      "url": "https://bjdivas.com/dollzone-jie-cuo-release-event-limited-ordering-period/",
+      "day": "2026-12-03",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "素体与配头",
+        "展会活动",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "02fe7130ff96",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "Imomo / TinyFox / 其他胶皮",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Corvus Corax",
+      "zh": "",
+      "summary": "板块：Imomo / TinyFox / 其他胶皮 · 92 条回复讨论",
+      "replies": 92,
+      "url": "https://www.dolldreaming.com/topic/22514-corvus-corax/",
+      "day": "2026-12-02",
+      "tags": [
+        "胶皮与MJD",
+        "素体与配头"
+      ]
+    },
+    {
+      "id": "151325445927",
+      "src": "DollyInsider",
+      "src_name": "DollyInsider 速报",
+      "board": "情报媒体",
+      "cat": "media",
+      "lang": "EN",
+      "title": "End of the Year Giveaway 2026",
+      "zh": "",
+      "summary": "Enter The Dolly Insider’s End of the Year Giveaway for a chance to win a miniature Snoopy Christmas set. Enter by December 14, 2026.",
+      "replies": 0,
+      "url": "https://www.dollyinsider.com/end-of-the-year-giveaway-2026/",
+      "day": "2026-12-02",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "展会活动"
+      ]
+    },
+    {
+      "id": "23dc34cedacb",
+      "src": "VolksBlog",
+      "src_name": "Volks Dollfie 官博",
+      "board": "Super Dollfie / DD",
+      "cat": "official",
+      "lang": "JA",
+      "title": "【想いでの街、原宿 愛と感謝の20周年】メモリアル特別展示＆交流撮影会のご案内♪ READ MORE",
+      "zh": "",
+      "summary": "Volks 官方 Dollfie 博客动态（SD/DD新品、Dolpa展会、天使之里限定）",
+      "replies": 0,
+      "url": "https://dollfie.volks.co.jp/blog/2026/12/01/010484.html",
+      "day": "2026-12-01",
+      "img": "https://dollfie.volks.co.jp/blog/assets_c/2026/12/kaj_1201_00.jpg-thumb-600xauto-182216.jpg",
+      "thumb": "thumbs/forums/23dc34cedacb.webp",
+      "tags": [
+        "胶皮与MJD",
+        "展会活动"
+      ]
+    },
+    {
+      "id": "26e2a4e3ed1a",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "DD 新品与展会",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Trump Tariffs for the USA",
+      "zh": "【税费热议】欧美关税调整对跨国 BJD 订单成本影响讨论",
+      "summary": "板块：DD 新品与展会 · 50 条回复讨论",
+      "replies": 50,
+      "url": "https://www.dolldreaming.com/topic/22752-trump-tariffs-for-the-usa/",
+      "day": "2026-11-28",
+      "tags": [
+        "胶皮与MJD",
+        "新品爆料",
+        "娃社预警"
+      ]
+    },
+    {
+      "id": "6bc2e6c58ffe",
+      "src": "DollyInsider",
+      "src_name": "DollyInsider 速报",
+      "board": "情报媒体",
+      "cat": "media",
+      "lang": "EN",
+      "title": "Alisa Wears Morning Glories in Azone’s Sweet Days Yukata Collection",
+      "zh": "",
+      "summary": "Key DetailsDoll: Alisa: Sweet Days Yukata Collection (Brown Hair)Series: Sahra’s a la ModePre-Orders: December 3, 2026Arriving: December 2026Where to Buy: […]",
+      "replies": 0,
+      "url": "https://www.dollyinsider.com/alisa-sweet-days-yukata-collection-azone/",
+      "day": "2026-11-28",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "胶皮与MJD",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "43a31bdca7cb",
+      "src": "DollyInsider",
+      "src_name": "DollyInsider 速报",
+      "board": "情报媒体",
+      "cat": "media",
+      "lang": "EN",
+      "title": "CCS 27VDAY Momoko Gets Ready for Valentine’s Day",
+      "zh": "",
+      "summary": "Key DetailsDoll: CCS 27VDAY MomokoSeries: MomokoArriving: February – April 2027Where to Buy: PetWORKs Stores and participating retailers PetWORKs is giving […]",
+      "replies": 0,
+      "url": "https://www.dollyinsider.com/ccs-27vday-momoko-petworks/",
+      "day": "2026-11-28",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "63074bb5e355",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "DD 新品与展会",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Nier Automata x Dollfie Dream",
+      "zh": "",
+      "summary": "板块：DD 新品与展会 · 1612 条回复讨论",
+      "replies": 1612,
+      "url": "https://www.dolldreaming.com/topic/14893-nier-automata-x-dollfie-dream/",
+      "day": "2026-11-26",
+      "tags": [
+        "胶皮与MJD",
+        "新品爆料",
+        "展会活动"
+      ]
+    },
+    {
+      "id": "ce0e4b28d10f",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "Imomo / TinyFox / 其他胶皮",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "TinyFox Dolls!",
+      "zh": "",
+      "summary": "板块：Imomo / TinyFox / 其他胶皮 · 2187 条回复讨论",
+      "replies": 2187,
+      "url": "https://www.dolldreaming.com/topic/18211-tinyfox-dolls/",
+      "day": "2026-11-24",
+      "tags": [
+        "胶皮与MJD",
+        "素体与配头"
+      ]
+    },
+    {
+      "id": "79db1730a06d",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "Imomo / TinyFox / 其他胶皮",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Alternate Bodies: Night Lolita, Ye Luoli, & More",
+      "zh": "【素体深挖】小众与替代型胶皮/树脂素体横向对比与配头讨论",
+      "summary": "板块：Imomo / TinyFox / 其他胶皮 · 37 条回复讨论",
+      "replies": 37,
+      "url": "https://www.dolldreaming.com/topic/18124-alternate-bodies-night-lolita-ye-luoli-more/",
+      "day": "2026-11-24",
+      "tags": [
+        "胶皮与MJD",
+        "素体与配头"
+      ]
+    },
+    {
+      "id": "12e0e37f1ace",
+      "src": "BJDivasBlog",
+      "src_name": "BJDivas 博客",
+      "board": "代理快讯",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "[Ringdoll] Yang Jian Release Event, 30 Sets Worldwide for Heavenly Eye Fullset, Time-Limited Standard Fullsets",
+      "zh": "",
+      "summary": "Release event final date: December 5, 2026Quantity-limited Heavenly Eye Fullset: 30 sets worldwideStandard fullset final ordering date: March 31, 2027 Ringdoll…",
+      "replies": 0,
+      "url": "https://bjdivas.com/ringdoll-yang-jian-release-event-30-sets-worldwide-for-heavenly-eye-fullset-time-limited-standard-fullsets/",
+      "day": "2026-11-24",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "展会活动",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "09bed4ff7492",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "树脂 BJD 讨论区",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Maggie May - Confessing My Love",
+      "zh": "",
+      "summary": "板块：树脂 BJD 讨论区 · 0 条回复讨论",
+      "replies": 0,
+      "url": "https://www.dolldreaming.com/topic/23516-maggie-may-confessing-my-love/",
+      "day": "2026-11-22",
+      "tags": [
+        "素体与配头",
+        "肤色与树脂"
+      ]
+    },
+    {
+      "id": "815696a34e7f",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "DD 新品与展会",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Volks 7th Anniversary Fair",
+      "zh": "",
+      "summary": "板块：DD 新品与展会 · 16 条回复讨论",
+      "replies": 16,
+      "url": "https://www.dolldreaming.com/topic/23439-volks-7th-anniversary-fair/",
+      "day": "2026-11-17",
+      "tags": [
+        "胶皮与MJD",
+        "新品爆料",
+        "展会活动"
+      ]
+    },
+    {
+      "id": "4ff8ad42d130",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "DD 新品与展会",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Dolpa 56!",
+      "zh": "",
+      "summary": "板块：DD 新品与展会 · 10 条回复讨论",
+      "replies": 10,
+      "url": "https://www.dolldreaming.com/topic/23507-dolpa-56/",
+      "day": "2026-11-15",
+      "tags": [
+        "胶皮与MJD",
+        "新品爆料",
+        "展会活动"
+      ]
+    },
+    {
+      "id": "f21595eff725",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "树脂 BJD 讨论区",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "ABJD Meet - 11/14/26 - Port Jervis, New York",
+      "zh": "",
+      "summary": "板块：树脂 BJD 讨论区 · 0 条回复讨论",
+      "replies": 0,
+      "url": "https://www.dolldreaming.com/topic/23509-abjd-meet-111426-port-jervis-new-york/",
+      "day": "2026-11-15",
+      "tags": [
+        "素体与配头",
+        "肤色与树脂",
+        "展会活动"
+      ]
+    },
+    {
+      "id": "c814a64ff5da",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "Imomo / TinyFox / 其他胶皮",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Dollbot (DBC+ v1.3) Review + Comparison to Mochi-Ashi f3 2.0",
+      "zh": "",
+      "summary": "板块：Imomo / TinyFox / 其他胶皮 · 7 条回复讨论",
+      "replies": 7,
+      "url": "https://www.dolldreaming.com/topic/23482-dollbot-dbc-v13-review-comparison-to-mochi-ashi-f3-20/",
+      "day": "2026-11-14",
+      "tags": [
+        "胶皮与MJD",
+        "素体与配头",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "ce02a3f2f052",
+      "src": "VolksBlog",
+      "src_name": "Volks Dollfie 官博",
+      "board": "Super Dollfie / DD",
+      "cat": "official",
+      "lang": "JA",
+      "title": "撮影会＆アドバイス会のお知らせ【2026年11月~1月】 READ MORE",
+      "zh": "",
+      "summary": "Volks 官方 Dollfie 博客动态（SD/DD新品、Dolpa展会、天使之里限定）",
+      "replies": 0,
+      "url": "https://dollfie.volks.co.jp/blog/2026/11/12/010421.html",
+      "day": "2026-11-12",
+      "img": "https://dollfie.volks.co.jp/blog/assets_c/2026/11/fuku1103_01-thumb-460x306-180502.jpg",
+      "thumb": "thumbs/forums/ce02a3f2f052.webp",
+      "tags": [
+        "胶皮与MJD",
+        "展会活动"
+      ]
+    },
+    {
+      "id": "780e108fbde8",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "DD 新品与展会",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "FFXIV X Dollfie Dream",
+      "zh": "",
+      "summary": "板块：DD 新品与展会 · 22 条回复讨论",
+      "replies": 22,
+      "url": "https://www.dolldreaming.com/topic/23160-ffxiv-x-dollfie-dream/",
+      "day": "2026-11-10",
+      "tags": [
+        "胶皮与MJD",
+        "新品爆料",
+        "展会活动"
+      ]
+    },
+    {
+      "id": "f2d6c012de85",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "树脂 BJD 讨论区",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Resin Nightmares",
+      "zh": "【避雷吐槽】树脂 BJD 养娃/收娃踩坑与翻车实录分享",
+      "summary": "板块：树脂 BJD 讨论区 · 26 条回复讨论",
+      "replies": 26,
+      "url": "https://www.dolldreaming.com/topic/18552-resin-nightmares/",
+      "day": "2026-11-05",
+      "tags": [
+        "素体与配头",
+        "肤色与树脂"
+      ]
+    },
+    {
+      "id": "70ef9cc4f527",
+      "src": "BJDivasBlog",
+      "src_name": "BJDivas 博客",
+      "board": "代理快讯",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "[Kumukuku Doll] Halloween 2026 – ONE DAY ONLY Ordering Event",
+      "zh": "",
+      "summary": "Event date: November 6, 2026 Kumukuku Doll has prepared a delightfully spooky lineup of limited releases for Halloween, but there’s a catch: they can only be o…",
+      "replies": 0,
+      "url": "https://bjdivas.com/kumukuku-doll-halloween-2026-one-day-only-ordering-event/",
+      "day": "2026-11-04",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "展会活动",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "8fd75b115df4",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "树脂 BJD 讨论区",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "New Super Dollfie Owner General Questions",
+      "zh": "",
+      "summary": "板块：树脂 BJD 讨论区 · 1 条回复讨论",
+      "replies": 1,
+      "url": "https://www.dolldreaming.com/topic/23490-new-super-dollfie-owner-general-questions/",
+      "day": "2026-11-03",
+      "tags": [
+        "素体与配头",
+        "肤色与树脂"
+      ]
+    },
+    {
+      "id": "6ad7607701a9",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "树脂 BJD 讨论区",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "ABJD Meet - 10/24/26 - Port Jervis, New York",
+      "zh": "",
+      "summary": "板块：树脂 BJD 讨论区 · 0 条回复讨论",
+      "replies": 0,
+      "url": "https://www.dolldreaming.com/topic/23483-abjd-meet-102426-port-jervis-new-york/",
+      "day": "2026-10-25",
+      "tags": [
+        "素体与配头",
+        "肤色与树脂",
+        "展会活动"
+      ]
+    },
+    {
+      "id": "14683b01d452",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "树脂 BJD 讨论区",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Newbie Trying To Figure Out Things BJD.",
+      "zh": "",
+      "summary": "板块：树脂 BJD 讨论区 · 7 条回复讨论",
+      "replies": 7,
+      "url": "https://www.dolldreaming.com/topic/23408-newbie-trying-to-figure-out-things-bjd/",
+      "day": "2026-10-23",
+      "tags": [
+        "素体与配头",
+        "肤色与树脂"
+      ]
+    },
+    {
+      "id": "118746dfdf24",
+      "src": "BJDivasBlog",
+      "src_name": "BJDivas 博客",
+      "board": "代理快讯",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "[Asleep Eidolon] Mermaid – Spio & Merman – Elric Release Event, Limited Ordering Period",
+      "zh": "",
+      "summary": "Release Event A final date: October 31, 2026Release Event B final date: November 20, 2026Ordering period final date: December 20, 2026 Asleep Eidolon has just…",
+      "replies": 0,
+      "url": "https://bjdivas.com/asleep-eidolon-mermaid-spio-merman-elric-release-event-limited-ordering-period/",
+      "day": "2026-10-21",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "展会活动",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "fe4131694f5b",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "树脂 BJD 讨论区",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Maggie May - One Night at the Hotel",
+      "zh": "",
+      "summary": "板块：树脂 BJD 讨论区 · 0 条回复讨论",
+      "replies": 0,
+      "url": "https://www.dolldreaming.com/topic/23478-maggie-may-one-night-at-the-hotel/",
+      "day": "2026-10-19",
+      "tags": [
+        "素体与配头",
+        "肤色与树脂"
+      ]
+    },
+    {
+      "id": "249daa5408bc",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "树脂 BJD 讨论区",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "ABJD Meet - 10/18/26 - Dryden, New York",
+      "zh": "",
+      "summary": "板块：树脂 BJD 讨论区 · 0 条回复讨论",
+      "replies": 0,
+      "url": "https://www.dolldreaming.com/topic/23477-abjd-meet-101826-dryden-new-york/",
+      "day": "2026-10-19",
+      "tags": [
+        "素体与配头",
+        "肤色与树脂",
+        "展会活动"
+      ]
+    },
+    {
+      "id": "b0eb61d8fca5",
+      "src": "BJDivasBlog",
+      "src_name": "BJDivas 博客",
+      "board": "代理快讯",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "[DollZone] Sapphire (1/4 scale) Release Event + Limited Ordering Period",
+      "zh": "",
+      "summary": "Event final date: November 30, 2026 DollZone has released a 1/4 scale (MSD-size) version of their glamorous boy, Sapphire! While this new version is smaller, l…",
+      "replies": 0,
+      "url": "https://bjdivas.com/dollzone-sapphire-1-4-scale-release-event-limited-ordering-period/",
+      "day": "2026-10-18",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "展会活动",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "e285a1bd303b",
+      "src": "BJDivasBlog",
+      "src_name": "BJDivas 博客",
+      "board": "代理快讯",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "[Dream Valley] Amid Nocturnal Sea – Phasma Limited Ordering Period + Collector in the Attic – Maurren Re-Release",
+      "zh": "",
+      "summary": "Event final date: November 16, 2026 Dream Valley is celebrating spooky season with a new bird boy: Phasma! Blending avian elements with deep-sea vibes, Phasma…",
+      "replies": 0,
+      "url": "https://bjdivas.com/dream-valley-amid-nocturnal-sea-phasma-limited-ordering-period-collector-in-the-attic-maurren-re-release/",
+      "day": "2026-10-17",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "展会活动",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "8ed75d2e93c1",
+      "src": "BJDivasBlog",
+      "src_name": "BJDivas 博客",
+      "board": "代理快讯",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "[Kumukuku Doll] Darjeeling (Bright Pink) Limited Ordering Period",
+      "zh": "",
+      "summary": "Ordering period final date: October 18, 2026 Have you seen Kumukuku Doll’s Darjeeling? This tiny doll may come as a surprise from an artist best known for mini…",
+      "replies": 0,
+      "url": "https://bjdivas.com/kumukuku-doll-darjeeling-bright-pink-limited-ordering-period/",
+      "day": "2026-10-15",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "48542c9943a5",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "Imomo / TinyFox / 其他胶皮",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Imomodoll body modification",
+      "zh": "",
+      "summary": "板块：Imomo / TinyFox / 其他胶皮 · 1 条回复讨论",
+      "replies": 1,
+      "url": "https://www.dolldreaming.com/topic/22839-imomodoll-body-modification/",
+      "day": "2026-10-12",
+      "tags": [
+        "胶皮与MJD",
+        "素体与配头"
+      ]
+    },
+    {
+      "id": "ace682d8afcb",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "树脂 BJD 讨论区",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Harace - A Sexy Sweetness (One photo has nudity)",
+      "zh": "",
+      "summary": "板块：树脂 BJD 讨论区 · 0 条回复讨论",
+      "replies": 0,
+      "url": "https://www.dolldreaming.com/topic/23456-harace-a-sexy-sweetness-one-photo-has-nudity/",
+      "day": "2026-10-11",
+      "tags": [
+        "素体与配头",
+        "肤色与树脂"
+      ]
+    },
+    {
+      "id": "00e84f65be67",
+      "src": "VolksBlog",
+      "src_name": "Volks Dollfie 官博",
+      "board": "Super Dollfie / DD",
+      "cat": "official",
+      "lang": "JA",
+      "title": "お気に入りのSDを末永く可愛がっていただくために「SD下取り交換サービス」のご紹介♪ READ MORE",
+      "zh": "",
+      "summary": "Volks 官方 Dollfie 博客动态（SD/DD新品、Dolpa展会、天使之里限定）",
+      "replies": 0,
+      "url": "https://dollfie.volks.co.jp/blog/2026/08/18/010194.html",
+      "day": "2026-08-18",
+      "img": "https://dollfie.volks.co.jp/blog/assets_c/2026/08/dat_0821_00-thumb-600xauto-175389.jpg",
+      "thumb": "thumbs/forums/00e84f65be67.webp",
+      "tags": [
+        "胶皮与MJD"
+      ]
+    },
+    {
+      "id": "9a38f3c9a2c9",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "Imomo / TinyFox / 其他胶皮",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Dollbot (New Brand 2022)",
+      "zh": "",
+      "summary": "板块：Imomo / TinyFox / 其他胶皮 · 109 条回复讨论",
+      "replies": 109,
+      "url": "https://www.dolldreaming.com/topic/20021-dollbot-new-brand-2022/",
+      "day": "2026-08-16",
+      "tags": [
+        "胶皮与MJD",
+        "素体与配头"
+      ]
+    },
+    {
+      "id": "692c2e29c161",
+      "src": "DoAWiki",
+      "src_name": "DoA BJD Wiki",
+      "board": "社区百科修订",
+      "cat": "wiki",
+      "lang": "EN",
+      "title": "Facebook",
+      "zh": "",
+      "summary": "/* Den of Angels members on Facebook */",
+      "replies": 0,
+      "url": "https://denofangels.com/doawiki/index.php?title=Facebook",
+      "day": "2026-08-14",
+      "tags": [
+        "素体与配头"
+      ]
+    },
+    {
+      "id": "3afa74fdd469",
+      "src": "DoAWiki",
+      "src_name": "DoA BJD Wiki",
+      "board": "社区百科修订",
+      "cat": "wiki",
+      "lang": "EN",
+      "title": "Ringdoll Waitlist",
+      "zh": "",
+      "summary": "Den of Angels 社区维基词条更新（娃社档案/素体测量/树脂配对）",
+      "replies": 0,
+      "url": "https://denofangels.com/doawiki/index.php?title=Ringdoll_Waitlist",
+      "day": "2026-08-14",
+      "tags": [
+        "素体与配头"
+      ]
+    },
+    {
+      "id": "2e5cc3c78336",
+      "src": "DoAWiki",
+      "src_name": "DoA BJD Wiki",
+      "board": "社区百科修订",
+      "cat": "wiki",
+      "lang": "EN",
+      "title": "Elfdoll Rainy Doll Sooah",
+      "zh": "",
+      "summary": "Created page with \"'''Elfdoll Rainy Doll Sooah'' Sooah was created as a sort of \"big sister\" to Soah. Her head sculpt was based on the Soah ",
+      "replies": 0,
+      "url": "https://denofangels.com/doawiki/index.php?title=Elfdoll_Rainy_Doll_Sooah",
+      "day": "2026-08-11",
+      "tags": [
+        "素体与配头"
+      ]
+    },
+    {
+      "id": "17a72f7a3a01",
+      "src": "DoAWiki",
+      "src_name": "DoA BJD Wiki",
+      "board": "社区百科修订",
+      "cat": "wiki",
+      "lang": "EN",
+      "title": "Elfdoll Lovely Doll",
+      "zh": "",
+      "summary": "/* Sculpts */",
+      "replies": 0,
+      "url": "https://denofangels.com/doawiki/index.php?title=Elfdoll_Lovely_Doll",
+      "day": "2026-08-11",
+      "tags": [
+        "素体与配头"
+      ]
+    },
+    {
+      "id": "ca853b084264",
+      "src": "DoAWiki",
+      "src_name": "DoA BJD Wiki",
+      "board": "社区百科修订",
+      "cat": "wiki",
+      "lang": "EN",
+      "title": "Elfdoll Lovely Doll Yumi",
+      "zh": "",
+      "summary": "Den of Angels 社区维基词条更新（娃社档案/素体测量/树脂配对）",
+      "replies": 0,
+      "url": "https://denofangels.com/doawiki/index.php?title=Elfdoll_Lovely_Doll_Yumi",
+      "day": "2026-08-11",
+      "tags": [
+        "素体与配头"
+      ]
+    },
+    {
+      "id": "df0b2db0fd06",
+      "src": "DoAWiki",
+      "src_name": "DoA BJD Wiki",
+      "board": "社区百科修订",
+      "cat": "wiki",
+      "lang": "EN",
+      "title": "Elfdoll Lovely Doll Dami",
+      "zh": "",
+      "summary": "Created page with \"Dami and Yumi were issued at the same time, intended to be a good girl/naughty girl pairing. Dami was first available as ",
+      "replies": 0,
+      "url": "https://denofangels.com/doawiki/index.php?title=Elfdoll_Lovely_Doll_Dami",
+      "day": "2026-08-11",
+      "tags": [
+        "素体与配头",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "184af1de7009",
+      "src": "DoAWiki",
+      "src_name": "DoA BJD Wiki",
+      "board": "社区百科修订",
+      "cat": "wiki",
+      "lang": "EN",
+      "title": "Elfdoll Lovely Doll Amy",
+      "zh": "",
+      "summary": "Created page with \"Amy was issued at the same time as Anthony, in normal skin, with open eye faceplate, regular hands and fist hands. Her ha",
+      "replies": 0,
+      "url": "https://denofangels.com/doawiki/index.php?title=Elfdoll_Lovely_Doll_Amy",
+      "day": "2026-08-11",
+      "tags": [
+        "素体与配头"
+      ]
+    },
+    {
+      "id": "81fbe56cf9d3",
+      "src": "DoAWiki",
+      "src_name": "DoA BJD Wiki",
+      "board": "社区百科修订",
+      "cat": "wiki",
+      "lang": "EN",
+      "title": "Elfdoll Lovely Doll Anthony",
+      "zh": "",
+      "summary": "Created page with \"Anthony was the only male Lovely. He was issued as a fullset in Homme skin, with open eye and sleeping faceplates, regula",
+      "replies": 0,
+      "url": "https://denofangels.com/doawiki/index.php?title=Elfdoll_Lovely_Doll_Anthony",
+      "day": "2026-08-11",
+      "tags": [
+        "素体与配头",
+        "新品爆料"
+      ]
+    },
+    {
+      "id": "371463a211c0",
+      "src": "DoAWiki",
+      "src_name": "DoA BJD Wiki",
+      "board": "社区百科修订",
+      "cat": "wiki",
+      "lang": "EN",
+      "title": "Elfdoll",
+      "zh": "",
+      "summary": "Den of Angels 社区维基词条更新（娃社档案/素体测量/树脂配对）",
+      "replies": 0,
+      "url": "https://denofangels.com/doawiki/index.php?title=Elfdoll",
+      "day": "2026-08-11",
+      "tags": [
+        "素体与配头"
+      ]
+    },
+    {
+      "id": "b5dfe73ec59b",
+      "src": "VolksBlog",
+      "src_name": "Volks Dollfie 官博",
+      "board": "Super Dollfie / DD",
+      "cat": "official",
+      "lang": "JA",
+      "title": "ドルフィードリームのいる生活のご紹介♪ READ MORE",
+      "zh": "",
+      "summary": "Volks 官方 Dollfie 博客动态（SD/DD新品、Dolpa展会、天使之里限定）",
+      "replies": 0,
+      "url": "https://dollfie.volks.co.jp/blog/2026/03/26/009705.html",
+      "day": "2026-03-26",
+      "img": "https://dollfie.volks.co.jp/blog/assets_c/2026/03/Sig_0326_00-thumb-600xauto-163595.jpg",
+      "thumb": "thumbs/forums/b5dfe73ec59b.webp",
+      "tags": [
+        "胶皮与MJD"
+      ]
+    }
+  ]
+}

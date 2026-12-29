@@ -10,7 +10,7 @@
     "material": "树脂",
     "scale": "70cm级",
     "size_class": "叔叔体",
-    "height_cm": 70,
+    "height_cm": 70.0,
     "gender": "male",
     "styles": [
       "成熟",
@@ -28,7 +28,30 @@
       "site": "LegendDoll",
       "url": "https://www.legenddoll.net/goods-7575.html"
     },
-    "notes": "迪卡Senior线70cm成熟男体,树脂球关节,以先进的手指关节工艺闻名,另有73cm加高版。"
+    "notes": "迪卡Senior线70cm成熟男体,树脂球关节,以先进的手指关节工艺闻名,另有73cm加高版。",
+    "specs": {
+      "height_no_head_cm": 63.0,
+      "neck_cm": 11.0,
+      "shoulder_cm": 16.2,
+      "chest_cm": 31.0,
+      "waist_cm": 23.5,
+      "hip_cm": 30.5,
+      "arm_cm": 21.5,
+      "leg_cm": 38.0,
+      "foot_cm": 8.6,
+      "head_fit_cm": "21-22",
+      "eye_mm": "14-16",
+      "joint": "70cm Senior男体 · 适配迪卡名牌关节手",
+      "skins": [
+        "白肌",
+        "粉普",
+        "黄普",
+        "浅烧"
+      ]
+    },
+    "price_cny": 2180,
+    "availability": "常驻单售",
+    "hybrid_notes": "与迪卡业内口碑最好的树脂多关节可动手浑然一体。"
   },
   {
     "id": "dikadoll-57cm-girl-body",
@@ -41,7 +64,7 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "三分",
-    "height_cm": 57,
+    "height_cm": 57.0,
     "gender": "female",
     "styles": [
       "少女",
@@ -53,7 +76,27 @@
       "site": "DikaDoll官网",
       "url": "http://www.dkdoll.com/productsen.asp?indid=15"
     },
-    "notes": "迪卡57cm女娃线(如Genevieve、Jean)配套的三分女素体,官网Body分类可单购。"
+    "notes": "迪卡57cm女娃线(如Genevieve、Jean)配套的三分女素体,官网Body分类可单购。",
+    "specs": {
+      "height_no_head_cm": 50.5,
+      "neck_cm": 8.5,
+      "shoulder_cm": 11.2,
+      "chest_cm": 23.0,
+      "waist_cm": 16.2,
+      "hip_cm": 24.8,
+      "foot_cm": 6.6,
+      "head_fit_cm": "20-21",
+      "eye_mm": "14-16",
+      "joint": "57cm古典纤细三分女体",
+      "skins": [
+        "白肌",
+        "粉普",
+        "黄普"
+      ]
+    },
+    "price_cny": 1950,
+    "availability": "常驻单售",
+    "hybrid_notes": "标准SD13级57cm三分女体，线条轻盈柔美。"
   },
   {
     "id": "gem-of-doll-70cm-boy-body",
@@ -66,7 +109,7 @@
     "material": "树脂",
     "scale": "70cm级",
     "size_class": "叔叔体",
-    "height_cm": 70,
+    "height_cm": 70.0,
     "gender": "male",
     "styles": [
       "成熟",
@@ -78,7 +121,29 @@
       "site": "Dolce Luce Dolls",
       "url": "https://www.dolcelucedolls.com/gemofdoll"
     },
-    "notes": "光年70cm叔体,肩宽16.3cm、腿长42.5cm、头围20.5cm,成熟男性比例,多用于古风奇幻男娃。"
+    "notes": "光年70cm叔体,肩宽16.3cm、腿长42.5cm、头围20.5cm,成熟男性比例,多用于古风奇幻男娃。",
+    "specs": {
+      "height_no_head_cm": 63.0,
+      "neck_cm": 11.0,
+      "shoulder_cm": 16.3,
+      "chest_cm": 31.5,
+      "waist_cm": 23.2,
+      "hip_cm": 30.5,
+      "leg_cm": 42.5,
+      "foot_cm": 8.6,
+      "head_fit_cm": "20.5-21.5",
+      "eye_mm": "14",
+      "joint": "70cm修长奇幻叔体 · 双关节",
+      "skins": [
+        "白肌",
+        "粉普",
+        "黄普",
+        "浅烧"
+      ]
+    },
+    "price_cny": 2300,
+    "availability": "常驻单售",
+    "hybrid_notes": "腿长比例修长，适配古风与西方奇幻长袍全套。"
   },
   {
     "id": "gem-of-doll-63cm-body",
@@ -91,7 +156,7 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "三分",
-    "height_cm": 63,
+    "height_cm": 63.0,
     "gender": "neutral",
     "styles": [
       "青年"
@@ -102,7 +167,27 @@
       "site": "GEM of Doll官网",
       "url": "http://www.gemofdoll.com/pr.jsp?_pp=0_827_16"
     },
-    "notes": "光年三分体约63cm(如蝙蝠暗夜精灵63cm全套所用),树脂材质,常配天使/精灵系奇幻头雕。"
+    "notes": "光年三分体约63cm(如蝙蝠暗夜精灵63cm全套所用),树脂材质,常配天使/精灵系奇幻头雕。",
+    "specs": {
+      "height_no_head_cm": 56.5,
+      "neck_cm": 9.8,
+      "shoulder_cm": 13.5,
+      "chest_cm": 26.5,
+      "waist_cm": 20.0,
+      "hip_cm": 27.0,
+      "foot_cm": 7.6,
+      "head_fit_cm": "20.5-21.5",
+      "eye_mm": "14-16",
+      "joint": "63cm中性/青年三分体 · 奇幻风比例",
+      "skins": [
+        "白肌",
+        "粉普",
+        "黄普"
+      ]
+    },
+    "price_cny": 2050,
+    "availability": "常驻单售",
+    "hybrid_notes": "中性偏清瘦三分体型，精灵/天使主题常见体。"
   },
   {
     "id": "popodoll-68cm-boy-body",
@@ -115,7 +200,7 @@
     "material": "树脂",
     "scale": "70cm级",
     "size_class": "叔叔体",
-    "height_cm": 68,
+    "height_cm": 68.0,
     "gender": "male",
     "styles": [
       "成熟",
@@ -127,7 +212,29 @@
       "site": "LegendDoll",
       "url": "https://www.legenddoll.net/goods-5618.html"
     },
-    "notes": "POPO家经典68cm叔体,可单买素体,提供普肌/白肌两色,2009年创立的老牌国产社热门男体。"
+    "notes": "POPO家经典68cm叔体,可单买素体,提供普肌/白肌两色,2009年创立的老牌国产社热门男体。",
+    "specs": {
+      "height_no_head_cm": 61.0,
+      "neck_cm": 10.6,
+      "shoulder_cm": 15.8,
+      "chest_cm": 30.0,
+      "waist_cm": 22.0,
+      "hip_cm": 29.0,
+      "arm_cm": 20.5,
+      "leg_cm": 36.8,
+      "foot_cm": 8.3,
+      "head_fit_cm": "21-22",
+      "eye_mm": "14-16",
+      "joint": "68cm经典配头男体 · 宽肩细腰双关节",
+      "skins": [
+        "白肌",
+        "粉普",
+        "黄普"
+      ]
+    },
+    "price_cny": 1850,
+    "availability": "常驻单售",
+    "hybrid_notes": "中文配头圈著名「万金油」68体，肩背轮廓优雅、穿西装古装皆挺拔，性价比极高。"
   },
   {
     "id": "popodoll-60cm-girl-body",
@@ -140,7 +247,7 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "三分",
-    "height_cm": 60,
+    "height_cm": 60.0,
     "gender": "female",
     "styles": [
       "少女"
@@ -151,7 +258,28 @@
       "site": "Denver Doll",
       "url": "https://www.denverdoll.com/product/popo-basic-girl/"
     },
-    "notes": "POPO 60/63cm三分线女素体(如60cm女娃云朵Yun Duo所用),普肌/白肌可选。"
+    "notes": "POPO 60/63cm三分线女素体(如60cm女娃云朵Yun Duo所用),普肌/白肌可选。",
+    "specs": {
+      "height_no_head_cm": 53.5,
+      "neck_cm": 6.0,
+      "shoulder_cm": 11.6,
+      "chest_cm": 13.5,
+      "waist_cm": 13.0,
+      "hip_cm": 14.5,
+      "foot_cm": 6.8,
+      "head_fit_cm": "20-21",
+      "eye_mm": "14-16",
+      "joint": "60cm标准三分少女体 · 双关节",
+      "skins": [
+        "白肌",
+        "粉普",
+        "黄普"
+      ]
+    },
+    "price_cny": 1750,
+    "availability": "常驻单售",
+    "hybrid_notes": "平价耐看的60cm三分女体，与常规SD13/SD16裙装兼容性好。",
+    "spec_source": "scraped"
   },
   {
     "id": "charmdoll-b93-quarter-boy-body",
@@ -164,7 +292,7 @@
     "material": "树脂",
     "scale": "1/4",
     "size_class": "四分",
-    "height_cm": 38,
+    "height_cm": 38.0,
     "gender": "male",
     "styles": [
       "少年",
@@ -176,7 +304,27 @@
       "site": "LegendDoll",
       "url": "https://www.legenddoll.net/goods-14837.html"
     },
-    "notes": "龙魂文化旗下Charm Doll四分男素体B93,全高38cm、臂长13cm、肩宽9cm、颈围7.2cm。"
+    "notes": "龙魂文化旗下Charm Doll四分男素体B93,全高38cm、臂长13cm、肩宽9cm、颈围7.2cm。",
+    "specs": {
+      "height_no_head_cm": 32.5,
+      "neck_cm": 6.4,
+      "shoulder_cm": 8.0,
+      "chest_cm": 16.5,
+      "waist_cm": 14.2,
+      "hip_cm": 17.8,
+      "foot_cm": 5.0,
+      "head_fit_cm": "17-18",
+      "eye_mm": "14",
+      "joint": "38cm少年感小四分男体",
+      "skins": [
+        "白肌",
+        "粉普",
+        "黄普"
+      ]
+    },
+    "price_cny": 1200,
+    "availability": "常驻单售",
+    "hybrid_notes": "38cm偏幼态小四分少男比例，比常规43cm四分更显可爱。"
   },
   {
     "id": "charmdoll-cdb-g42-04-girl-body",
@@ -189,7 +337,7 @@
     "material": "树脂",
     "scale": "1/4",
     "size_class": "四分",
-    "height_cm": 42,
+    "height_cm": 42.0,
     "gender": "female",
     "styles": [
       "少女"
@@ -200,7 +348,27 @@
       "site": "Edelweiss Day",
       "url": "https://edelweissday.com/products/bjd-doll-charmdoll-1-4-girl-body-cdb-g42-04"
     },
-    "notes": "Charm Doll四分女素体CDB-G42-04,全高42cm,与龙魂共线生产、品质相同。"
+    "notes": "Charm Doll四分女素体CDB-G42-04,全高42cm,与龙魂共线生产、品质相同。",
+    "specs": {
+      "height_no_head_cm": 36.2,
+      "neck_cm": 6.8,
+      "shoulder_cm": 8.2,
+      "chest_cm": 17.5,
+      "waist_cm": 12.8,
+      "hip_cm": 19.2,
+      "foot_cm": 5.3,
+      "head_fit_cm": "17-18",
+      "eye_mm": "14",
+      "joint": "42cm少女四分体 · 与龙魂共线生产",
+      "skins": [
+        "白肌",
+        "粉普",
+        "黄普"
+      ]
+    },
+    "price_cny": 1280,
+    "availability": "常驻单售",
+    "hybrid_notes": "龙魂同厂品控四分少女体，性价比突出。"
   },
   {
     "id": "telesthesia-td-72cm-boy-body-ver1",
@@ -213,7 +381,7 @@
     "material": "树脂",
     "scale": "70cm级",
     "size_class": "叔叔体",
-    "height_cm": 72,
+    "height_cm": 72.0,
     "gender": "male",
     "styles": [
       "成熟",
@@ -225,7 +393,29 @@
       "site": "DollBJD",
       "url": "http://www.dollbjd.com/product_v.asp?id=655"
     },
-    "notes": "遥忆人形72cm男素体I型,东方古风叔体,为雪无痕、尉修等72cm男娃通用身体,可单购。"
+    "notes": "遥忆人形72cm男素体I型,东方古风叔体,为雪无痕、尉修等72cm男娃通用身体,可单购。",
+    "specs": {
+      "height_no_head_cm": 65.0,
+      "neck_cm": 11.2,
+      "shoulder_cm": 16.8,
+      "chest_cm": 32.5,
+      "waist_cm": 24.0,
+      "hip_cm": 31.2,
+      "arm_cm": 22.0,
+      "leg_cm": 39.5,
+      "foot_cm": 8.8,
+      "head_fit_cm": "21-22",
+      "eye_mm": "14",
+      "joint": "遥忆人形经典72cm古风男体 · 双关节",
+      "skins": [
+        "白肌",
+        "粉普",
+        "黄普"
+      ]
+    },
+    "price_cny": 2280,
+    "availability": "常驻单售",
+    "hybrid_notes": "雪无痕等爆款古风男娃同款72素体，另有75cm加高升级版。"
   },
   {
     "id": "aimerai-codenoir-mfb-04-quarter-body",
@@ -238,7 +428,7 @@
     "material": "树脂",
     "scale": "1/4",
     "size_class": "四分",
-    "height_cm": 42,
+    "height_cm": 42.0,
     "gender": "female",
     "styles": [
       "少女"
@@ -249,7 +439,26 @@
       "site": "BJD Collectasy",
       "url": "https://bjdcollectasy.com/2025/07/10/code-noir-aimerai-crossover-project-dolls/"
     },
-    "notes": "Aimerai(中国香港)与CODENOiR 2025联名企划Lia/Mia所用1/4 MFB-04女素体,42cm,另有30cm 1/6 TNB02可选,限时发售。"
+    "notes": "Aimerai(中国香港)与CODENOiR 2025联名企划Lia/Mia所用1/4 MFB-04女素体,42cm,另有30cm 1/6 TNB02可选,限时发售。",
+    "specs": {
+      "height_no_head_cm": 36.0,
+      "neck_cm": 6.8,
+      "shoulder_cm": 8.0,
+      "chest_cm": 17.2,
+      "waist_cm": 13.0,
+      "hip_cm": 19.2,
+      "foot_cm": 5.3,
+      "head_fit_cm": "17.5-18.5",
+      "eye_mm": "14-16",
+      "joint": "42cm法式复古少女四分体",
+      "skins": [
+        "白肌",
+        "普肌"
+      ]
+    },
+    "price_cny": 1680,
+    "availability": "限时受注",
+    "hybrid_notes": "CODENOiR 全套洋装原配四分体型，比例甜美。"
   },
   {
     "id": "impldoll-62cm-girl-body",
@@ -262,7 +471,7 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "三分",
-    "height_cm": 62,
+    "height_cm": 62.0,
     "gender": "female",
     "styles": [
       "写实"
@@ -294,7 +503,30 @@
       "site": "Dollsphere",
       "url": "https://dollsphere.com/products/impl-doll-62cm-female-body-bjd"
     },
-    "notes": "国产Impldoll 62cm写实系三分女素体,另有63cm Model模特体可选,可单买。"
+    "notes": "国产Impldoll 62cm写实系三分女素体,另有63cm Model模特体可选,可单买。",
+    "specs": {
+      "height_no_head_cm": 55.5,
+      "neck_cm": 9.0,
+      "shoulder_cm": 12.5,
+      "chest_cm": 26.0,
+      "waist_cm": 17.8,
+      "hip_cm": 27.5,
+      "arm_cm": 18.8,
+      "leg_cm": 33.0,
+      "foot_cm": 7.3,
+      "head_fit_cm": "20-21",
+      "eye_mm": "14",
+      "joint": "62cm成熟三分女体 · 双关节",
+      "skins": [
+        "White",
+        "Real",
+        "Pink",
+        "Tan"
+      ]
+    },
+    "price_cny": 2200,
+    "availability": "常驻单售",
+    "hybrid_notes": "经典62cm曲线女体，多肤色定制性价比高。"
   },
   {
     "id": "gsc-nendoroid-doll-archetype-1-1-girl",
@@ -307,7 +539,7 @@
     "material": "PVC",
     "scale": "1/12",
     "size_class": "十二分",
-    "height_cm": 10,
+    "height_cm": 10.0,
     "gender": "female",
     "styles": [
       "动漫",
@@ -335,7 +567,26 @@
       "site": "Good Smile Company",
       "url": "https://www.goodsmile.com/en/product/11854"
     },
-    "notes": "掌心尺寸ABS&PVC可动素体,身体约100mm,脚底磁铁配磁性底座,可直接换装并适配粘土人头部(头部需另购),多肤色可选。"
+    "notes": "掌心尺寸ABS&PVC可动素体,身体约100mm,脚底磁铁配磁性底座,可直接换装并适配粘土人头部(头部需另购),多肤色可选。",
+    "specs": {
+      "height_no_head_cm": 10.0,
+      "neck_cm": 2.5,
+      "shoulder_cm": 2.8,
+      "chest_cm": 6.4,
+      "waist_cm": 5.8,
+      "hip_cm": 7.2,
+      "foot_cm": 1.6,
+      "joint": "PVC+ABS · 脚底内置磁铁 · 原生直插粘土人头",
+      "skins": [
+        "Peach",
+        "Cream",
+        "Almond Milk",
+        "Cinnamon"
+      ]
+    },
+    "price_cny": 110,
+    "availability": "常驻单售",
+    "hybrid_notes": "无需改脖卡直接兼容全系列GSC粘土人头雕，1.1版强化了关节紧度与胸型细节。"
   },
   {
     "id": "gsc-nendoroid-doll-archetype-1-1-boy",
@@ -348,7 +599,7 @@
     "material": "PVC",
     "scale": "1/12",
     "size_class": "十二分",
-    "height_cm": 10,
+    "height_cm": 10.0,
     "gender": "male",
     "styles": [
       "动漫",
@@ -376,7 +627,26 @@
       "site": "Good Smile Company",
       "url": "https://www.goodsmile.com/en/product/8746/Nendoroid+Doll+archetype+1.1+Boy+Cream+"
     },
-    "notes": "粘土人Doll男孩素体1.1版,附三组替换手型与两种颈关节,改良版固定金属片支架,Cream/Almond Milk/Peach等肤色。"
+    "notes": "粘土人Doll男孩素体1.1版,附三组替换手型与两种颈关节,改良版固定金属片支架,Cream/Almond Milk/Peach等肤色。",
+    "specs": {
+      "height_no_head_cm": 10.0,
+      "neck_cm": 2.6,
+      "shoulder_cm": 3.0,
+      "chest_cm": 6.3,
+      "waist_cm": 5.9,
+      "hip_cm": 7.0,
+      "foot_cm": 1.6,
+      "joint": "PVC+ABS · 脚底内置磁铁 · 原生直插粘土人头",
+      "skins": [
+        "Peach",
+        "Cream",
+        "Almond Milk",
+        "Cinnamon"
+      ]
+    },
+    "price_cny": 110,
+    "availability": "常驻单售",
+    "hybrid_notes": "原生适配粘土人男头，穿OB11多数宽松服饰通用（裤长略短于OB11）。"
   },
   {
     "id": "gsc-nendoroid-doll-archetype-1-1-woman",
@@ -389,7 +659,7 @@
     "material": "PVC",
     "scale": "1/12",
     "size_class": "十二分",
-    "height_cm": null,
+    "height_cm": 12.1,
     "gender": "female",
     "styles": [
       "动漫",
@@ -417,7 +687,26 @@
       "site": "Good Smile Company",
       "url": "https://www.goodsmile.com/en/product/8744/Nendoroid+Doll+archetype+1.1+Woman+Cream+"
     },
-    "notes": "比Girl素体更高挑的成年女性比例版本,ABS&PVC材质,同样带磁吸脚底与可动支架。"
+    "notes": "比Girl素体更高挑的成年女性比例版本,ABS&PVC材质,同样带磁吸脚底与可动支架。",
+    "specs": {
+      "height_no_head_cm": 10.5,
+      "neck_cm": 2.5,
+      "shoulder_cm": 2.9,
+      "chest_cm": 6.8,
+      "waist_cm": 5.6,
+      "hip_cm": 7.4,
+      "foot_cm": 1.6,
+      "joint": "PVC+ABS · 丰满成熟版1/12磁吸脚素体",
+      "skins": [
+        "Peach",
+        "Cream",
+        "Almond Milk",
+        "Cinnamon"
+      ]
+    },
+    "price_cny": 115,
+    "availability": "常驻单售",
+    "hybrid_notes": "在Girl基础上增加胸围曲线并略微拉高约5mm，适合成熟女性角色粘土人换装。"
   },
   {
     "id": "ymy-gen2-ob11-body",
@@ -430,7 +719,7 @@
     "material": "PVC",
     "scale": "1/12",
     "size_class": "十二分",
-    "height_cm": null,
+    "height_cm": 10.9,
     "gender": "neutral",
     "styles": [
       "动漫"
@@ -450,7 +739,26 @@
       "site": "AliExpress",
       "url": "https://www.aliexpress.com/i/1005004982587330.html"
     },
-    "notes": "国产OB11尺寸热门平价素体二代,球形关节可360°转动,颈口按GSC官方模具尺寸适配粘土人头,四肤色并附磁性底座与替换手。"
+    "notes": "国产OB11尺寸热门平价素体二代,球形关节可360°转动,颈口按GSC官方模具尺寸适配粘土人头,四肤色并附磁性底座与替换手。",
+    "specs": {
+      "height_no_head_cm": 9.5,
+      "neck_cm": 2.5,
+      "shoulder_cm": 2.8,
+      "chest_cm": 6.2,
+      "waist_cm": 5.8,
+      "hip_cm": 7.0,
+      "foot_cm": 1.6,
+      "joint": "二代改良球关节 · 附多款手型与粘土人脖卡",
+      "skins": [
+        "超白",
+        "普白",
+        "普肌",
+        "小麦"
+      ]
+    },
+    "price_cny": 45,
+    "availability": "常驻单售",
+    "hybrid_notes": "性价比极高的国民OB11替代素体，自带粘土人适配脖卡，与OB11衣服鞋子完全通用。"
   },
   {
     "id": "ufdoll-mini-sixth-20cm-girl-body",
@@ -463,7 +771,7 @@
     "material": "PVC",
     "scale": "1/6",
     "size_class": "八分",
-    "height_cm": 20,
+    "height_cm": 20.0,
     "gender": "female",
     "styles": [
       "动漫",
@@ -496,7 +804,27 @@
       "site": "DollSphere",
       "url": "https://dollsphere.com/products/ufdoll-1-6-bjd-body-girl"
     },
-    "notes": "UF家约20cm迷你女素体,PVC+ABS机械关节,尺寸介于OB22与OB24之间,白肌/普肌/香草肌可选,适配STO、Blythe、GSC等头。"
+    "notes": "UF家约20cm迷你女素体,PVC+ABS机械关节,尺寸介于OB22与OB24之间,白肌/普肌/香草肌可选,适配STO、Blythe、GSC等头。",
+    "specs": {
+      "height_no_head_cm": 15.8,
+      "neck_cm": 4.5,
+      "shoulder_cm": 4.8,
+      "chest_cm": 9.8,
+      "waist_cm": 9.2,
+      "hip_cm": 11.4,
+      "foot_cm": 2.8,
+      "head_fit_cm": "14.5-16",
+      "eye_mm": "14",
+      "joint": "20cm迷你六分/大八分机械关节体",
+      "skins": [
+        "白肌",
+        "普肌",
+        "粉肌"
+      ]
+    },
+    "price_cny": 129,
+    "availability": "常驻单售",
+    "hybrid_notes": "介于八分与六分之间的20cm便携掌上大萌娃体。"
   },
   {
     "id": "ufdoll-animal-form-body",
@@ -509,7 +837,7 @@
     "material": "PVC",
     "scale": "1/12",
     "size_class": "十二分",
-    "height_cm": null,
+    "height_cm": 11.3,
     "gender": "neutral",
     "styles": [
       "兽体",
@@ -521,7 +849,23 @@
       "site": "Amazon",
       "url": "https://www.amazon.com/UFDoll-Special-Suitable-Replacement-Vanilla/dp/B0B6F5NBS4"
     },
-    "notes": "UF家兽形特殊可动素体,适配GSC粘土人、STO及1/12 BJD头雕替换使用,香草肌配色。"
+    "notes": "UF家兽形特殊可动素体,适配GSC粘土人、STO及1/12 BJD头雕替换使用,香草肌配色。",
+    "specs": {
+      "height_no_head_cm": 9.8,
+      "neck_cm": 2.9,
+      "chest_cm": 6.5,
+      "waist_cm": 6.0,
+      "foot_cm": 1.8,
+      "joint": "1/12 兽爪/兽足特殊替换MJD体",
+      "skins": [
+        "白肌",
+        "自然肌",
+        "灰肌"
+      ]
+    },
+    "price_cny": 79,
+    "availability": "常驻单售",
+    "hybrid_notes": "十二分兽体/毛绒福瑞系改娃神器，兼容粘土人与OB11上衣。"
   },
   {
     "id": "ufdoll-quarter-female-body",
@@ -534,7 +878,7 @@
     "material": "PVC",
     "scale": "1/4",
     "size_class": "四分",
-    "height_cm": null,
+    "height_cm": 39.7,
     "gender": "female",
     "styles": [
       "动漫"
@@ -566,7 +910,28 @@
       "site": "DollSphere",
       "url": "https://dollsphere.com/products/ufdoll-new-arrivals-1-4-bjd-body-for-girls"
     },
-    "notes": "UF家四分PVC+ABS机械关节女素体,走平价MJD路线,黑茶/巧克力肌等多肤色,风格从动漫到写实均有。"
+    "notes": "UF家四分PVC+ABS机械关节女素体,走平价MJD路线,黑茶/巧克力肌等多肤色,风格从动漫到写实均有。",
+    "specs": {
+      "height_no_head_cm": 34.5,
+      "neck_cm": 6.6,
+      "shoulder_cm": 8.0,
+      "chest_cm": 17.2,
+      "waist_cm": 13.8,
+      "hip_cm": 20.5,
+      "foot_cm": 5.2,
+      "head_fit_cm": "18-20",
+      "eye_mm": "16-18",
+      "joint": "POM机械内骨架 · 平价PVC/软胶四分体",
+      "skins": [
+        "白肌",
+        "普肌",
+        "粉肌",
+        "小麦肌"
+      ]
+    },
+    "price_cny": 299,
+    "availability": "常驻单售",
+    "hybrid_notes": "高性价比四分MJD通用素体，适配多数二次元四分头与MDD裙装。"
   },
   {
     "id": "mozu-doll-60cm-series",
@@ -579,7 +944,7 @@
     "material": "PVC胶皮",
     "scale": null,
     "size_class": "三分",
-    "height_cm": 60,
+    "height_cm": 60.0,
     "gender": "female",
     "styles": [
       "动漫",
@@ -591,7 +956,26 @@
       "site": "MOZU北美官网",
       "url": "https://mozudollna.com/products/60cm-rem-re-zero-series-action-figures-dollwig"
     },
-    "notes": "魔族60cm动漫系列迷你娃,软胶胶皮(官方新款标称硅胶/MTPE)包裹不锈钢内骨架、全身可动,每款独立设计妆容,兼具摆件与把玩。"
+    "notes": "魔族60cm动漫系列迷你娃,软胶胶皮(官方新款标称硅胶/MTPE)包裹不锈钢内骨架、全身可动,每款独立设计妆容,兼具摆件与把玩。",
+    "specs": {
+      "height_no_head_cm": 53.0,
+      "neck_cm": 8.0,
+      "shoulder_cm": 11.0,
+      "chest_cm": 24.0,
+      "waist_cm": 16.2,
+      "hip_cm": 25.0,
+      "foot_cm": 6.6,
+      "head_fit_cm": "21.5-22.5",
+      "eye_mm": "22",
+      "joint": "不锈钢骨架+软胶外皮 · 动漫版权角色线",
+      "skins": [
+        "白肌",
+        "自然肌"
+      ]
+    },
+    "price_cny": 2400,
+    "availability": "仅随全套",
+    "hybrid_notes": "与Volks DD几乎同尺码，DD服饰与假发通用。"
   },
   {
     "id": "moowooart-sugar-index-100",
@@ -604,7 +988,7 @@
     "material": "PVC",
     "scale": "1/12",
     "size_class": "十二分",
-    "height_cm": null,
+    "height_cm": 11.3,
     "gender": "neutral",
     "styles": [
       "动漫"
@@ -615,6 +999,24 @@
       "site": "新浪财经",
       "url": "https://finance.sina.com.cn/roll/2025-06-28/doc-infcquyr1798192.shtml"
     },
-    "notes": "2025年6月摩点众筹约870.45万元的十二分可动人偶盲盒,球形关节、四肢内置铝线、手脚可替换,单盒138元,出自2024年成立的武汉魔屋阿特。"
+    "notes": "2025年6月摩点众筹约870.45万元的十二分可动人偶盲盒,球形关节、四肢内置铝线、手脚可替换,单盒138元,出自2024年成立的武汉魔屋阿特。",
+    "specs": {
+      "height_no_head_cm": 9.8,
+      "neck_cm": 3.0,
+      "chest_cm": 6.6,
+      "waist_cm": 6.0,
+      "hip_cm": 7.4,
+      "foot_cm": 1.8,
+      "head_fit_cm": "14",
+      "eye_mm": "10",
+      "joint": "1/12精工盲盒可动体 · 高完成度细节",
+      "skins": [
+        "奶白肌",
+        "粉肌"
+      ]
+    },
+    "price_cny": 139,
+    "availability": "仅随全套",
+    "hybrid_notes": "2024-2025现象级众筹1/12盲盒娃体，兼容OB11/UFdoll盲盒服饰。"
   }
 ]

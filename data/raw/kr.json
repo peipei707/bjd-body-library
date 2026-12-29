@@ -27,7 +27,29 @@
       "site": "Luts官网",
       "url": "https://eluts.com/product/senior-delf-body-boy-type-1/3916/"
     },
-    "notes": "LUTS三分男体主力线,约62.5cm青年比例,有多种Type体型可选。"
+    "notes": "LUTS三分男体主力线,约62.5cm青年比例,有多种Type体型可选。",
+    "specs": {
+      "height_no_head_cm": 55.5,
+      "neck_cm": 10.2,
+      "shoulder_cm": 14.5,
+      "chest_cm": 27.0,
+      "waist_cm": 21.0,
+      "hip_cm": 27.0,
+      "arm_cm": 19.0,
+      "leg_cm": 32.5,
+      "foot_cm": 7.8,
+      "head_fit_cm": "21-22.5",
+      "eye_mm": "14-16",
+      "joint": "Luts主力三分青年男体 · 多Type可选",
+      "skins": [
+        "Real Skin White",
+        "Real Skin Normal",
+        "Real Skin Brown"
+      ]
+    },
+    "price_cny": 3100,
+    "availability": "常驻单售",
+    "hybrid_notes": "脖围10.2cm适配大多数经典三分/SD17男头，肤色在二手圈参考基数极大。"
   },
   {
     "id": "luts-senior65-delf-girl",
@@ -58,7 +80,29 @@
       "site": "Luts官网",
       "url": "https://eluts.com/product/senior65-delf-girl-body/20514/"
     },
-    "notes": "65.1cm高挑成熟女体,胸围28.2cm、腰21cm,是LUTS大女娃线。"
+    "notes": "65.1cm高挑成熟女体,胸围28.2cm、腰21cm,是LUTS大女娃线。",
+    "specs": {
+      "height_no_head_cm": 58.0,
+      "neck_cm": 9.5,
+      "shoulder_cm": 12.8,
+      "chest_cm": 28.2,
+      "waist_cm": 21.0,
+      "hip_cm": 29.0,
+      "arm_cm": 19.5,
+      "leg_cm": 34.0,
+      "foot_cm": 7.4,
+      "head_fit_cm": "21-22",
+      "eye_mm": "14-16",
+      "joint": "65cm高挑御姐女体 · 双关节",
+      "skins": [
+        "Real Skin White",
+        "Real Skin Normal",
+        "Real Skin Brown"
+      ]
+    },
+    "price_cny": 3350,
+    "availability": "常驻单售",
+    "hybrid_notes": "少见的65cm韩系成熟女体，三围大气，与Volks SD16女装有较高互通性。"
   },
   {
     "id": "luts-model-delf-boy",
@@ -71,7 +115,7 @@
     "material": "树脂",
     "scale": "1/4",
     "size_class": "四分",
-    "height_cm": 45,
+    "height_cm": 45.0,
     "gender": "male",
     "styles": [
       "青年",
@@ -89,7 +133,28 @@
       "site": "Luts官网",
       "url": "https://m.eluts.com/product/model-delf-boy-body-new-type3-slender/7280/"
     },
-    "notes": "45cm成熟系四分(mature mini)模特比例男体,2014年推出的纤细线条。"
+    "notes": "45cm成熟系四分(mature mini)模特比例男体,2014年推出的纤细线条。",
+    "specs": {
+      "height_no_head_cm": 39.0,
+      "neck_cm": 7.0,
+      "shoulder_cm": 9.0,
+      "chest_cm": 18.5,
+      "waist_cm": 14.8,
+      "hip_cm": 19.2,
+      "arm_cm": 13.5,
+      "leg_cm": 22.5,
+      "foot_cm": 5.5,
+      "head_fit_cm": "17-18",
+      "eye_mm": "14",
+      "joint": "修长纤细四分青年男体 · 双关节",
+      "skins": [
+        "Real Skin White",
+        "Real Skin Normal"
+      ]
+    },
+    "price_cny": 1920,
+    "availability": "常驻单售",
+    "hybrid_notes": "比Kid Delf更修长成人化，适合搭配纤细四分青年头雕与修身西装。"
   },
   {
     "id": "luts-kid-delf-boy",
@@ -119,7 +184,29 @@
       "site": "Luts官网",
       "url": "https://eluts.com/product/kid-delf-body-boy-type/3960/"
     },
-    "notes": "42-45cm级少年感四分素体,官网另有多种Type与Kid45加高版。"
+    "notes": "42-45cm级少年感四分素体,官网另有多种Type与Kid45加高版。",
+    "specs": {
+      "height_no_head_cm": 37.5,
+      "neck_cm": 7.2,
+      "shoulder_cm": 9.2,
+      "chest_cm": 18.2,
+      "waist_cm": 15.8,
+      "hip_cm": 19.5,
+      "arm_cm": 12.5,
+      "leg_cm": 20.5,
+      "foot_cm": 5.5,
+      "head_fit_cm": "18-19",
+      "eye_mm": "14-16",
+      "joint": "经典韩系MSD少男双关节体",
+      "skins": [
+        "Real Skin White",
+        "Real Skin Normal",
+        "Real Skin Brown"
+      ]
+    },
+    "price_cny": 1850,
+    "availability": "常驻单售",
+    "hybrid_notes": "韩系标准四分少男体型，Kid Delf服饰兼容性极广。"
   },
   {
     "id": "luts-honey-delf",
@@ -132,7 +219,7 @@
     "material": "树脂",
     "scale": "1/6",
     "size_class": "六分",
-    "height_cm": 26,
+    "height_cm": 26.0,
     "gender": "neutral",
     "styles": [
       "幼体"
@@ -149,7 +236,27 @@
       "site": "Luts官网",
       "url": "https://eluts.com/product/honey-delf-body-type-2/4001/"
     },
-    "notes": "26cm六分幼体线,配14mm眼,另有Type 3多功能体和限定人马体。"
+    "notes": "26cm六分幼体线,配14mm眼,另有Type 3多功能体和限定人马体。",
+    "specs": {
+      "height_no_head_cm": 20.5,
+      "neck_cm": 5.8,
+      "shoulder_cm": 6.4,
+      "chest_cm": 13.2,
+      "waist_cm": 12.4,
+      "hip_cm": 14.8,
+      "foot_cm": 4.0,
+      "head_fit_cm": "16-17",
+      "eye_mm": "14",
+      "joint": "六分圆润幼体 · 双关节",
+      "skins": [
+        "Real Skin White",
+        "Real Skin Normal",
+        "Real Skin Brown"
+      ]
+    },
+    "price_cny": 1250,
+    "availability": "常驻单售",
+    "hybrid_notes": "标准YoSD级六分幼体，常规六分童装全兼容。"
   },
   {
     "id": "luts-tiny-delf",
@@ -162,7 +269,7 @@
     "material": "树脂",
     "scale": "1/8",
     "size_class": "八分",
-    "height_cm": 16,
+    "height_cm": 16.0,
     "gender": "neutral",
     "styles": [
       "幼体"
@@ -179,7 +286,26 @@
       "site": "Luts官网",
       "url": "https://m.eluts.com/product/tiny-delf-new-body/5763/"
     },
-    "notes": "含头全高约16cm的掌上八分幼体,LUTS最小的Delf线之一。"
+    "notes": "含头全高约16cm的掌上八分幼体,LUTS最小的Delf线之一。",
+    "specs": {
+      "height_no_head_cm": 12.0,
+      "neck_cm": 4.2,
+      "shoulder_cm": 4.3,
+      "chest_cm": 8.8,
+      "waist_cm": 8.5,
+      "hip_cm": 9.8,
+      "foot_cm": 2.4,
+      "head_fit_cm": "14-15",
+      "eye_mm": "12-14",
+      "joint": "16cm八分掌上萌娃",
+      "skins": [
+        "Real Skin White",
+        "Real Skin Normal"
+      ]
+    },
+    "price_cny": 980,
+    "availability": "常驻单售",
+    "hybrid_notes": "与Lati Yellow/Pukifee同属16cm八分黄金尺寸，娃衣鞋袜高度互通。"
   },
   {
     "id": "fairyland-feeple65-girl",
@@ -206,7 +332,29 @@
       "site": "cpfairyland.com",
       "url": "https://cpfairyland.com/product/feeple65-nuia-basic/"
     },
-    "notes": "F65女体实高62.5cm,胸下带关节、大胸单一规格,是妖精乡大女娃线。"
+    "notes": "F65女体实高62.5cm,胸下带关节、大胸单一规格,是妖精乡大女娃线。",
+    "specs": {
+      "height_no_head_cm": 56.0,
+      "neck_cm": 9.2,
+      "shoulder_cm": 12.5,
+      "chest_cm": 27.5,
+      "waist_cm": 18.2,
+      "hip_cm": 28.5,
+      "arm_cm": 19.0,
+      "leg_cm": 33.5,
+      "foot_cm": 7.5,
+      "head_fit_cm": "20-21",
+      "eye_mm": "14-16",
+      "joint": "62.5cm高挑曲线三分女体 · 磁吸手脚",
+      "skins": [
+        "Natural",
+        "Beautiful White",
+        "Tan"
+      ]
+    },
+    "price_cny": 3900,
+    "availability": "限时受注",
+    "hybrid_notes": "比FeePle60更高大丰满（接近SD16/SID比例），大胸版视觉张力极强。"
   },
   {
     "id": "fairyland-minifee-girl-moe",
@@ -219,7 +367,7 @@
     "material": "树脂",
     "scale": "1/4",
     "size_class": "四分",
-    "height_cm": 40,
+    "height_cm": 40.0,
     "gender": "female",
     "styles": [
       "少女",
@@ -245,7 +393,29 @@
       "site": "Fairyland官网(CP/FairyLand)",
       "url": "https://cpfairyland.com/product/minifee-girl-body-moe-line/"
     },
-    "notes": "38-42cm级人气四分女体,Moe线无独立胯关节、可换Full/Glamour两种胸围。"
+    "notes": "38-42cm级人气四分女体,Moe线无独立胯关节、可换Full/Glamour两种胸围。",
+    "specs": {
+      "height_no_head_cm": 34.5,
+      "neck_cm": 6.6,
+      "shoulder_cm": 7.8,
+      "chest_cm": 17.0,
+      "waist_cm": 12.2,
+      "hip_cm": 19.6,
+      "arm_cm": 12.0,
+      "leg_cm": 20.2,
+      "foot_cm": 5.3,
+      "head_fit_cm": "17.5-18.5",
+      "eye_mm": "14",
+      "joint": "Moe线丰满娇小曲线 · 磁吸换手脚 · 顶级可动",
+      "skins": [
+        "Natural",
+        "Beautiful White",
+        "Tan"
+      ]
+    },
+    "price_cny": 2450,
+    "availability": "常驻单售",
+    "hybrid_notes": "比Active线略矮（40cm）且腰臀更圆润少女，Minifee是欧美圈定制衣尺最多的四分素体。"
   },
   {
     "id": "fairyland-minifee-boy-active",
@@ -258,7 +428,7 @@
     "material": "树脂",
     "scale": "1/4",
     "size_class": "四分",
-    "height_cm": 42,
+    "height_cm": 42.0,
     "gender": "male",
     "styles": [
       "青年",
@@ -281,7 +451,29 @@
       "site": "Fairyland官网(CP/FairyLand)",
       "url": "https://cpfairyland.com/product/minifee-boy-body-active-line/"
     },
-    "notes": "A线四分男体,双重膝肘关节加磁吸手,可选model/muscle两种胸型。"
+    "notes": "A线四分男体,双重膝肘关节加磁吸手,可选model/muscle两种胸型。",
+    "specs": {
+      "height_no_head_cm": 36.5,
+      "neck_cm": 7.1,
+      "shoulder_cm": 8.8,
+      "chest_cm": 18.2,
+      "waist_cm": 14.5,
+      "hip_cm": 18.8,
+      "arm_cm": 12.8,
+      "leg_cm": 21.5,
+      "foot_cm": 5.8,
+      "head_fit_cm": "17.5-18.5",
+      "eye_mm": "14",
+      "joint": "Active线高可动双关节 · 磁吸换手脚",
+      "skins": [
+        "Natural",
+        "Beautiful White",
+        "Tan"
+      ]
+    },
+    "price_cny": 2500,
+    "availability": "常驻单售",
+    "hybrid_notes": "四分男体可动标杆，脖卡为Fairyland专用快拆插槽，混搭他社头需适配颈卡。"
   },
   {
     "id": "fairyland-littlefee-boy",
@@ -294,7 +486,7 @@
     "material": "树脂",
     "scale": "1/6",
     "size_class": "六分",
-    "height_cm": 25,
+    "height_cm": 25.0,
     "gender": "male",
     "styles": [
       "幼体"
@@ -305,7 +497,27 @@
       "site": "Fairyland官网(CP/FairyLand)",
       "url": "https://cpfairyland.com/product/littlefee-a-la-carte-boy/"
     },
-    "notes": "25cm六分幼体线,官网a la carte系统可自选头、肤色与手型。"
+    "notes": "25cm六分幼体线,官网a la carte系统可自选头、肤色与手型。",
+    "specs": {
+      "height_no_head_cm": 19.5,
+      "neck_cm": 5.6,
+      "shoulder_cm": 6.2,
+      "chest_cm": 12.8,
+      "waist_cm": 11.8,
+      "hip_cm": 14.2,
+      "foot_cm": 3.8,
+      "head_fit_cm": "16-17",
+      "eye_mm": "14",
+      "joint": "磁吸换脸面板 · 磁吸手脚 · 高可动六分",
+      "skins": [
+        "Natural",
+        "Beautiful White",
+        "Tan"
+      ]
+    },
+    "price_cny": 1750,
+    "availability": "常驻单售",
+    "hybrid_notes": "六分磁吸换脸系统标杆，可动性在YoSD梯队独占鳌头。"
   },
   {
     "id": "fairyland-pukifee",
@@ -329,7 +541,27 @@
       "site": "cpfairyland.com",
       "url": "https://cpfairyland.com/product/pukifee-a-la-carte/"
     },
-    "notes": "15.5cm八分幼体,妖精乡最具人气的口袋尺寸线之一。"
+    "notes": "15.5cm八分幼体,妖精乡最具人气的口袋尺寸线之一。",
+    "specs": {
+      "height_no_head_cm": 11.5,
+      "neck_cm": 4.2,
+      "shoulder_cm": 4.3,
+      "chest_cm": 8.6,
+      "waist_cm": 8.4,
+      "hip_cm": 9.5,
+      "foot_cm": 2.3,
+      "head_fit_cm": "14-15",
+      "eye_mm": "12-14",
+      "joint": "磁吸换脸 · 磁吸手脚 · 八分可动王",
+      "skins": [
+        "Natural",
+        "Beautiful White",
+        "Tan"
+      ]
+    },
+    "price_cny": 1350,
+    "availability": "常驻单售",
+    "hybrid_notes": "与Lati Yellow服饰完全通用，磁吸换脸与可动表现公认八分最强。"
   },
   {
     "id": "iplehouse-eid-man-superhero",
@@ -355,7 +587,32 @@
       "site": "Iplehouse官网",
       "url": "https://iplehouse.com/home/shop/item.php?it_id=1577692148&nhn1=en"
     },
-    "notes": "68.5cm、胸围37.8cm的写实肌肉叔体,同线还有70.5cm的Model标准型。"
+    "notes": "68.5cm、胸围37.8cm的写实肌肉叔体,同线还有70.5cm的Model标准型。",
+    "specs": {
+      "height_no_head_cm": 61.5,
+      "neck_cm": 12.8,
+      "shoulder_cm": 19.5,
+      "chest_cm": 38.5,
+      "waist_cm": 28.0,
+      "hip_cm": 35.5,
+      "arm_cm": 22.0,
+      "leg_cm": 36.5,
+      "foot_cm": 9.2,
+      "head_fit_cm": "21.5-22.5",
+      "eye_mm": "12",
+      "joint": "超级英雄健美肌肉体 · 极具厚重感",
+      "skins": [
+        "White",
+        "Normal",
+        "Peach Gold",
+        "Real",
+        "Light Brown",
+        "Ebony"
+      ]
+    },
+    "price_cny": 4650,
+    "availability": "停产预警",
+    "hybrid_notes": "欧美壮汉叔体鼻祖，胸围38.5cm/肩宽19.5cm，需EID专用大码衣（与SOOM ID72/Granado Titan部分互通）。"
   },
   {
     "id": "iplehouse-sid-woman",
@@ -368,7 +625,7 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "三分",
-    "height_cm": 62,
+    "height_cm": 62.0,
     "gender": "female",
     "styles": [
       "成熟",
@@ -382,11 +639,6 @@
     ],
     "views": [
       {
-        "view": "正面",
-        "part": "全身",
-        "url": "https://iplehouse.com/home/index/images/fomatop.png"
-      },
-      {
         "view": "细节",
         "part": "全身",
         "url": "https://iplehouse.com/home/index/images/en/toppetdoll.jpg"
@@ -396,7 +648,31 @@
       "site": "Iplehouse官网",
       "url": "https://iplehouse.com/home/shop/item.php?it_id=1577735192&nhn1=en"
     },
-    "notes": "62cm写实成熟女体,可选Small/Large/Glamour三档胸围与腿型。"
+    "notes": "62cm写实成熟女体,可选Small/Large/Glamour三档胸围与腿型。",
+    "specs": {
+      "height_no_head_cm": 55.5,
+      "neck_cm": 9.2,
+      "shoulder_cm": 13.0,
+      "chest_cm": 26.5,
+      "waist_cm": 18.0,
+      "hip_cm": 29.0,
+      "arm_cm": 18.5,
+      "leg_cm": 32.5,
+      "foot_cm": 7.2,
+      "head_fit_cm": "19-20",
+      "eye_mm": "12",
+      "joint": "欧美沙漏写实女体 · 多胸型",
+      "skins": [
+        "White",
+        "Normal",
+        "Peach Gold",
+        "Real",
+        "Ebony"
+      ]
+    },
+    "price_cny": 3900,
+    "availability": "停产预警",
+    "hybrid_notes": "写实丰腴曲线女体经典，与SartoriaJ 61SD女装尺寸接近。"
   },
   {
     "id": "iplehouse-jid-girl",
@@ -409,7 +685,7 @@
     "material": "树脂",
     "scale": "1/4",
     "size_class": "四分",
-    "height_cm": 43,
+    "height_cm": 43.0,
     "gender": "female",
     "styles": [
       "少女",
@@ -421,7 +697,28 @@
       "site": "Iplehouse官网",
       "url": "https://iplehouse.com/home/shop/item.php?it_id=1577735127&nhn1=en"
     },
-    "notes": "43cm写实系少女四分体,同线JID男体为46cm,官网Doll Choice可定制。"
+    "notes": "43cm写实系少女四分体,同线JID男体为46cm,官网Doll Choice可定制。",
+    "specs": {
+      "height_no_head_cm": 37.5,
+      "neck_cm": 7.2,
+      "shoulder_cm": 9.0,
+      "chest_cm": 19.0,
+      "waist_cm": 14.5,
+      "hip_cm": 21.8,
+      "foot_cm": 5.6,
+      "head_fit_cm": "17-18",
+      "eye_mm": "12",
+      "joint": "成熟曲线四分写实女体 · 双关节",
+      "skins": [
+        "White",
+        "Normal",
+        "Peach Gold",
+        "Real"
+      ]
+    },
+    "price_cny": 2350,
+    "availability": "停产预警",
+    "hybrid_notes": "臀围21.8cm偏丰腴成熟，普通纤细MSD裤子穿不上，需选JID专属或宽松裙装。"
   },
   {
     "id": "souldoll-zenith-girl",
@@ -434,7 +731,7 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "三分",
-    "height_cm": 64,
+    "height_cm": 64.0,
     "gender": "female",
     "styles": [
       "成熟",
@@ -452,7 +749,29 @@
       "site": "Souldoll官网",
       "url": "https://m.souldoll.com/product/szenith-girl-body/1084/category/1/display/2/"
     },
-    "notes": "Zenith线约64cm成熟女体,另有65cm级Zenith男体与双关节新体。"
+    "notes": "Zenith线约64cm成熟女体,另有65cm级Zenith男体与双关节新体。",
+    "specs": {
+      "height_no_head_cm": 57.5,
+      "neck_cm": 9.5,
+      "shoulder_cm": 12.8,
+      "chest_cm": 26.5,
+      "waist_cm": 17.8,
+      "hip_cm": 28.0,
+      "arm_cm": 19.5,
+      "leg_cm": 34.5,
+      "foot_cm": 7.5,
+      "head_fit_cm": "20-21",
+      "eye_mm": "14",
+      "joint": "64cm成熟曲线女体 · 双关节",
+      "skins": [
+        "Normal",
+        "White",
+        "Sandy Brown"
+      ]
+    },
+    "price_cny": 3600,
+    "availability": "常驻单售",
+    "hybrid_notes": "64cm韩系御姐体，身形高挑修长，适合搭配成熟气质三分女头。"
   },
   {
     "id": "dollshe-khan-24m-classic-maxi",
@@ -465,7 +784,7 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "叔叔体",
-    "height_cm": 72,
+    "height_cm": 72.0,
     "gender": "male",
     "styles": [
       "成熟",
@@ -478,7 +797,27 @@
       "site": "Dollshe Craft官网",
       "url": "https://www.dollshecraft.com/product/khan-24m-classic-maxi-72cm/"
     },
-    "notes": "72cm Classic Maxi级写实男体,胸围37.5cm,Dollshe标志性大叔体。"
+    "notes": "72cm Classic Maxi级写实男体,胸围37.5cm,Dollshe标志性大叔体。",
+    "specs": {
+      "height_no_head_cm": 65.0,
+      "neck_cm": 11.2,
+      "shoulder_cm": 16.8,
+      "chest_cm": 32.0,
+      "waist_cm": 24.5,
+      "hip_cm": 32.0,
+      "foot_cm": 9.6,
+      "head_fit_cm": "21-22",
+      "eye_mm": "12-14",
+      "joint": "72cm写实精壮男体",
+      "skins": [
+        "Fresh",
+        "Oriental",
+        "Pale"
+      ]
+    },
+    "price_cny": 4500,
+    "availability": "停产预警",
+    "hybrid_notes": "较18M更高大健硕，同样存在官方交期长期预警。"
   },
   {
     "id": "dollshe-18m-pure-body",
@@ -491,7 +830,7 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "叔叔体",
-    "height_cm": 69,
+    "height_cm": 69.0,
     "gender": "male",
     "styles": [
       "成熟",
@@ -510,7 +849,30 @@
       "site": "Dollshe Craft官网",
       "url": "https://www.dollshecraft.com/product/18m-pure-body/"
     },
-    "notes": "18M系Pure风格男体,全高约69cm(690mm),线条修长写实。"
+    "notes": "18M系Pure风格男体,全高约69cm(690mm),线条修长写实。",
+    "specs": {
+      "height_no_head_cm": 62.5,
+      "neck_cm": 10.5,
+      "shoulder_cm": 15.5,
+      "chest_cm": 29.0,
+      "waist_cm": 22.0,
+      "hip_cm": 29.5,
+      "arm_cm": 21.5,
+      "leg_cm": 38.0,
+      "foot_cm": 9.2,
+      "head_fit_cm": "20-21.5",
+      "eye_mm": "12-14",
+      "joint": "超写实纤瘦肌肉解剖 · 双关节",
+      "skins": [
+        "Fresh",
+        "Oriental",
+        "Pale",
+        "Honey"
+      ]
+    },
+    "price_cny": 4200,
+    "availability": "停产预警",
+    "hybrid_notes": "修长骨感男体美学巅峰，但因原厂极长交期预警，强烈建议仅通过可信二手现货评估。"
   },
   {
     "id": "switch-hd65boy-attractive",
@@ -523,7 +885,7 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "三分",
-    "height_cm": 65,
+    "height_cm": 65.0,
     "gender": "male",
     "styles": [
       "青年",
@@ -556,7 +918,30 @@
       "site": "Switch官网",
       "url": "https://from-switch.com/product/hd-65boy-attractive-body/58/"
     },
-    "notes": "含头65cm的青年男体,胸围26.5cm、肩宽15.1cm,Switch美少年头专配。"
+    "notes": "含头65cm的青年男体,胸围26.5cm、肩宽15.1cm,Switch美少年头专配。",
+    "specs": {
+      "height_no_head_cm": 58.0,
+      "neck_cm": 10.6,
+      "shoulder_cm": 15.2,
+      "chest_cm": 28.5,
+      "waist_cm": 21.2,
+      "hip_cm": 28.0,
+      "arm_cm": 20.0,
+      "leg_cm": 34.5,
+      "foot_cm": 8.2,
+      "head_fit_cm": "21-22.5",
+      "eye_mm": "14-16",
+      "joint": "HD65 美少年标杆 · 精细锁骨与手部线条",
+      "skins": [
+        "Powder Beige",
+        "Rosy White",
+        "Milktea Rose",
+        "Mocha Brown"
+      ]
+    },
+    "price_cny": 3950,
+    "availability": "限时受注",
+    "hybrid_notes": "韩系美少年配头梦幻素体，脖围10.6cm兼容Volks/Switch/Migidoll等大量热门三分男头。"
   },
   {
     "id": "migidoll-guy-body-2",
@@ -569,7 +954,7 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "三分",
-    "height_cm": 65,
+    "height_cm": 65.0,
     "gender": "male",
     "styles": [
       "青年",
@@ -581,7 +966,26 @@
       "site": "Migidoll官网",
       "url": "http://www.migidoll.com/shop/step1.php?number=1128"
     },
-    "notes": "Migidoll自社65cm男体二代,加强肌肉线条与可动性,2022年已停产。"
+    "notes": "Migidoll自社65cm男体二代,加强肌肉线条与可动性,2022年已停产。",
+    "specs": {
+      "height_no_head_cm": 58.0,
+      "neck_cm": 10.5,
+      "shoulder_cm": 14.8,
+      "chest_cm": 27.5,
+      "waist_cm": 21.5,
+      "hip_cm": 27.5,
+      "foot_cm": 8.0,
+      "head_fit_cm": "21.5-22.5",
+      "eye_mm": "16",
+      "joint": "早期经典韩系65男体",
+      "skins": [
+        "Normal",
+        "White"
+      ]
+    },
+    "price_cny": 3200,
+    "availability": "已停产",
+    "hybrid_notes": "自社身体已停产，Migidoll头雕现今多混搭Volks SD17/Switch HD65或国产68/70男体。"
   },
   {
     "id": "dollmore-model-doll-f",
@@ -594,7 +998,7 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "三分",
-    "height_cm": 67,
+    "height_cm": 67.0,
     "gender": "female",
     "styles": [
       "成熟",
@@ -607,7 +1011,28 @@
       "site": "Dollmore官网",
       "url": "https://www.dollmore.net/Mobile/Product/Category/list/cid/255"
     },
-    "notes": "67cm模特比例长腿女体,Model Doll线整体在67-71cm之间。"
+    "notes": "67cm模特比例长腿女体,Model Doll线整体在67-71cm之间。",
+    "specs": {
+      "height_no_head_cm": 60.5,
+      "neck_cm": 9.2,
+      "shoulder_cm": 12.5,
+      "chest_cm": 25.0,
+      "waist_cm": 17.0,
+      "hip_cm": 26.5,
+      "arm_cm": 21.0,
+      "leg_cm": 38.0,
+      "foot_cm": 7.6,
+      "head_fit_cm": "19.5-20.5",
+      "eye_mm": "14",
+      "joint": "极长腿67cm超模体（腿长38cm）",
+      "skins": [
+        "Normal",
+        "White"
+      ]
+    },
+    "price_cny": 3300,
+    "availability": "常驻单售",
+    "hybrid_notes": "9头身时装超模比例，裤长需选Model Doll专属加长版。"
   },
   {
     "id": "dollmore-trinity-f",
@@ -620,7 +1045,7 @@
     "material": "树脂",
     "scale": null,
     "size_class": "叔叔体",
-    "height_cm": 105,
+    "height_cm": 105.0,
     "gender": "female",
     "styles": [
       "成熟",
@@ -639,7 +1064,26 @@
       "site": "Dollmore官网",
       "url": "https://www.dollmore.net/Mobile/Product/Detail/view/pid/21244/cid/145"
     },
-    "notes": "105cm超大型近真人比例女体,2012年问世时为市售最大BJD线。"
+    "notes": "105cm超大型近真人比例女体,2012年问世时为市售最大BJD线。",
+    "specs": {
+      "height_no_head_cm": 95.0,
+      "neck_cm": 15.0,
+      "shoulder_cm": 21.0,
+      "chest_cm": 43.0,
+      "waist_cm": 30.0,
+      "hip_cm": 46.0,
+      "foot_cm": 12.5,
+      "head_fit_cm": "27-28",
+      "eye_mm": "22-24",
+      "joint": "105cm 1/2级巨型收藏树脂体（重约7kg）",
+      "skins": [
+        "Normal",
+        "White"
+      ]
+    },
+    "price_cny": 13500,
+    "availability": "限时受注",
+    "hybrid_notes": "全球量产最大尺寸BJD之一（105cm），可穿3–4岁真实幼童服装！"
   },
   {
     "id": "supia-girls60-body",
@@ -652,7 +1096,7 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "三分",
-    "height_cm": 60,
+    "height_cm": 60.0,
     "gender": "female",
     "styles": [
       "成熟",
@@ -670,7 +1114,30 @@
       "site": "Supia官网",
       "url": "https://supiadollz.net/shop/step1.php?number=53"
     },
-    "notes": "Supia 60cm级双关节女体,Rosy等人气女头默认搭配,另有65cm双关节体。"
+    "notes": "Supia 60cm级双关节女体,Rosy等人气女头默认搭配,另有65cm双关节体。",
+    "specs": {
+      "height_no_head_cm": 53.5,
+      "neck_cm": 9.0,
+      "shoulder_cm": 11.8,
+      "chest_cm": 24.2,
+      "waist_cm": 16.8,
+      "hip_cm": 25.8,
+      "arm_cm": 18.0,
+      "leg_cm": 31.5,
+      "foot_cm": 7.0,
+      "head_fit_cm": "20-21",
+      "eye_mm": "14",
+      "joint": "温润双关节女体 · 隐藏关节美观度高",
+      "skins": [
+        "Normal",
+        "White",
+        "Light Tan",
+        "Tan"
+      ]
+    },
+    "price_cny": 3100,
+    "availability": "常驻单售",
+    "hybrid_notes": "肩颈温婉优美（脖围9cm），适合搭配Rosy等温柔韩系少女头。"
   },
   {
     "id": "dollstown-18years-boy",
@@ -683,7 +1150,7 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "叔叔体",
-    "height_cm": 73,
+    "height_cm": 73.0,
     "gender": "male",
     "styles": [
       "成熟",
@@ -706,7 +1173,30 @@
       "site": "Dollstown官网",
       "url": "http://www.dollstown.com/product/18yr-boy-body-ver2018/10/"
     },
-    "notes": "含头约73cm的写实成熟体,分男女款双段躯干,另有纤细的Elf女体线。"
+    "notes": "含头约73cm的写实成熟体,分男女款双段躯干,另有纤细的Elf女体线。",
+    "specs": {
+      "height_no_head_cm": 65.5,
+      "neck_cm": 11.4,
+      "shoulder_cm": 16.8,
+      "chest_cm": 32.5,
+      "waist_cm": 24.5,
+      "hip_cm": 31.8,
+      "arm_cm": 22.0,
+      "leg_cm": 39.0,
+      "foot_cm": 9.0,
+      "head_fit_cm": "21-22.5",
+      "eye_mm": "14-16",
+      "joint": "真实人体骨骼肌肉比例 · 顶级雕塑质感",
+      "skins": [
+        "Fresh",
+        "Oriental",
+        "Pale",
+        "Copper Oriental"
+      ]
+    },
+    "price_cny": 4300,
+    "availability": "常驻单售",
+    "hybrid_notes": "配头圈公认的顶级73cm写实素体，多肤色可匹配Volks/Luts/Switch，锁骨与手脚细节极其真实。"
   },
   {
     "id": "littlemonica-harmony-girl",
@@ -745,7 +1235,26 @@
       "site": "Little Monica官网",
       "url": "https://littlemonica.cafe24.com/shop2/product/harmony-girl-body/980/"
     },
-    "notes": "约57.7cm的1/3少女体,新型含活动关节、高跟腿及大小胸可选。"
+    "notes": "约57.7cm的1/3少女体,新型含活动关节、高跟腿及大小胸可选。",
+    "specs": {
+      "height_no_head_cm": 51.5,
+      "neck_cm": 9.0,
+      "shoulder_cm": 11.5,
+      "chest_cm": 23.5,
+      "waist_cm": 16.5,
+      "hip_cm": 25.2,
+      "foot_cm": 6.8,
+      "head_fit_cm": "20.5-21.5",
+      "eye_mm": "14-16",
+      "joint": "柔美古典三分少女体 · 高跟腿可选",
+      "skins": [
+        "Normal",
+        "White"
+      ]
+    },
+    "price_cny": 2900,
+    "availability": "已停产",
+    "hybrid_notes": "品牌已于2022年结业，原Harmony 58cm女体仍为二手市场高人气古典配体。"
   },
   {
     "id": "rosenlied-tuesday-child-girl",
@@ -769,7 +1278,26 @@
       "site": "Rosen Lied官网",
       "url": "https://rosenlied.com/product/tuesdays-child-limited-ravie-mousse-au-framboise/1433/"
     },
-    "notes": "26.5cm圆润幼体线,是Rosen Lied最具代表性的治愈系尺寸。"
+    "notes": "26.5cm圆润幼体线,是Rosen Lied最具代表性的治愈系尺寸。",
+    "specs": {
+      "height_no_head_cm": 20.5,
+      "neck_cm": 6.2,
+      "shoulder_cm": 6.5,
+      "chest_cm": 13.5,
+      "waist_cm": 12.8,
+      "hip_cm": 15.2,
+      "foot_cm": 4.2,
+      "head_fit_cm": "17-18",
+      "eye_mm": "14-16",
+      "joint": "圆润童话六分幼体",
+      "skins": [
+        "Normal",
+        "White"
+      ]
+    },
+    "price_cny": 1850,
+    "availability": "已停产",
+    "hybrid_notes": "略比YoSD圆润胖嘟嘟，经典复古洋装六分收藏代表。"
   },
   {
     "id": "lati-yellow-girl",
@@ -782,7 +1310,7 @@
     "material": "树脂",
     "scale": "1/8",
     "size_class": "八分",
-    "height_cm": 16,
+    "height_cm": 16.0,
     "gender": "female",
     "styles": [
       "幼体"
@@ -793,6 +1321,26 @@
       "site": "Latidoll官网",
       "url": "https://m.latidoll.com/product/basic-ver-haru/1636/display/1/"
     },
-    "notes": "16cm人气八分幼体(SP特殊体约20cm),同厂White线为10-12cm微型。"
+    "notes": "16cm人气八分幼体(SP特殊体约20cm),同厂White线为10-12cm微型。",
+    "specs": {
+      "height_no_head_cm": 12.0,
+      "neck_cm": 4.2,
+      "shoulder_cm": 4.3,
+      "chest_cm": 8.6,
+      "waist_cm": 8.5,
+      "hip_cm": 9.5,
+      "foot_cm": 2.3,
+      "head_fit_cm": "14-15",
+      "eye_mm": "14",
+      "joint": "16cm八分幼体标准体",
+      "skins": [
+        "Normal",
+        "White",
+        "Tan"
+      ]
+    },
+    "price_cny": 1450,
+    "availability": "限时受注",
+    "hybrid_notes": "八分娃衣尺码的行业基准（Lati Yellow 尺码），与Pukifee/Tiny Delf完全互通。"
   }
 ]

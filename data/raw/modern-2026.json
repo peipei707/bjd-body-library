@@ -1,0 +1,3364 @@
+[
+  {
+    "id": "imomo-1-4-big-head-girl",
+    "brand": "Imomo Doll",
+    "brand_cn": "Imomo Doll",
+    "country": "CN",
+    "name": "Imomo 1/4 Girl Body (Big Head 40cm)",
+    "name_cn": "Imomo 四分大头女体（40cm）",
+    "type": "MJD",
+    "material": "软胶+POM骨架",
+    "scale": "1/4",
+    "size_class": "四分",
+    "height_cm": 40.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "动漫",
+      "纤细"
+    ],
+    "bust_options": [
+      "平胸",
+      "S胸",
+      "M胸"
+    ],
+    "specs": {
+      "height_no_head_cm": 33.5,
+      "neck_cm": 6.5,
+      "shoulder_cm": 7.8,
+      "chest_cm": 16.5,
+      "waist_cm": 13.8,
+      "hip_cm": 20.5,
+      "arm_cm": 11.8,
+      "leg_cm": 19.5,
+      "foot_cm": 5.3,
+      "head_fit_cm": "18-21",
+      "eye_mm": "16-18",
+      "joint": "POM内骨架 · 软胶外皮（可换胸）",
+      "skins": [
+        "白肌",
+        "奶霜肌",
+        "粉肌",
+        "小麦肌"
+      ]
+    },
+    "price_cny": 398,
+    "price_usd": 65,
+    "availability": "常驻单售",
+    "hybrid_notes": "适配MDD/TinyFox/国产四分动漫头；脖围6.5cm偏细，配普通树脂四分头建议加防滑颈垫。与MDD娃衣高度互通。",
+    "views": [],
+    "source": {
+      "site": "Jane's Dolland",
+      "url": "https://www.janesdolland.com/"
+    },
+    "notes": "近年爆火的平价四分软胶内骨架女体，DollDreaming论坛讨论逾600楼，腿部肉感比例自然，入门动漫娃首选之一。"
+  },
+  {
+    "id": "imomo-1-4-small-head-girl",
+    "brand": "Imomo Doll",
+    "brand_cn": "Imomo Doll",
+    "country": "CN",
+    "name": "Imomo 1/4 Girl Body (Small Head 42cm)",
+    "name_cn": "Imomo 四分小头女体（42cm）",
+    "type": "MJD",
+    "material": "软胶+POM骨架",
+    "scale": "1/4",
+    "size_class": "四分",
+    "height_cm": 42.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "动漫",
+      "丰满"
+    ],
+    "bust_options": [
+      "S胸",
+      "M胸",
+      "L胸"
+    ],
+    "specs": {
+      "height_no_head_cm": 36.2,
+      "neck_cm": 6.8,
+      "shoulder_cm": 8.0,
+      "chest_cm": 18.2,
+      "waist_cm": 14.0,
+      "hip_cm": 21.6,
+      "arm_cm": 12.6,
+      "leg_cm": 21.2,
+      "foot_cm": 5.5,
+      "head_fit_cm": "16-18",
+      "eye_mm": "14-16",
+      "joint": "POM内骨架 · 软胶外皮",
+      "skins": [
+        "白肌",
+        "奶霜肌",
+        "粉肌",
+        "小麦肌"
+      ]
+    },
+    "price_cny": 428,
+    "price_usd": 69,
+    "availability": "常驻单售",
+    "hybrid_notes": "相比大头版更高挑修长，适合配常规1/4树脂头（头围17-18cm）与小头动漫头，L胸线条更具少女曲线。",
+    "views": [],
+    "source": {
+      "site": "Moonlight BJD",
+      "url": "https://www.moonlightbjd.com/"
+    },
+    "notes": "Imomo 四分小头比例线（约42cm），头身比更偏向青少女/修长二次元体态。"
+  },
+  {
+    "id": "imomo-1-6-girl-body",
+    "brand": "Imomo Doll",
+    "brand_cn": "Imomo Doll",
+    "country": "CN",
+    "name": "Imomo 1/6 Girl Body (29cm)",
+    "name_cn": "Imomo 六分软胶女体（29cm）",
+    "type": "MJD",
+    "material": "软胶+POM骨架",
+    "scale": "1/6",
+    "size_class": "六分",
+    "height_cm": 29.0,
+    "gender": "female",
+    "styles": [
+      "幼体",
+      "动漫"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 23.0,
+      "neck_cm": 5.6,
+      "shoulder_cm": 6.4,
+      "chest_cm": 13.0,
+      "waist_cm": 12.2,
+      "hip_cm": 15.8,
+      "foot_cm": 4.2,
+      "head_fit_cm": "15-17",
+      "eye_mm": "14-16",
+      "joint": "POM内骨架 · 软胶外皮",
+      "skins": [
+        "白肌",
+        "奶霜肌",
+        "粉肌"
+      ]
+    },
+    "price_cny": 268,
+    "price_usd": 45,
+    "availability": "常驻单售",
+    "hybrid_notes": "适合六分萌系大头/YoSD头雕，身材圆润幼态，与TinyFox六分及大部分YoSD娃衣通用。",
+    "views": [],
+    "source": {
+      "site": "Jane's Dolland",
+      "url": "https://www.janesdolland.com/"
+    },
+    "notes": "Imomo 六分软胶幼体，轻巧便携不易染裂，新手外拍与改妆人气素体。"
+  },
+  {
+    "id": "tinyfox-1-4-girl-body",
+    "brand": "TinyFox",
+    "brand_cn": "TinyFox",
+    "country": "CN",
+    "name": "TinyFox 1/4 MJD Girl Body (37.5cm)",
+    "name_cn": "TinyFox 四分少女体（37.5cm）",
+    "type": "MJD",
+    "material": "软胶+自研机械骨架",
+    "scale": "1/4",
+    "size_class": "六分",
+    "height_cm": 37.5,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "动漫",
+      "幼体"
+    ],
+    "bust_options": [
+      "常规胸",
+      "大胸(Macoco)"
+    ],
+    "specs": {
+      "height_no_head_cm": 31.2,
+      "neck_cm": 6.2,
+      "shoulder_cm": 7.2,
+      "chest_cm": 16.0,
+      "waist_cm": 14.0,
+      "hip_cm": 20.8,
+      "arm_cm": 10.5,
+      "leg_cm": 18.2,
+      "foot_cm": 5.0,
+      "head_fit_cm": "18-19.5",
+      "eye_mm": "16",
+      "joint": "自研球形机械骨架 · 防染色软胶",
+      "skins": [
+        "白巧肌",
+        "粉普肌",
+        "牛奶肌"
+      ]
+    },
+    "price_cny": 450,
+    "price_usd": 72,
+    "availability": "常驻单售",
+    "hybrid_notes": "相比MDD略矮胖可爱（37.5cm），臀腿饱满（梨形萌态），常规四分下装需注意臀围20.8cm。",
+    "views": [],
+    "source": {
+      "site": "TinyFox官网",
+      "url": "https://www.tinyfoxmjd.com/"
+    },
+    "notes": "TinyFox主力四分MJD素体，另有丰满大胸版本（Macoco体），骨架回弹顺滑，中日欧美圈均极受欢迎。"
+  },
+  {
+    "id": "tinyfox-1-6-girl-body",
+    "brand": "TinyFox",
+    "brand_cn": "TinyFox",
+    "country": "CN",
+    "name": "TinyFox 1/6 MJD Body (27.5cm)",
+    "name_cn": "TinyFox 六分幼体（27.5cm）",
+    "type": "MJD",
+    "material": "软胶+自研机械骨架",
+    "scale": "1/6",
+    "size_class": "六分",
+    "height_cm": 27.5,
+    "gender": "neutral",
+    "styles": [
+      "幼体",
+      "动漫"
+    ],
+    "bust_options": [
+      "天使体",
+      "大胸体"
+    ],
+    "specs": {
+      "height_no_head_cm": 22.0,
+      "neck_cm": 5.5,
+      "shoulder_cm": 6.2,
+      "chest_cm": 12.6,
+      "waist_cm": 11.8,
+      "hip_cm": 15.2,
+      "arm_cm": 7.5,
+      "leg_cm": 12.8,
+      "foot_cm": 4.0,
+      "head_fit_cm": "16-17",
+      "eye_mm": "14-16",
+      "joint": "自研机械骨架 · 软胶外皮",
+      "skins": [
+        "白巧肌",
+        "粉普肌",
+        "牛奶肌"
+      ]
+    },
+    "price_cny": 299,
+    "price_usd": 49,
+    "availability": "常驻单售",
+    "hybrid_notes": "六分桌面级爆款，可穿常规YoSD/六分娃衣，脖子结构支持快拆换头。",
+    "views": [],
+    "source": {
+      "site": "TinyFox官网",
+      "url": "https://www.tinyfoxmjd.com/"
+    },
+    "notes": "TinyFox 招牌六分MJD素体（天使体/大胸体可选），小巧萌系比例，适配该社全系列六分头雕与萌宠主题全套。"
+  },
+  {
+    "id": "puyoodoll-kumako-1-4",
+    "brand": "Puyoodoll",
+    "brand_cn": "Puyoodoll",
+    "country": "CN",
+    "name": "Kumako 1/4 Resin Body (40cm)",
+    "name_cn": "Kumako 四分树脂女体（40cm）",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "1/4",
+    "size_class": "四分",
+    "height_cm": 40.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "动漫",
+      "幼体"
+    ],
+    "bust_options": [
+      "平胸",
+      "微胸",
+      "大胸"
+    ],
+    "specs": {
+      "height_no_head_cm": 33.8,
+      "neck_cm": 6.8,
+      "shoulder_cm": 8.0,
+      "chest_cm": 16.5,
+      "waist_cm": 14.2,
+      "hip_cm": 21.5,
+      "arm_cm": 11.5,
+      "leg_cm": 19.0,
+      "thigh_cm": 13.0,
+      "foot_cm": 5.2,
+      "head_fit_cm": "19-20",
+      "eye_mm": "18-20",
+      "joint": "树脂双关节 · 拉筋结构 · 磁吸手脚",
+      "skins": [
+        "白肌",
+        "奶肌",
+        "普肌",
+        "小麦肌"
+      ]
+    },
+    "price_cny": 1680,
+    "price_usd": 265,
+    "availability": "限时受注",
+    "hybrid_notes": "肉感大梨形下肢（大腿围13cm），俗称「熊妹体」；头围偏大（20cm接近三分头），搭配MDD大号鞋袜与定制熊妹裤型最佳。",
+    "views": [],
+    "source": {
+      "site": "Moonlight BJD",
+      "url": "https://www.moonlightbjd.com/"
+    },
+    "notes": "现象级国产二次元树脂四分素体，以圆润Q弹的肉感大腿与极具动画感的体态在中文圈与日本圈长期霸榜。"
+  },
+  {
+    "id": "puyoodoll-baby-kumako-1-6",
+    "brand": "Puyoodoll",
+    "brand_cn": "Puyoodoll",
+    "country": "CN",
+    "name": "Baby Kumako 1/6 Resin Body (27cm)",
+    "name_cn": "Baby Kumako 六分树脂幼体（27cm）",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "1/6",
+    "size_class": "六分",
+    "height_cm": 27.0,
+    "gender": "female",
+    "styles": [
+      "幼体",
+      "动漫"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 21.5,
+      "neck_cm": 5.8,
+      "shoulder_cm": 6.5,
+      "chest_cm": 13.2,
+      "waist_cm": 12.6,
+      "hip_cm": 16.4,
+      "foot_cm": 4.2,
+      "head_fit_cm": "16.5-17.5",
+      "eye_mm": "16",
+      "joint": "树脂拉筋双关节",
+      "skins": [
+        "白肌",
+        "奶肌",
+        "普肌"
+      ]
+    },
+    "price_cny": 1280,
+    "price_usd": 210,
+    "availability": "限时受注",
+    "hybrid_notes": "延续熊妹肉感比例的六分缩小版，与常规YoSD服饰基本兼容，腿部略粗需选宽松袜。",
+    "views": [],
+    "source": {
+      "site": "Moonlight BJD",
+      "url": "https://www.moonlightbjd.com/"
+    },
+    "notes": "Puyoodoll 六分树脂幼体线（小熊妹），延续该社标志性的动漫肉感美学。"
+  },
+  {
+    "id": "loongsoul-b-b73-03",
+    "brand": "LoongSoul",
+    "brand_cn": "龙魂人形社",
+    "country": "CN",
+    "name": "LoongSoul B-B73-03 73.5cm Muscle Boy Body",
+    "name_cn": "龙魂 73.5cm 二代肌肉叔体（B-B73-03）",
+    "type": "BJD",
+    "material": "环保树脂",
+    "scale": "70cm级",
+    "size_class": "叔叔体",
+    "height_cm": 73.5,
+    "gender": "male",
+    "styles": [
+      "成熟",
+      "肌肉",
+      "写实"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 66.5,
+      "neck_cm": 11.4,
+      "shoulder_cm": 17.5,
+      "chest_cm": 33.5,
+      "waist_cm": 24.5,
+      "hip_cm": 32.0,
+      "arm_cm": 22.8,
+      "leg_cm": 40.5,
+      "thigh_cm": 19.2,
+      "foot_cm": 9.1,
+      "head_fit_cm": "21-22",
+      "eye_mm": "14",
+      "joint": "三段躯干 · 强化锁骨与腰腹肌肉 · 双关节",
+      "skins": [
+        "进口白",
+        "进口粉普",
+        "进口黄普",
+        "进口浅烧",
+        "进口普肌"
+      ]
+    },
+    "price_cny": 2680,
+    "price_usd": 450,
+    "availability": "常驻单售",
+    "hybrid_notes": "脖围11.4cm是国产73叔配头黄金基准，可无缝兼容龙魂/Switch/部分韩社大男头；衣服选73/75标准叔装。",
+    "views": [],
+    "source": {
+      "site": "Alice's Collections (LoongSoul)",
+      "url": "https://www.acbjd.com/loongsoul-doll-c-174.html"
+    },
+    "notes": "龙魂经典73.5cm二代肌肉男体，相比02版进一步优化了肩背肌肉起伏与三段躯干可动幅度。"
+  },
+  {
+    "id": "loongsoul-b-b80-01",
+    "brand": "LoongSoul",
+    "brand_cn": "龙魂人形社",
+    "country": "CN",
+    "name": "LoongSoul B-B80-01 80cm Giant Uncle Body",
+    "name_cn": "龙魂 80cm 巨型肌肉叔体（B-B80-01）",
+    "type": "BJD",
+    "material": "环保树脂",
+    "scale": "80cm级",
+    "size_class": "叔叔体",
+    "height_cm": 80.0,
+    "gender": "male",
+    "styles": [
+      "成熟",
+      "肌肉",
+      "写实"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 72.5,
+      "neck_cm": 12.6,
+      "shoulder_cm": 19.5,
+      "chest_cm": 37.0,
+      "waist_cm": 27.5,
+      "hip_cm": 35.5,
+      "arm_cm": 24.5,
+      "leg_cm": 43.0,
+      "foot_cm": 10.2,
+      "head_fit_cm": "22-23.5",
+      "eye_mm": "14-16",
+      "joint": "三段强化躯干 · 专利双关节",
+      "skins": [
+        "进口白",
+        "进口粉普",
+        "进口黄普",
+        "浅烧"
+      ]
+    },
+    "price_cny": 3580,
+    "price_usd": 580,
+    "availability": "常驻单售",
+    "hybrid_notes": "80cm超大体量（脖围12.6cm、肩宽19.5cm），需配大头围男头（22.5cm+）及专用80壮叔服饰。",
+    "views": [],
+    "source": {
+      "site": "Alice's Collections (LoongSoul)",
+      "url": "https://www.acbjd.com/loongsoul-doll-c-174.html"
+    },
+    "notes": "龙魂旗舰80cm高壮叔体，国产大尺寸肌肉素体天花板之一，存在感极强。"
+  },
+  {
+    "id": "ringdoll-rgmbody-04",
+    "brand": "Ringdoll",
+    "brand_cn": "戒之人形",
+    "country": "CN",
+    "name": "Ringdoll RGMbody-04 (70.5cm)",
+    "name_cn": "戒之人形 RGMbody-04 青年叔体（70.5cm）",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "70cm级",
+    "size_class": "叔叔体",
+    "height_cm": 70.5,
+    "gender": "male",
+    "styles": [
+      "青年",
+      "纤细",
+      "写实"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 63.0,
+      "neck_cm": 11.0,
+      "shoulder_cm": 16.5,
+      "chest_cm": 31.0,
+      "waist_cm": 23.5,
+      "hip_cm": 30.5,
+      "arm_cm": 21.5,
+      "leg_cm": 38.0,
+      "foot_cm": 8.6,
+      "head_fit_cm": "21-22",
+      "eye_mm": "14",
+      "joint": "三段胸腰 · 双关节",
+      "skins": [
+        "白肌",
+        "普肌",
+        "小麦肌"
+      ]
+    },
+    "price_cny": 2480,
+    "price_usd": 420,
+    "availability": "常驻单售",
+    "hybrid_notes": "比RGMbody-02更修长俊朗，脖围11cm，广泛用于Ringdoll旗下古风与IP联名款男娃。",
+    "views": [],
+    "source": {
+      "site": "Ringdoll官网",
+      "url": "https://www.ringdoll.com/"
+    },
+    "notes": "Ringdoll 新一代 70.5cm 青年男体，肌肉线条克制匀称，穿搭古装与西装版型俱佳。"
+  },
+  {
+    "id": "ringdoll-rgmbody-05",
+    "brand": "Ringdoll",
+    "brand_cn": "戒之人形",
+    "country": "CN",
+    "name": "Ringdoll RGMbody-05 (75cm Strong)",
+    "name_cn": "戒之人形 RGMbody-05 壮硕叔体（75cm）",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "75cm级",
+    "size_class": "叔叔体",
+    "height_cm": 75.0,
+    "gender": "male",
+    "styles": [
+      "成熟",
+      "肌肉",
+      "写实"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 67.5,
+      "neck_cm": 11.8,
+      "shoulder_cm": 18.2,
+      "chest_cm": 34.5,
+      "waist_cm": 25.5,
+      "hip_cm": 33.5,
+      "arm_cm": 23.0,
+      "leg_cm": 40.5,
+      "foot_cm": 9.3,
+      "head_fit_cm": "21.5-22.5",
+      "eye_mm": "14-16",
+      "joint": "强化双关节 · 雕刻背肌",
+      "skins": [
+        "白肌",
+        "普肌",
+        "小麦肌"
+      ]
+    },
+    "price_cny": 2880,
+    "price_usd": 485,
+    "availability": "常驻单售",
+    "hybrid_notes": "75cm标准壮叔（肩宽18.2cm），与SOOM ID75/龙魂73叔部分大码服饰通用。",
+    "views": [],
+    "source": {
+      "site": "Ringdoll官网",
+      "url": "https://www.ringdoll.com/"
+    },
+    "notes": "Ringdoll 75cm 旗舰强壮叔体，常用于将军、武将、暗黑魔王等大体量限定角色。"
+  },
+  {
+    "id": "sartoriaj-73ath-male",
+    "brand": "SartoriaJ",
+    "brand_cn": "SartoriaJ",
+    "country": "KR",
+    "name": "SartoriaJ 73ATH Athletic Male Body (73cm)",
+    "name_cn": "SartoriaJ 73ATH 运动肌肉男体（73cm）",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "70cm级",
+    "size_class": "叔叔体",
+    "height_cm": 73.0,
+    "gender": "male",
+    "styles": [
+      "成熟",
+      "肌肉",
+      "写实"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 65.5,
+      "neck_cm": 12.2,
+      "shoulder_cm": 18.5,
+      "chest_cm": 36.2,
+      "waist_cm": 26.8,
+      "hip_cm": 33.8,
+      "arm_cm": 22.5,
+      "leg_cm": 38.5,
+      "foot_cm": 9.3,
+      "head_fit_cm": "21-22",
+      "eye_mm": "12-14",
+      "joint": "高度写实解剖肌肉 · 双关节",
+      "skins": [
+        "Warm Ivory",
+        "Peach Cream",
+        "Amber Beige",
+        "Sonoran Beige"
+      ]
+    },
+    "price_cny": 4150,
+    "price_usd": 580,
+    "availability": "限时受注",
+    "hybrid_notes": "韩系新世代顶级写实壮叔体，脖围12.2cm、胸围36.2cm，在Iplehouse传出结业后成为欧美写实叔圈核心替代。",
+    "views": [],
+    "source": {
+      "site": "BJDivas",
+      "url": "https://bjdivas.com/"
+    },
+    "notes": "SartoriaJ 代表作 73cm 写实运动男体，解剖雕塑精度极高，常搭配该社高定欧洲中世纪盔甲与宫廷礼服。"
+  },
+  {
+    "id": "sartoriaj-61-female",
+    "brand": "SartoriaJ",
+    "brand_cn": "SartoriaJ",
+    "country": "KR",
+    "name": "SartoriaJ 61SD Female Body (61cm)",
+    "name_cn": "SartoriaJ 61cm 写实三分女体",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "1/3",
+    "size_class": "三分",
+    "height_cm": 61.0,
+    "gender": "female",
+    "styles": [
+      "成熟",
+      "丰满",
+      "写实"
+    ],
+    "bust_options": [
+      "Dew(小)",
+      "Corset(中)",
+      "Glamour(丰满)"
+    ],
+    "specs": {
+      "height_no_head_cm": 54.5,
+      "neck_cm": 9.0,
+      "shoulder_cm": 12.8,
+      "chest_cm": 25.5,
+      "waist_cm": 17.5,
+      "hip_cm": 27.5,
+      "arm_cm": 18.5,
+      "leg_cm": 32.5,
+      "foot_cm": 7.2,
+      "head_fit_cm": "18-19.5",
+      "eye_mm": "12",
+      "joint": "写实沙漏曲线 · 多胸型与高跟脚可选",
+      "skins": [
+        "Warm Ivory",
+        "Peach Cream",
+        "Amber Beige",
+        "Fog Grey"
+      ]
+    },
+    "price_cny": 3550,
+    "price_usd": 495,
+    "availability": "限时受注",
+    "hybrid_notes": "偏小头写实比例（适配18.5cm左右头围，眼珠10-12mm），与Iplehouse SID女体服饰高度兼容。",
+    "views": [],
+    "source": {
+      "site": "BJDivas",
+      "url": "https://bjdivas.com/"
+    },
+    "notes": "SartoriaJ 三分写实女体，提供Dew/Corset/Glamour三档精细胸型，欧美圈口碑极高。"
+  },
+  {
+    "id": "sartoriaj-48msd-female",
+    "brand": "SartoriaJ",
+    "brand_cn": "SartoriaJ",
+    "country": "KR",
+    "name": "SartoriaJ 48MSD Fashion Female Body (48cm)",
+    "name_cn": "SartoriaJ 48cm 写实大四分女体",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "大四分",
+    "size_class": "大四分",
+    "height_cm": 48.0,
+    "gender": "female",
+    "styles": [
+      "成熟",
+      "纤细",
+      "写实"
+    ],
+    "bust_options": [
+      "Dew",
+      "Glamour"
+    ],
+    "specs": {
+      "height_no_head_cm": 43.0,
+      "neck_cm": 7.0,
+      "shoulder_cm": 9.8,
+      "chest_cm": 20.5,
+      "waist_cm": 13.8,
+      "hip_cm": 21.8,
+      "foot_cm": 5.8,
+      "head_fit_cm": "14.5-15.5",
+      "eye_mm": "8-10",
+      "joint": "写实成人比例大四分 · 双关节",
+      "skins": [
+        "Warm Ivory",
+        "Peach Cream",
+        "Amber Beige"
+      ]
+    },
+    "price_cny": 2650,
+    "price_usd": 370,
+    "availability": "限时受注",
+    "hybrid_notes": "近似Iplehouse FID/Raccoon Doll写实时尚四分体型（小头8-10mm眼），穿不了普通萌系MSD大码衣。",
+    "views": [],
+    "source": {
+      "site": "BJDivas",
+      "url": "https://bjdivas.com/"
+    },
+    "notes": "48cm写实成人比例时尚四分女体，兼顾桌上把玩便利与三分级写实头身比。"
+  },
+  {
+    "id": "maskcat-42-female-v3",
+    "brand": "Maskcat",
+    "brand_cn": "面具猫",
+    "country": "CN",
+    "name": "Maskcat 42cm Female Body Ver.3.0",
+    "name_cn": "面具猫 42cm 四分女素体 3.0",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "1/4",
+    "size_class": "四分",
+    "height_cm": 42.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "纤细",
+      "写实"
+    ],
+    "bust_options": [
+      "小胸",
+      "中胸"
+    ],
+    "specs": {
+      "height_no_head_cm": 36.0,
+      "neck_cm": 7.0,
+      "shoulder_cm": 8.2,
+      "chest_cm": 17.2,
+      "waist_cm": 12.8,
+      "hip_cm": 19.0,
+      "arm_cm": 12.5,
+      "leg_cm": 20.8,
+      "foot_cm": 5.3,
+      "head_fit_cm": "17-18",
+      "eye_mm": "12-14",
+      "joint": "3.0 升级双关节 · 细腻锁骨与手部线条",
+      "skins": [
+        "白肌",
+        "粉肌",
+        "普肌",
+        "小麦肌"
+      ]
+    },
+    "price_cny": 2130,
+    "price_usd": 300,
+    "availability": "常驻单售",
+    "hybrid_notes": "2026年底最新升级的3.0版本，脖围7cm适配常规四分偏写实/古典女头，Denver Doll官方代理在售。",
+    "views": [
+      {
+        "view": "正面",
+        "part": "全身",
+        "url": "images/maskcat-42-female-v3/01.webp"
+      }
+    ],
+    "source": {
+      "site": "Denver Doll Emporium",
+      "url": "https://www.denverdoll.com/product/42cm-female-body-3-0/"
+    },
+    "notes": "面具猫 2026 新一代 42cm 四分女素体 3.0，保留油画复古少女体态的同时大幅提升肘膝可动表现。"
+  },
+  {
+    "id": "miracledoll-72-muscle-boy",
+    "brand": "Miracle Doll",
+    "brand_cn": "奇迹人形",
+    "country": "CN",
+    "name": "Miracle Doll 72cm Strong Male Body",
+    "name_cn": "奇迹人形 72cm 肌肉叔体",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "70cm级",
+    "size_class": "叔叔体",
+    "height_cm": 72.0,
+    "gender": "male",
+    "styles": [
+      "成熟",
+      "肌肉",
+      "写实"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 64.5,
+      "neck_cm": 6.7,
+      "shoulder_cm": 8.9,
+      "chest_cm": 16.8,
+      "waist_cm": 14.0,
+      "hip_cm": 18.2,
+      "arm_cm": 12.6,
+      "leg_cm": 23.0,
+      "foot_cm": 5.5,
+      "head_fit_cm": "21-22.5",
+      "eye_mm": "14-16",
+      "joint": "三段躯干 · 可选一体/分体手 · 双关节",
+      "skins": [
+        "白肌",
+        "普肌",
+        "粉普",
+        "浅烧",
+        "灰肌"
+      ],
+      "thigh_cm": 9.9
+    },
+    "price_cny": 2350,
+    "price_usd": 389,
+    "availability": "常驻单售",
+    "hybrid_notes": "单素体性价比在72壮叔梯队极具优势，提供多款异形/关节手配件与特殊灰肌。",
+    "views": [],
+    "source": {
+      "site": "Alice's Collections (Miracle Doll)",
+      "url": "https://www.acbjd.com/miracle-doll-c-596.html"
+    },
+    "notes": "奇迹人形主力72cm肌肉叔体，另延伸出75/80cm加高版本与多款暗黑/机械肢体配件。",
+    "spec_source": "scraped"
+  },
+  {
+    "id": "miracledoll-68-female-body",
+    "brand": "Miracle Doll",
+    "brand_cn": "奇迹人形",
+    "country": "CN",
+    "name": "Miracle Doll 68cm Tall Female Body",
+    "name_cn": "奇迹人形 68cm 高挑大女体",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "70cm级",
+    "size_class": "叔叔体",
+    "height_cm": 68.0,
+    "gender": "female",
+    "styles": [
+      "成熟",
+      "丰满",
+      "写实"
+    ],
+    "bust_options": [
+      "中胸",
+      "大胸"
+    ],
+    "specs": {
+      "height_no_head_cm": 61.5,
+      "neck_cm": 9.8,
+      "shoulder_cm": 13.8,
+      "chest_cm": 28.5,
+      "waist_cm": 19.2,
+      "hip_cm": 30.2,
+      "arm_cm": 20.5,
+      "leg_cm": 37.5,
+      "foot_cm": 7.8,
+      "head_fit_cm": "20-21.5",
+      "eye_mm": "14",
+      "joint": "三段胸腰 · 双关节 · 高跟脚可选",
+      "skins": [
+        "白肌",
+        "普肌",
+        "粉普",
+        "小麦肌"
+      ]
+    },
+    "price_cny": 2280,
+    "price_usd": 379,
+    "availability": "常驻单售",
+    "hybrid_notes": "稀缺的68cm御姐超模大女体，脖围9.8cm可配大尺寸御姐三分头甚至部分男头改御姐。",
+    "views": [],
+    "source": {
+      "site": "Alice's Collections (Miracle Doll)",
+      "url": "https://www.acbjd.com/miracle-doll-c-596.html"
+    },
+    "notes": "与2D 68女、龙魂大女同属国产稀缺的68cm高挑御姐女素体阵营。"
+  },
+  {
+    "id": "asleep-eidolon-1-3-girl-60",
+    "brand": "Asleep Eidolon",
+    "brand_cn": "睡神 AE",
+    "country": "CN",
+    "name": "Asleep Eidolon 1/3 Girl Body (60cm)",
+    "name_cn": "睡神 三分少女体（60cm）",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "1/3",
+    "size_class": "三分",
+    "height_cm": 60.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "纤细"
+    ],
+    "bust_options": [
+      "小胸",
+      "中胸",
+      "大胸"
+    ],
+    "specs": {
+      "height_no_head_cm": 53.0,
+      "neck_cm": 8.8,
+      "shoulder_cm": 11.5,
+      "chest_cm": 23.5,
+      "waist_cm": 16.5,
+      "hip_cm": 25.0,
+      "arm_cm": 18.0,
+      "leg_cm": 31.5,
+      "foot_cm": 7.0,
+      "head_fit_cm": "20-21.5",
+      "eye_mm": "16",
+      "joint": "双关节 · 柔美少女线条",
+      "skins": [
+        "白肌",
+        "普肌",
+        "奶白",
+        "珍珠白"
+      ]
+    },
+    "price_cny": 1850,
+    "price_usd": 315,
+    "availability": "常驻单售",
+    "hybrid_notes": "脖围8.8cm偏秀气，适合搭配经典甜美三分女头；通透白肌质感是AE招牌。",
+    "views": [],
+    "source": {
+      "site": "Alice's Collections (Asleep Eidolon)",
+      "url": "https://www.acbjd.com/asleep-eidolon-c-62.html"
+    },
+    "notes": "睡神经典三分少女素体，性价比高，可另配该社招牌透明树脂人鱼尾下肢配件。"
+  },
+  {
+    "id": "asleep-eidolon-1-4-girl-43",
+    "brand": "Asleep Eidolon",
+    "brand_cn": "睡神 AE",
+    "country": "CN",
+    "name": "Asleep Eidolon 1/4 Girl Body (43cm)",
+    "name_cn": "睡神 四分少女体（43cm）",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "1/4",
+    "size_class": "四分",
+    "height_cm": 43.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "纤细"
+    ],
+    "bust_options": [
+      "小胸",
+      "中胸"
+    ],
+    "specs": {
+      "height_no_head_cm": 37.0,
+      "neck_cm": 6.8,
+      "shoulder_cm": 8.0,
+      "chest_cm": 17.5,
+      "waist_cm": 13.5,
+      "hip_cm": 19.5,
+      "arm_cm": 12.2,
+      "leg_cm": 21.5,
+      "foot_cm": 5.5,
+      "head_fit_cm": "17.5-18.5",
+      "eye_mm": "14-16",
+      "joint": "双关节 · 常规MSD比例",
+      "skins": [
+        "白肌",
+        "普肌",
+        "奶白"
+      ]
+    },
+    "price_cny": 1280,
+    "price_usd": 219,
+    "availability": "常驻单售",
+    "hybrid_notes": "标准MSD体型，常规四分洋装/汉服通穿无压力，人鱼尾配件兼容度极佳。",
+    "views": [],
+    "source": {
+      "site": "Alice's Collections (Asleep Eidolon)",
+      "url": "https://www.acbjd.com/asleep-eidolon-c-62.html"
+    },
+    "notes": "睡神四分主力素体，线条柔和匀称，也是很多玩家购入国产四分人鱼娃的入门基准。"
+  },
+  {
+    "id": "huajing-1-4-girl-42",
+    "brand": "Huajing Doll",
+    "brand_cn": "花境人形",
+    "country": "CN",
+    "name": "Huajing Doll 1/4 Girl Body (42cm)",
+    "name_cn": "花境 42cm 四分少女体",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "1/4",
+    "size_class": "四分",
+    "height_cm": 42.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "纤细"
+    ],
+    "bust_options": [
+      "小胸",
+      "中胸"
+    ],
+    "specs": {
+      "height_no_head_cm": 36.2,
+      "neck_cm": 6.8,
+      "shoulder_cm": 8.0,
+      "chest_cm": 17.6,
+      "waist_cm": 12.8,
+      "hip_cm": 19.2,
+      "foot_cm": 5.3,
+      "head_fit_cm": "17-18",
+      "eye_mm": "14",
+      "joint": "双关节 · 三段躯干",
+      "skins": [
+        "白肌",
+        "粉普",
+        "黄普"
+      ]
+    },
+    "price_cny": 1350,
+    "price_usd": 229,
+    "availability": "常驻单售",
+    "hybrid_notes": "2025-2026新品活跃度极高，国风纤细体态，常有15%冬季/周年活动折扣。",
+    "views": [],
+    "source": {
+      "site": "LegendDoll",
+      "url": "https://www.legenddoll.net/"
+    },
+    "notes": "花境人形主力四分少女素体，承载2026年末爆款「青荷 Qing He」等古风新作。"
+  },
+  {
+    "id": "resinsoul-1-3-gang-70",
+    "brand": "Resinsoul",
+    "brand_cn": "魂社 Resinsoul",
+    "country": "CN",
+    "name": "Resinsoul 70cm Male Body",
+    "name_cn": "魂社 70cm 高性价比男素体",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "70cm级",
+    "size_class": "叔叔体",
+    "height_cm": 70.0,
+    "gender": "male",
+    "styles": [
+      "青年",
+      "纤细"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 63.0,
+      "neck_cm": 10.5,
+      "shoulder_cm": 15.5,
+      "chest_cm": 29.0,
+      "waist_cm": 22.0,
+      "hip_cm": 29.5,
+      "arm_cm": 21.5,
+      "leg_cm": 37.0,
+      "foot_cm": 8.5,
+      "head_fit_cm": "20-21.5",
+      "eye_mm": "14-16",
+      "joint": "双关节 · 支持全定制特肌调色",
+      "skins": [
+        "白肌",
+        "普肌",
+        "浅烧",
+        "咖啡肌",
+        "灰肌",
+        "蓝/紫/红等定制色"
+      ]
+    },
+    "price_cny": 1390,
+    "price_usd": 220,
+    "availability": "常驻单售",
+    "hybrid_notes": "海外混搭神体：可寄送他社头盖按色卡定制调色！脖围10.5cm略细，偏向纤细长腿少年/青年比例。",
+    "views": [],
+    "source": {
+      "site": "Denver Doll Emporium",
+      "url": "https://www.denverdoll.com/"
+    },
+    "notes": "全球性价比最高的70cm级正版树脂素体之一，支持自定义幻彩/配头肤色，欧美混搭党必备。"
+  },
+  {
+    "id": "luts-gsdf-75-boy",
+    "brand": "Luts",
+    "brand_cn": "Luts",
+    "country": "KR",
+    "name": "Grand Senior Delf 75cm Boy Body",
+    "name_cn": "Luts Grand Senior Delf 75cm 叔体",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "75cm级",
+    "size_class": "叔叔体",
+    "height_cm": 75.0,
+    "gender": "male",
+    "styles": [
+      "成熟",
+      "肌肉",
+      "写实"
+    ],
+    "bust_options": [
+      "常规肌肉",
+      "强壮肌肉(Strong)"
+    ],
+    "specs": {
+      "height_no_head_cm": 67.5,
+      "neck_cm": 11.8,
+      "shoulder_cm": 17.8,
+      "chest_cm": 34.5,
+      "waist_cm": 25.5,
+      "hip_cm": 33.5,
+      "arm_cm": 23.0,
+      "leg_cm": 40.5,
+      "foot_cm": 9.3,
+      "head_fit_cm": "21.5-22.5",
+      "eye_mm": "14-16",
+      "joint": "Luts 旗舰75级双关节 · 可选磁吸胸",
+      "skins": [
+        "Real Skin White",
+        "Real Skin Normal",
+        "Real Skin Brown",
+        "Tan"
+      ]
+    },
+    "price_cny": 4100,
+    "price_usd": 575,
+    "availability": "常驻单售",
+    "hybrid_notes": "韩系老牌75叔旗舰，Luts Real Skin 肤色多年稳定，适合搭配Luts GSDF/SSDF及Switch大头。",
+    "views": [],
+    "source": {
+      "site": "Luts官网",
+      "url": "https://eluts.com/"
+    },
+    "notes": "Luts 最高尺寸线（另有78cm加强版），融合韩系美型比例与扎实肌肉雕塑。"
+  },
+  {
+    "id": "luts-model-delf-girl",
+    "brand": "Luts",
+    "brand_cn": "Luts",
+    "country": "KR",
+    "name": "Model Delf Girl Body (43.5cm)",
+    "name_cn": "Luts Model Delf 纤细四分女体（43.5cm）",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "1/4",
+    "size_class": "四分",
+    "height_cm": 43.5,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "纤细"
+    ],
+    "bust_options": [
+      "Slim",
+      "Glamour"
+    ],
+    "specs": {
+      "height_no_head_cm": 38.0,
+      "neck_cm": 6.8,
+      "shoulder_cm": 8.0,
+      "chest_cm": 17.5,
+      "waist_cm": 12.8,
+      "hip_cm": 18.8,
+      "arm_cm": 13.0,
+      "leg_cm": 22.0,
+      "foot_cm": 5.3,
+      "head_fit_cm": "17-18",
+      "eye_mm": "14",
+      "joint": "纤细长腿四分 · 双关节",
+      "skins": [
+        "Real Skin White",
+        "Real Skin Normal",
+        "Real Skin Brown"
+      ]
+    },
+    "price_cny": 1890,
+    "price_usd": 265,
+    "availability": "常驻单售",
+    "hybrid_notes": "比Kid Delf更纤细成人化，接近Fairyland Minifee体型，可互通大部分修身MSD服饰。",
+    "views": [],
+    "source": {
+      "site": "Luts官网",
+      "url": "https://eluts.com/"
+    },
+    "notes": "Luts 针对修长时尚四分市场推出的 Model Delf 女体，与 Minifee 并列韩系四分纤细线主力。"
+  },
+  {
+    "id": "fairyland-feeple60-girl",
+    "brand": "Fairyland",
+    "brand_cn": "妖精乡",
+    "country": "KR",
+    "name": "FeePle60 Girl Body (Moe / Active 55.5cm)",
+    "name_cn": "Fairyland FeePle60 三分女体（55.5cm）",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "1/3",
+    "size_class": "三分",
+    "height_cm": 55.5,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "纤细"
+    ],
+    "bust_options": [
+      "Small",
+      "Cutie",
+      "Glamour"
+    ],
+    "specs": {
+      "height_no_head_cm": 49.5,
+      "neck_cm": 8.5,
+      "shoulder_cm": 11.2,
+      "chest_cm": 23.0,
+      "waist_cm": 15.8,
+      "hip_cm": 24.5,
+      "arm_cm": 16.8,
+      "leg_cm": 28.5,
+      "foot_cm": 6.7,
+      "head_fit_cm": "19.5-20.5",
+      "eye_mm": "14-16",
+      "joint": "磁吸快拆手脚 · 高可动双关节",
+      "skins": [
+        "Natural",
+        "Beautiful White",
+        "Tan"
+      ]
+    },
+    "price_cny": 3400,
+    "price_usd": 475,
+    "availability": "常驻单售",
+    "hybrid_notes": "比普通SD娇小纤细（55.5cm），磁吸手脚换装极其便利；脖卡专用接口，混搭他社头需适配颈卡。",
+    "views": [],
+    "source": {
+      "site": "Denver Doll Emporium",
+      "url": "https://www.denverdoll.com/"
+    },
+    "notes": "Fairyland 招牌三分女体，将 Minifee 的极致可动与磁吸结构完整放大至 1/3 尺寸。"
+  },
+  {
+    "id": "volks-dd-f3",
+    "brand": "Volks",
+    "brand_cn": "沃克斯",
+    "country": "JP",
+    "name": "Dollfie Dream Base Body 2.0 (DD-f3)",
+    "name_cn": "Volks DD 2.0 (DD-f3 骨架) 女体",
+    "type": "MJD",
+    "material": "软胶+DD-f3内骨架",
+    "scale": "1/3",
+    "size_class": "三分",
+    "height_cm": 57.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "动漫",
+      "丰满"
+    ],
+    "bust_options": [
+      "SS胸",
+      "S胸",
+      "M胸",
+      "L胸",
+      "L-Shapely"
+    ],
+    "specs": {
+      "height_no_head_cm": 50.0,
+      "neck_cm": 8.0,
+      "shoulder_cm": 11.2,
+      "chest_cm": 23.8,
+      "waist_cm": 16.0,
+      "hip_cm": 25.0,
+      "arm_cm": 17.5,
+      "leg_cm": 29.0,
+      "foot_cm": 6.6,
+      "head_fit_cm": "21.5-23",
+      "eye_mm": "22",
+      "joint": "DD-f3 新世代骨架 · 增强关节保持力与防脱落",
+      "skins": [
+        "Flesh",
+        "Semi-White",
+        "Tan"
+      ]
+    },
+    "price_cny": 1750,
+    "price_usd": 245,
+    "availability": "常驻单售",
+    "hybrid_notes": "DD现役主力骨架（f3/2.0），与DDH全系列头雕原生兼容，也可装Smart Doll/第三方动漫软胶头；支持五档胸皮自由更换。",
+    "views": [],
+    "source": {
+      "site": "Volks Dollfie 官网",
+      "url": "https://dollfie.volks.co.jp/dd/model/dd.html"
+    },
+    "notes": "Volks 60cm 动漫软胶体系现役标准素体，DD-f3 骨架彻底解决了旧 DD3 易松脱痛点，成为二次元大娃生态基石。"
+  },
+  {
+    "id": "volks-mdd-f3",
+    "brand": "Volks",
+    "brand_cn": "沃克斯",
+    "country": "JP",
+    "name": "Mini Dollfie Dream Base Body 2.0 (MDD-f3)",
+    "name_cn": "Volks MDD 2.0 (f3 骨架) 四分女体",
+    "type": "MJD",
+    "material": "软胶+DD-f3内骨架",
+    "scale": "1/4",
+    "size_class": "四分",
+    "height_cm": 43.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "动漫",
+      "幼体"
+    ],
+    "bust_options": [
+      "S胸",
+      "M胸",
+      "L胸",
+      "Mochi-ashi(糯米腿)"
+    ],
+    "specs": {
+      "height_no_head_cm": 36.0,
+      "neck_cm": 7.5,
+      "shoulder_cm": 8.8,
+      "chest_cm": 17.5,
+      "waist_cm": 14.5,
+      "hip_cm": 20.5,
+      "arm_cm": 12.2,
+      "leg_cm": 19.5,
+      "foot_cm": 5.4,
+      "head_fit_cm": "21-22.5",
+      "eye_mm": "22",
+      "joint": "DD-f3 迷你骨架 · 可选糯米腿(Mochi-ashi)版本",
+      "skins": [
+        "Flesh",
+        "Semi-White",
+        "Tan"
+      ]
+    },
+    "price_cny": 1580,
+    "price_usd": 225,
+    "availability": "常驻单售",
+    "hybrid_notes": "与DD共用9寸大头（DDH头雕），造就经典2.5–4头身萌系二次元比例；Mochi-ashi糯米腿版大腿更圆润丰满。",
+    "views": [],
+    "source": {
+      "site": "Volks Dollfie 官网",
+      "url": "https://dollfie.volks.co.jp/dd/model/mdd.html"
+    },
+    "notes": "日本与中文圈最具统治力的四分动漫软胶素体，配件、娃衣、DDH改妆头生态全球最庞大。"
+  },
+  {
+    "id": "smartdoll-pear-girl",
+    "brand": "Smart Doll",
+    "brand_cn": "Smart Doll",
+    "country": "JP",
+    "name": "Smart Doll Pear Female Body (60cm)",
+    "name_cn": "Smart Doll 梨形丰满女体（Pear 60cm）",
+    "type": "MJD",
+    "material": "软胶+Mirai内骨架",
+    "scale": "1/3",
+    "size_class": "三分",
+    "height_cm": 60.0,
+    "gender": "female",
+    "styles": [
+      "成熟",
+      "丰满",
+      "动漫"
+    ],
+    "bust_options": [
+      "Pear标准胸"
+    ],
+    "specs": {
+      "height_no_head_cm": 52.5,
+      "neck_cm": 8.3,
+      "shoulder_cm": 11.2,
+      "chest_cm": 24.5,
+      "waist_cm": 18.8,
+      "hip_cm": 31.0,
+      "arm_cm": 18.0,
+      "leg_cm": 30.5,
+      "foot_cm": 6.8,
+      "head_fit_cm": "21.5-22.5",
+      "eye_mm": "22",
+      "joint": "Mirai 脊柱内骨架 · 免支架稳立",
+      "skins": [
+        "Milk",
+        "Cinnamon",
+        "Tea",
+        "Cocoa",
+        "Grey"
+      ]
+    },
+    "price_cny": 3600,
+    "price_usd": 510,
+    "availability": "仅随全套",
+    "hybrid_notes": "臀围高达31cm（对比标准版25.5cm），主打多元化丰腴梨形身材美学，需购置专属Pear版型下装。",
+    "views": [],
+    "source": {
+      "site": "Smart Doll 官网",
+      "url": "https://shop.smartdoll.jp/"
+    },
+    "notes": "Smart Doll 近年极具话题度的多元化梨形体（Pear Body），在欧美与DollDreaming社区拥有极高忠实度。"
+  },
+  {
+    "id": "azone-pureneemo2-emotion-s",
+    "brand": "Azone International",
+    "brand_cn": "Azone",
+    "country": "JP",
+    "name": "Pure Neemo 2 Emotion S Body (22.5cm)",
+    "name_cn": "Azone Pure Neemo 2 Emotion S 素体（22.5cm）",
+    "type": "MJD",
+    "material": "PVC+ABS骨架",
+    "scale": "1/6",
+    "size_class": "八分",
+    "height_cm": 22.5,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "动漫",
+      "纤细"
+    ],
+    "bust_options": [
+      "S胸",
+      "M胸",
+      "L胸"
+    ],
+    "specs": {
+      "height_no_head_cm": 19.0,
+      "neck_cm": 4.2,
+      "shoulder_cm": 4.4,
+      "chest_cm": 10.6,
+      "waist_cm": 7.8,
+      "hip_cm": 11.4,
+      "foot_cm": 2.6,
+      "head_fit_cm": "12-14",
+      "eye_mm": "植发/绘眼为主",
+      "joint": "PN2 双关节高可动 · 可摆抱膝与少女自然站姿",
+      "skins": [
+        "White",
+        "Flesh",
+        "Tan"
+      ]
+    },
+    "price_cny": 150,
+    "price_usd": 22,
+    "availability": "常驻单售",
+    "hybrid_notes": "Blythe小布换体最常用素体之一！可动比初代Flection大幅进化，手脚造型更具日系少女感。",
+    "views": [],
+    "source": {
+      "site": "Azone 官网",
+      "url": "https://www.azone-int.co.jp/"
+    },
+    "notes": "Azone 1/6 新世代王牌可动素体，同时是 Blythe 改娃圈与 Ex☆cute 系列的绝对主力身体。"
+  },
+  {
+    "id": "azone-azt8-45",
+    "brand": "Azone International",
+    "brand_cn": "Azone",
+    "country": "JP",
+    "name": "Azone AZT8-45 Body (Iris Collect petit 45cm)",
+    "name_cn": "Azone AZT8-45 四分软胶体（45cm）",
+    "type": "MJD",
+    "material": "软胶+Obitsu 48改良骨架",
+    "scale": "1/4",
+    "size_class": "四分",
+    "height_cm": 45.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "动漫",
+      "纤细"
+    ],
+    "bust_options": [
+      "S胸(常规)"
+    ],
+    "specs": {
+      "height_no_head_cm": 38.5,
+      "neck_cm": 7.2,
+      "shoulder_cm": 8.6,
+      "chest_cm": 17.8,
+      "waist_cm": 13.6,
+      "hip_cm": 20.0,
+      "foot_cm": 5.5,
+      "head_fit_cm": "19-20",
+      "eye_mm": "18-20",
+      "joint": "Obitsu内骨架+软胶外皮（45cm微调比例）",
+      "skins": [
+        "Whitey"
+      ]
+    },
+    "price_cny": 1180,
+    "price_usd": 170,
+    "availability": "仅随全套",
+    "hybrid_notes": "Iris Collect petit 专用体，尺寸略高于MDD（45cm），穿大部分常规MSD与MDD长裙毫无压力。",
+    "views": [],
+    "source": {
+      "site": "Azone 官网",
+      "url": "https://www.azone-int.co.jp/"
+    },
+    "notes": "Azone 近年核心四分收藏娃线 Iris Collect petit 所搭载的 45cm 软胶素体，日系洋装与制服完成度极高。"
+  },
+  {
+    "id": "azone-azo2-50",
+    "brand": "Azone International",
+    "brand_cn": "Azone",
+    "country": "JP",
+    "name": "Azone AZO2 Body (50cm G/I Bust)",
+    "name_cn": "Azone AZO2 50cm 大四分丰满女体",
+    "type": "MJD",
+    "material": "软胶+Obitsu 50骨架",
+    "scale": "大四分",
+    "size_class": "大四分",
+    "height_cm": 50.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "动漫",
+      "丰满"
+    ],
+    "bust_options": [
+      "C胸",
+      "G胸",
+      "I胸"
+    ],
+    "specs": {
+      "height_no_head_cm": 43.0,
+      "neck_cm": 7.6,
+      "shoulder_cm": 9.8,
+      "chest_cm": 22.5,
+      "waist_cm": 15.0,
+      "hip_cm": 23.8,
+      "foot_cm": 6.2,
+      "head_fit_cm": "19-21",
+      "eye_mm": "20",
+      "joint": "Obitsu 50 骨架 + Azone 定制丰满软胶外皮",
+      "skins": [
+        "Whitey"
+      ]
+    },
+    "price_cny": 1390,
+    "price_usd": 195,
+    "availability": "常驻单售",
+    "hybrid_notes": "比纯Obitsu 50更具曲线美感，G/I大胸版广泛用于动漫版权大女娃与性感系原创娃。",
+    "views": [],
+    "source": {
+      "site": "Azone 官网",
+      "url": "https://www.azone-int.co.jp/"
+    },
+    "notes": "Azone 与 Obitsu 联合体系的 50cm 代表素体，以 C/G/I 多档动漫丰满胸型著称。"
+  },
+  {
+    "id": "obitsu-22-girl",
+    "brand": "Obitsu",
+    "brand_cn": "奥比茨",
+    "country": "JP",
+    "name": "Obitsu 22cm Female Body (OB22)",
+    "name_cn": "Obitsu 22cm 女素体（OB22）",
+    "type": "MJD",
+    "material": "ABS/POM+软胶外皮",
+    "scale": "1/6",
+    "size_class": "八分",
+    "height_cm": 22.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "动漫",
+      "纤细"
+    ],
+    "bust_options": [
+      "S胸",
+      "M胸",
+      "L胸"
+    ],
+    "specs": {
+      "height_no_head_cm": 18.5,
+      "neck_cm": 4.0,
+      "shoulder_cm": 4.3,
+      "chest_cm": 10.2,
+      "waist_cm": 7.5,
+      "hip_cm": 11.2,
+      "foot_cm": 2.4,
+      "head_fit_cm": "11-13",
+      "joint": "内骨架+软胶躯干 · 极轻且可动自然",
+      "skins": [
+        "White",
+        "Natural"
+      ]
+    },
+    "price_cny": 145,
+    "price_usd": 22,
+    "availability": "常驻单售",
+    "hybrid_notes": "Blythe/Licca/1/6动漫头换体热门，比OB24更娇小苗条，磁吸脚版可稳立金属板。",
+    "views": [
+      {
+        "view": "正面",
+        "part": "全身",
+        "url": "images/obitsu-22-girl/01.webp"
+      },
+      {
+        "view": "细节",
+        "part": "全身",
+        "url": "images/obitsu-22-girl/02.webp"
+      },
+      {
+        "view": "细节",
+        "part": "全身",
+        "url": "images/obitsu-22-girl/03.webp"
+      }
+    ],
+    "source": {
+      "site": "Obitsu 官网",
+      "url": "https://obitsu.co.jp/doll-division/obitsu-body-and-parts/obitsu22/"
+    },
+    "notes": "Obitsu 新世代 1/6 小体型主力素体，造型较旧款 OB21/23 更自然细腻。"
+  },
+  {
+    "id": "obitsu-26-girl",
+    "brand": "Obitsu",
+    "brand_cn": "奥比茨",
+    "country": "JP",
+    "name": "Obitsu 26cm Female Body (OB26)",
+    "name_cn": "Obitsu 26cm 女素体（OB26）",
+    "type": "MJD",
+    "material": "ABS/POM+软胶外皮",
+    "scale": "1/6",
+    "size_class": "六分",
+    "height_cm": 26.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "纤细",
+      "动漫"
+    ],
+    "bust_options": [
+      "S胸",
+      "M胸",
+      "L胸"
+    ],
+    "specs": {
+      "height_no_head_cm": 22.0,
+      "neck_cm": 4.4,
+      "shoulder_cm": 4.8,
+      "chest_cm": 11.4,
+      "waist_cm": 8.0,
+      "hip_cm": 12.2,
+      "foot_cm": 2.7,
+      "head_fit_cm": "11-13",
+      "joint": "新世代六分高可动双关节",
+      "skins": [
+        "White",
+        "Natural"
+      ]
+    },
+    "price_cny": 165,
+    "price_usd": 25,
+    "availability": "常驻单售",
+    "hybrid_notes": "取代老款OB27女体的现代升级版，关节外露感大幅降低，适配芭比/珍妮/Momoko级1/6修身服饰。",
+    "views": [
+      {
+        "view": "正面",
+        "part": "全身",
+        "url": "images/obitsu-26-girl/01.webp"
+      },
+      {
+        "view": "细节",
+        "part": "全身",
+        "url": "images/obitsu-26-girl/02.webp"
+      },
+      {
+        "view": "细节",
+        "part": "全身",
+        "url": "images/obitsu-26-girl/03.webp"
+      }
+    ],
+    "source": {
+      "site": "Obitsu 官网",
+      "url": "https://obitsu.co.jp/doll-division/obitsu-body-and-parts/obitsu26/"
+    },
+    "notes": "Obitsu 1/6 标准成人少女高度素体（26cm），S/M/L 三胸型可选，造型现代流畅。"
+  },
+  {
+    "id": "obitsu-27-men-slim",
+    "brand": "Obitsu",
+    "brand_cn": "奥比茨",
+    "country": "JP",
+    "name": "Obitsu 27cm Men Slim Body (OB27男)",
+    "name_cn": "Obitsu 27cm 纤细男素体（OB27男）",
+    "type": "MJD",
+    "material": "ABS/POM+软胶",
+    "scale": "1/6",
+    "size_class": "六分",
+    "height_cm": 27.0,
+    "gender": "male",
+    "styles": [
+      "少年",
+      "纤细",
+      "动漫"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 23.0,
+      "neck_cm": 4.8,
+      "shoulder_cm": 6.0,
+      "chest_cm": 12.2,
+      "waist_cm": 9.8,
+      "hip_cm": 12.4,
+      "foot_cm": 3.2,
+      "head_fit_cm": "11-13",
+      "joint": "全模块化可拆件双关节",
+      "skins": [
+        "White",
+        "Natural"
+      ]
+    },
+    "price_cny": 160,
+    "price_usd": 24,
+    "availability": "常驻单售",
+    "hybrid_notes": "日系1/6动漫少年男娃（如Isul/Taeyang/原创1/6男头）最经典平价替换素体，配件可按部位单购。",
+    "views": [
+      {
+        "view": "正面",
+        "part": "全身",
+        "url": "images/obitsu-27-men-slim/01.webp"
+      },
+      {
+        "view": "细节",
+        "part": "全身",
+        "url": "images/obitsu-27-men-slim/02.webp"
+      },
+      {
+        "view": "细节",
+        "part": "全身",
+        "url": "images/obitsu-27-men-slim/03.webp"
+      }
+    ],
+    "source": {
+      "site": "Obitsu 官网",
+      "url": "https://obitsu.co.jp/doll-division/obitsu-body-and-parts/obitsu27/"
+    },
+    "notes": "Obitsu 经久不衰的 1/6 纤细少年男素体，可动耐用、性价比极高。"
+  },
+  {
+    "id": "harmonia-bloom-body",
+    "brand": "Harmonia bloom",
+    "brand_cn": "Harmonia 系列",
+    "country": "JP",
+    "name": "Harmonia bloom Body (23cm)",
+    "name_cn": "GSC Harmonia bloom 23cm 艺术素体",
+    "type": "MJD",
+    "material": "PVC+ABS精细关节",
+    "scale": "1/6",
+    "size_class": "八分",
+    "height_cm": 23.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "纤细",
+      "动漫"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 18.8,
+      "neck_cm": 4.2,
+      "shoulder_cm": 4.5,
+      "chest_cm": 10.0,
+      "waist_cm": 7.6,
+      "hip_cm": 11.0,
+      "foot_cm": 2.7,
+      "head_fit_cm": "17.5-18.5(7寸)",
+      "eye_mm": "16",
+      "joint": "石长樱子原型监修 · 磁吸头盖 · 精细手脚雕塑",
+      "skins": [
+        "Sunrise",
+        "Milk",
+        "Root(男体)"
+      ]
+    },
+    "price_cny": 1350,
+    "price_usd": 195,
+    "availability": "常驻单售",
+    "hybrid_notes": "由名雕塑师石长樱子原型监修，瓷感磨砂质感接近BJD但价格与重量更轻巧，可单购素体（Root男体/Bloom女体）。",
+    "views": [],
+    "source": {
+      "site": "Harmonia 官网",
+      "url": "https://www.harmoniabloom.com/"
+    },
+    "notes": "Good Smile Company 推出的收藏级艺术可动娃素体，在手办玩家与BJD玩家交界处人气飙升。"
+  },
+  {
+    "id": "ufdoll-1-3-vinyl-girl",
+    "brand": "UFdoll",
+    "brand_cn": "UFdoll",
+    "country": "CN",
+    "name": "UFdoll 1/3 60cm Vinyl MJD Girl Body",
+    "name_cn": "UFdoll 三分 60cm 软胶少女素体",
+    "type": "MJD",
+    "material": "软胶+POM骨架",
+    "scale": "1/3",
+    "size_class": "三分",
+    "height_cm": 60.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "动漫",
+      "纤细"
+    ],
+    "bust_options": [
+      "平胸",
+      "中胸",
+      "大胸"
+    ],
+    "specs": {
+      "height_no_head_cm": 53.0,
+      "neck_cm": 8.0,
+      "shoulder_cm": 11.0,
+      "chest_cm": 23.0,
+      "waist_cm": 16.0,
+      "hip_cm": 24.5,
+      "foot_cm": 6.6,
+      "head_fit_cm": "21-22.5",
+      "eye_mm": "20-22",
+      "joint": "POM加粗骨架 · 软胶外皮",
+      "skins": [
+        "白肌",
+        "普肌",
+        "粉肌",
+        "小麦肌"
+      ]
+    },
+    "price_cny": 560,
+    "price_usd": 89,
+    "availability": "常驻单售",
+    "hybrid_notes": "百元级入坑60cm三分大娃的高性价比选择，可穿常规DD/SD女装，适配DDH及国产三分动漫头。",
+    "views": [],
+    "source": {
+      "site": "LegendDoll",
+      "url": "https://www.legenddoll.net/"
+    },
+    "notes": "UFdoll 向上拓展至三分60cm的平价软胶素体，常参与LegendDoll等平台20% OFF活动。"
+  },
+  {
+    "id": "ufdoll-1-12-blindbox-body",
+    "brand": "UFdoll",
+    "brand_cn": "UFdoll",
+    "country": "CN",
+    "name": "UFdoll 1/12 Drink/Tea Series MJD Body",
+    "name_cn": "UFdoll 十二分盲盒通用体（饮品/茶茶）",
+    "type": "MJD",
+    "material": "PVC+ABS",
+    "scale": "1/12",
+    "size_class": "十二分",
+    "height_cm": 13.5,
+    "gender": "neutral",
+    "styles": [
+      "幼体",
+      "动漫"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 9.5,
+      "neck_cm": 2.9,
+      "shoulder_cm": 3.2,
+      "chest_cm": 6.4,
+      "waist_cm": 5.8,
+      "hip_cm": 7.4,
+      "foot_cm": 1.8,
+      "head_fit_cm": "13-14",
+      "eye_mm": "10",
+      "joint": "1/12 机械球关节 · 多款替换手",
+      "skins": [
+        "白肌",
+        "自然肌",
+        "粉肌"
+      ]
+    },
+    "price_cny": 55,
+    "price_usd": 12,
+    "availability": "常驻单售",
+    "hybrid_notes": "比OB11略高一点点（含头约13.5cm），腿型更匀称，附颈卡可兼容粘土人头雕与多数OB11娃衣。",
+    "views": [],
+    "source": {
+      "site": "Jane's Dolland",
+      "url": "https://www.janesdolland.com/"
+    },
+    "notes": "国产1/12盲盒可动娃代表素体，价格亲民、色系丰富，大量玩家单购素体用于换头。"
+  },
+  {
+    "id": "pennysbox-antu-1-12-centaur",
+    "brand": "Penny's Box",
+    "brand_cn": "PENNY'S BOX",
+    "country": "CN",
+    "name": "Antu 1/12 Fantasy Centaur / Mermaid Body",
+    "name_cn": "安图 Antu 十二分人马/人鱼特殊盲盒体",
+    "type": "MJD",
+    "material": "PVC+ABS+拉筋/机械关节",
+    "scale": "1/12",
+    "size_class": "十二分",
+    "height_cm": 14.0,
+    "gender": "female",
+    "styles": [
+      "幼体",
+      "动漫",
+      "兽体",
+      "特殊体"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 9.8,
+      "neck_cm": 3.0,
+      "shoulder_cm": 3.3,
+      "chest_cm": 6.6,
+      "waist_cm": 5.8,
+      "foot_cm": 1.8,
+      "head_fit_cm": "13-14",
+      "eye_mm": "10",
+      "joint": "四足人马/鱼尾特殊结构 · 关节可动",
+      "skins": [
+        "白肌",
+        "粉肌",
+        "渐层幻彩涂装"
+      ]
+    },
+    "price_cny": 129,
+    "price_usd": 28,
+    "availability": "仅随全套",
+    "hybrid_notes": "将过去动辄数千元的树脂人马/人鱼特殊体下探至百元盲盒价位，上半身兼容OB11上衣与多数1/12盲盒头。",
+    "views": [],
+    "source": {
+      "site": "Jane's Dolland",
+      "url": "https://www.janesdolland.com/"
+    },
+    "notes": "PENNY'S BOX 爆款盲盒系列（自然秘境人马、潮汐秘语人鱼、白日梦等），推动海外r/BJD与盲盒娃圈全面破圈。"
+  },
+  {
+    "id": "come4free-bonnie-1-12",
+    "brand": "Come4Free",
+    "brand_cn": "Come4Free",
+    "country": "CN",
+    "name": "Bonnie / Minty 1/12 MJD Body",
+    "name_cn": "邦妮兔 / 米甜 十二分盲盒素体",
+    "type": "MJD",
+    "material": "PVC+ABS",
+    "scale": "1/12",
+    "size_class": "十二分",
+    "height_cm": 13.5,
+    "gender": "female",
+    "styles": [
+      "幼体",
+      "动漫",
+      "兽体"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 9.4,
+      "neck_cm": 2.9,
+      "shoulder_cm": 3.1,
+      "chest_cm": 6.5,
+      "waist_cm": 5.9,
+      "hip_cm": 7.5,
+      "foot_cm": 1.8,
+      "head_fit_cm": "13.5",
+      "eye_mm": "10",
+      "joint": "弹性拉筋/机械混合关节 · 可拆兔耳/兽尾",
+      "skins": [
+        "白肌",
+        "奶白肌",
+        "特调色"
+      ]
+    },
+    "price_cny": 109,
+    "price_usd": 24,
+    "availability": "仅随全套",
+    "hybrid_notes": "可穿OB11全套娃衣，脸壳与配件同系列高度互换，手脚稳定性在1/12盲盒梯队口碑极佳。",
+    "views": [],
+    "source": {
+      "site": "Jane's Dolland",
+      "url": "https://www.janesdolland.com/"
+    },
+    "notes": "Come4Free 现象级盲盒可动娃素体，在海内外社媒拥有庞大改妆与换装社区。"
+  },
+  {
+    "id": "bimong-narae-43",
+    "brand": "Bimong",
+    "brand_cn": "Bimong",
+    "country": "KR",
+    "name": "Bimong Narae 43cm Classic Girl Body",
+    "name_cn": "Bimong Narae 43cm 雕塑少女体",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "1/4",
+    "size_class": "四分",
+    "height_cm": 43.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "纤细",
+      "写实"
+    ],
+    "bust_options": [
+      "Small",
+      "Medium",
+      "Large"
+    ],
+    "specs": {
+      "height_no_head_cm": 37.5,
+      "neck_cm": 6.5,
+      "shoulder_cm": 8.0,
+      "chest_cm": 17.5,
+      "waist_cm": 12.2,
+      "hip_cm": 18.8,
+      "arm_cm": 12.8,
+      "leg_cm": 22.0,
+      "foot_cm": 5.3,
+      "head_fit_cm": "16.5-17.5",
+      "eye_mm": "12",
+      "joint": "双关节 · 细腻肌肉骨骼雕刻 · 可换手脚",
+      "skins": [
+        "Pink White",
+        "Oriental",
+        "Real Skin",
+        "Tan"
+      ]
+    },
+    "price_cny": 2450,
+    "price_usd": 340,
+    "availability": "限时受注",
+    "hybrid_notes": "比常规MSD更纤细小头（脖围6.5cm），是韩系早期写实少女四分体的美学殿堂。",
+    "views": [],
+    "source": {
+      "site": "Bimong 官网",
+      "url": "https://www.art-bimong.com/"
+    },
+    "notes": "韩国雕塑名家 Bimong 传世代表作，Narae 43cm 以极致的背脊、锁骨与四肢雕刻美感闻名娃圈二十年。"
+  },
+  {
+    "id": "harucasting-42-girl",
+    "brand": "Harucasting",
+    "brand_cn": "Harucasting",
+    "country": "KR",
+    "name": "Harucasting 42cm Chubby-Cute MSD Body",
+    "name_cn": "Harucasting 42cm 肉感艺术四分体",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "1/4",
+    "size_class": "四分",
+    "height_cm": 42.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "幼体",
+      "丰满"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 35.5,
+      "neck_cm": 7.0,
+      "shoulder_cm": 8.0,
+      "chest_cm": 16.8,
+      "waist_cm": 14.5,
+      "hip_cm": 21.8,
+      "foot_cm": 5.4,
+      "head_fit_cm": "18-19",
+      "eye_mm": "14-16",
+      "joint": "圆润艺术体态 · 双关节",
+      "skins": [
+        "Warm White",
+        "Normal",
+        "Tanned",
+        "Cocoa"
+      ]
+    },
+    "price_cny": 3200,
+    "price_usd": 450,
+    "availability": "限时受注",
+    "hybrid_notes": "独立雕塑师限量开仓，圆润肚子与丰满腿部比例（臀围21.8cm）与常规纤细MSD服饰不完全兼容。",
+    "views": [],
+    "source": {
+      "site": "BJD Collectasy",
+      "url": "https://bjdcollectasy.com/tag/harucasting/"
+    },
+    "notes": "韩国顶流独立艺术娃社代表四分体，每次限时预售均在海外论坛与Instagram引发抢购热潮。"
+  },
+  {
+    "id": "pashapasha-40-fashion",
+    "brand": "PashaPasha",
+    "brand_cn": "PashaPasha",
+    "country": "US",
+    "name": "PashaPasha 40cm Haute Couture Fashion Body",
+    "name_cn": "PashaPasha 40cm 时尚骨感艺术女体",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "1/4",
+    "size_class": "四分",
+    "height_cm": 40.0,
+    "gender": "female",
+    "styles": [
+      "成熟",
+      "纤细",
+      "写实"
+    ],
+    "bust_options": [
+      "Slim",
+      "Curvy"
+    ],
+    "specs": {
+      "height_no_head_cm": 36.2,
+      "neck_cm": 4.8,
+      "shoulder_cm": 7.4,
+      "chest_cm": 15.0,
+      "waist_cm": 10.6,
+      "hip_cm": 17.5,
+      "foot_cm": 4.4,
+      "head_fit_cm": "11.5-12.5",
+      "eye_mm": "6-8",
+      "joint": "28处高定写实关节 · 极细长锁骨与腰臀比",
+      "skins": [
+        "Oyster",
+        "Honey",
+        "Nutmeg",
+        "Ebony"
+      ]
+    },
+    "price_cny": 6800,
+    "price_usd": 950,
+    "availability": "限时受注",
+    "hybrid_notes": "极端微缩写实头身比（头围仅12cm、脖围4.8cm），属于独立高定艺术时尚体系，服装需定制。",
+    "views": [],
+    "source": {
+      "site": "PashaPasha 官网",
+      "url": "https://pashapashadolls.com/"
+    },
+    "notes": "当代国际艺术BJD领域最具代表性的时尚写实女体之一，雕塑精度与高级时装感堪比艺术品。"
+  },
+  {
+    "id": "peakswoods-foc-girl-58",
+    "brand": "Peak's Woods",
+    "brand_cn": "Peak's Woods",
+    "country": "KR",
+    "name": "Peak's Woods FOC 58cm Girl Body",
+    "name_cn": "Peak's Woods FOC 58cm 妖精三分女体",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "1/3",
+    "size_class": "三分",
+    "height_cm": 58.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "纤细"
+    ],
+    "bust_options": [
+      "Small",
+      "Medium",
+      "Large"
+    ],
+    "specs": {
+      "height_no_head_cm": 51.5,
+      "neck_cm": 8.6,
+      "shoulder_cm": 11.8,
+      "chest_cm": 23.0,
+      "waist_cm": 16.0,
+      "hip_cm": 25.0,
+      "arm_cm": 17.5,
+      "leg_cm": 29.5,
+      "foot_cm": 6.8,
+      "head_fit_cm": "20-21",
+      "eye_mm": "14-16",
+      "joint": "双关节 · 优雅妖精体态",
+      "skins": [
+        "White",
+        "Normal",
+        "Suntan",
+        "Moonlight Grey",
+        "Lavender Pink"
+      ]
+    },
+    "price_cny": 3450,
+    "price_usd": 480,
+    "availability": "限时受注",
+    "hybrid_notes": "标准三分SD少女体型，月光灰与薰衣草粉等幻想特肌色极具收藏辨识度。",
+    "views": [],
+    "source": {
+      "site": "Peak's Woods 官网",
+      "url": "https://peakswoods.net/"
+    },
+    "notes": "韩系妖精奇幻名社主力三分女体，梦幻眼妆与特肌色在国际BJD论坛长期活跃。"
+  },
+  {
+    "id": "tbleague-s38-female",
+    "brand": "TBLeague / Phicen",
+    "brand_cn": "TBLeague",
+    "country": "CN",
+    "name": "TBLeague 1/6 Seamless Female Body (S38/S42)",
+    "name_cn": "TBLeague 1/6 无缝包胶写实女体（S系）",
+    "type": "MJD",
+    "material": "无缝TPE包胶+不锈钢骨架",
+    "scale": "1/6",
+    "size_class": "六分",
+    "height_cm": 28.5,
+    "gender": "female",
+    "styles": [
+      "成熟",
+      "丰满",
+      "写实"
+    ],
+    "bust_options": [
+      "小胸(S24)",
+      "中胸(S38)",
+      "大胸(S42)",
+      "娇小(S26)"
+    ],
+    "specs": {
+      "height_no_head_cm": 25.5,
+      "neck_cm": 4.2,
+      "shoulder_cm": 6.2,
+      "chest_cm": 13.8,
+      "waist_cm": 9.2,
+      "hip_cm": 14.5,
+      "foot_cm": 3.6,
+      "head_fit_cm": "1/6兵人通用球头",
+      "joint": "28处不锈钢内骨架 · 关节完全隐形无缝",
+      "skins": [
+        "Pale白肌",
+        "Suntan小麦肌",
+        "Tan深棕"
+      ]
+    },
+    "price_cny": 360,
+    "price_usd": 62,
+    "availability": "常驻单售",
+    "hybrid_notes": "兵人/摄影/艺用人体参考神器，关节完全无缝隐藏；注意深色布料易染色，存放需避高温并扑爽身粉。",
+    "views": [],
+    "source": {
+      "site": "TBLeague 官网",
+      "url": "http://www.phicen.com/"
+    },
+    "notes": "全球最具代表性的1/6无缝包胶女素体家族（S01–S52细分数十种胸型、身高与肤色），常作为写实人体解剖参考。"
+  },
+  {
+    "id": "tbleague-m34-male",
+    "brand": "TBLeague / Phicen",
+    "brand_cn": "TBLeague",
+    "country": "CN",
+    "name": "TBLeague 1/6 Seamless Male Muscle Body (M33/M34)",
+    "name_cn": "TBLeague 1/6 无缝包胶肌肉男体（M系）",
+    "type": "MJD",
+    "material": "无缝TPE包胶+不锈钢骨架",
+    "scale": "1/6",
+    "size_class": "六分",
+    "height_cm": 30.0,
+    "gender": "male",
+    "styles": [
+      "成熟",
+      "肌肉",
+      "写实"
+    ],
+    "bust_options": [
+      "精壮(M32)",
+      "健硕(M33)",
+      "巨兽级(M34/M35)"
+    ],
+    "specs": {
+      "height_no_head_cm": 26.8,
+      "neck_cm": 5.5,
+      "shoulder_cm": 8.6,
+      "chest_cm": 17.5,
+      "waist_cm": 13.0,
+      "hip_cm": 16.0,
+      "foot_cm": 4.2,
+      "head_fit_cm": "1/6兵人通用头雕",
+      "joint": "不锈钢强力内骨架 · 高度写实无缝肌肉外皮",
+      "skins": [
+        "Suntan",
+        "Tan"
+      ]
+    },
+    "price_cny": 440,
+    "price_usd": 72,
+    "availability": "常驻单售",
+    "hybrid_notes": "与Hot Toys等1/6写实男头接口通用，是雕塑与绘画从业者极常用的1/6写实男性肌肉参考素体。",
+    "views": [],
+    "source": {
+      "site": "TBLeague 官网",
+      "url": "http://www.phicen.com/"
+    },
+    "notes": "TBLeague 写实肌肉男体线（M30–M36覆盖从瘦削少年到健美巨汉的全部肌肉梯度）。"
+  },
+  {
+    "id": "cocoriang-10cm-animal",
+    "brand": "Cocoriang",
+    "brand_cn": "Cocoriang",
+    "country": "KR",
+    "name": "Cocoriang 10cm Animal Fantasy BJD Body",
+    "name_cn": "Cocoriang 10cm 掌上动物精灵 BJD",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "1/12",
+    "size_class": "十二分",
+    "height_cm": 10.5,
+    "gender": "neutral",
+    "styles": [
+      "幼体",
+      "兽体",
+      "特殊体"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 6.2,
+      "neck_cm": 3.5,
+      "waist_cm": 7.8,
+      "foot_cm": 1.6,
+      "eye_mm": "8-10",
+      "joint": "树脂微型球关节 · 磁吸面部替换件",
+      "skins": [
+        "Cream White",
+        "Milk Tea",
+        "Grey",
+        "Limited Pastel"
+      ]
+    },
+    "price_cny": 1500,
+    "price_usd": 210,
+    "availability": "限时受注",
+    "hybrid_notes": "韩国人气萌宠小兽BJD（熊/狐/兔/猫），圆滚滚掌上体积，Denver Doll 长期热门限时预售。",
+    "views": [],
+    "source": {
+      "site": "Denver Doll Emporium",
+      "url": "https://www.denverdoll.com/"
+    },
+    "notes": "微缩动物树脂BJD标杆品牌，单手可握的精灵萌宠比例搭配高工艺磁吸面壳。"
+  },
+  {
+    "id": "charmdoll-71-boy",
+    "brand": "Charm Doll",
+    "brand_cn": "Charm Doll",
+    "country": "CN",
+    "name": "Charm Doll 71cm Boy Body",
+    "name_cn": "Charm Doll 71cm 青年男素体",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "70cm级",
+    "size_class": "叔叔体",
+    "height_cm": 71.0,
+    "gender": "male",
+    "styles": [
+      "青年",
+      "纤细",
+      "写实"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 64.0,
+      "neck_cm": 11.0,
+      "shoulder_cm": 16.0,
+      "chest_cm": 31.0,
+      "waist_cm": 23.0,
+      "hip_cm": 30.5,
+      "arm_cm": 22.0,
+      "leg_cm": 39.0,
+      "foot_cm": 8.6,
+      "head_fit_cm": "21-22",
+      "eye_mm": "14",
+      "joint": "三段躯干 · 与龙魂同厂品控",
+      "skins": [
+        "白肌",
+        "粉普",
+        "黄普",
+        "浅烧"
+      ]
+    },
+    "price_cny": 2150,
+    "price_usd": 360,
+    "availability": "常驻单售",
+    "hybrid_notes": "龙魂同厂出品，肤色与龙魂基本一致但体态更偏清瘦青年感，性价比极佳。",
+    "views": [],
+    "source": {
+      "site": "Alice's Collections (Charm Doll)",
+      "url": "https://www.acbjd.com/charm-doll-c-525.html"
+    },
+    "notes": "Charm Doll 71cm 叔体，修长少年/青年身形非常适合古风书生与现代美青年头雕。"
+  },
+  {
+    "id": "dfh-75-strong-boy",
+    "brand": "Doll Family-H",
+    "brand_cn": "娃族 H",
+    "country": "CN",
+    "name": "Doll Family-H 75cm Muscle Uncle Body",
+    "name_cn": "娃族H 75cm 壮硕肌肉叔体",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "75cm级",
+    "size_class": "叔叔体",
+    "height_cm": 75.0,
+    "gender": "male",
+    "styles": [
+      "成熟",
+      "肌肉",
+      "写实"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 68.0,
+      "neck_cm": 12.0,
+      "shoulder_cm": 18.2,
+      "chest_cm": 35.5,
+      "waist_cm": 26.2,
+      "hip_cm": 33.8,
+      "arm_cm": 23.0,
+      "leg_cm": 40.5,
+      "foot_cm": 9.3,
+      "head_fit_cm": "21.5-22.5",
+      "eye_mm": "14-16",
+      "joint": "三段躯干 · 强化关节 · 适配娃族可动关节手",
+      "skins": [
+        "进口白",
+        "进口粉",
+        "进口黄",
+        "浅烧"
+      ]
+    },
+    "price_cny": 2380,
+    "price_usd": 399,
+    "availability": "常驻单售",
+    "hybrid_notes": "性价比极高的75cm壮叔素体，与娃族自研可动关节手浑然一体，海内外配头口碑稳定。",
+    "views": [],
+    "source": {
+      "site": "Alice's Collections (DF-H)",
+      "url": "https://www.acbjd.com/doll-family-h-c-242.html"
+    },
+    "notes": "娃族H在经典72cm二代男体基础上推出的75cm加大壮硕版。"
+  },
+  {
+    "id": "telesthesia-75-uncle",
+    "brand": "Telesthesia Doll",
+    "brand_cn": "遥忆人形 TD",
+    "country": "CN",
+    "name": "Telesthesia & Dragon 75cm Boy Body",
+    "name_cn": "遥忆人形 75cm 古风肌肉叔体",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "75cm级",
+    "size_class": "叔叔体",
+    "height_cm": 75.0,
+    "gender": "male",
+    "styles": [
+      "成熟",
+      "肌肉",
+      "写实"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 67.5,
+      "neck_cm": 11.5,
+      "shoulder_cm": 15.5,
+      "chest_cm": 31.5,
+      "waist_cm": 23.2,
+      "hip_cm": 29.0,
+      "arm_cm": 21.0,
+      "leg_cm": 41.0,
+      "foot_cm": 8.3,
+      "head_fit_cm": "21-22.5",
+      "eye_mm": "14",
+      "joint": "三段胸腰 · 仙侠长腿比例 · 双关节",
+      "skins": [
+        "白肌",
+        "粉普",
+        "黄普",
+        "小麦肌"
+      ]
+    },
+    "price_cny": 2450,
+    "price_usd": 415,
+    "availability": "常驻单售",
+    "hybrid_notes": "腿长比例突出（腿长41cm），适合飘逸古风宽袍大袖，脖围11.8cm兼容性良好。",
+    "views": [],
+    "source": {
+      "site": "Alice's Collections (Telesthesia)",
+      "url": "https://www.acbjd.com/telesthesia-dragon-c-543.html"
+    },
+    "notes": "遥忆人形 75cm 升级男素体，宽肩窄腰长腿设计极契合东方仙侠审美。",
+    "spec_source": "scraped"
+  },
+  {
+    "id": "dollzone-b72-001",
+    "brand": "DollZone",
+    "brand_cn": "娃之领域 DZ",
+    "country": "CN",
+    "name": "DollZone B72-001 72cm Boy Body",
+    "name_cn": "娃之领域 B72-001 72cm 男素体",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "70cm级",
+    "size_class": "叔叔体",
+    "height_cm": 72.0,
+    "gender": "male",
+    "styles": [
+      "青年",
+      "纤细",
+      "写实"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 65.0,
+      "neck_cm": 10.8,
+      "shoulder_cm": 16.5,
+      "chest_cm": 31.5,
+      "waist_cm": 23.0,
+      "hip_cm": 30.8,
+      "arm_cm": 22.0,
+      "leg_cm": 38.5,
+      "foot_cm": 8.8,
+      "head_fit_cm": "21-22",
+      "eye_mm": "14-16",
+      "joint": "双关节 · 纤瘦少年感肌肉",
+      "skins": [
+        "白肌",
+        "粉肌",
+        "黄肌",
+        "浅烧",
+        "灰肌"
+      ]
+    },
+    "price_cny": 2450,
+    "price_usd": 410,
+    "availability": "常驻单售",
+    "hybrid_notes": "比常规壮叔更显清冷纤瘦（脖围10.8cm），与DZ标志性少年风/暗黑系头雕搭配度极高。",
+    "views": [],
+    "source": {
+      "site": "DollZone 官网",
+      "url": "https://www.doll-zone.com/"
+    },
+    "notes": "DollZone 72cm 代表男体，骨感清俊比例在国产大男体中别具一格。"
+  },
+  {
+    "id": "dreamvalley-b73-01",
+    "brand": "Dream Valley",
+    "brand_cn": "幻境 DV",
+    "country": "CN",
+    "name": "Dream Valley B73-01 73cm Boy Body",
+    "name_cn": "幻境 B73-01 73cm 精瘦男体",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "70cm级",
+    "size_class": "叔叔体",
+    "height_cm": 73.0,
+    "gender": "male",
+    "styles": [
+      "青年",
+      "纤细",
+      "写实"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 66.0,
+      "neck_cm": 10.6,
+      "shoulder_cm": 16.0,
+      "chest_cm": 30.8,
+      "waist_cm": 22.2,
+      "hip_cm": 30.5,
+      "arm_cm": 22.2,
+      "leg_cm": 40.0,
+      "foot_cm": 8.7,
+      "head_fit_cm": "20.5-21.5",
+      "eye_mm": "14",
+      "joint": "三段胸腰 · 极佳可动 · 可选奇幻骨翼配件",
+      "skins": [
+        "白肌",
+        "普肌",
+        "灰肌",
+        "浅烧"
+      ]
+    },
+    "price_cny": 2580,
+    "price_usd": 430,
+    "availability": "常驻单售",
+    "hybrid_notes": "偏修长美青年体型（肩宽16cm、腰仅22.2cm），极适合哥特、吸血鬼、精灵类阴郁系男头。",
+    "views": [],
+    "source": {
+      "site": "BJDivas",
+      "url": "https://bjdivas.com/"
+    },
+    "notes": "幻境 73cm 男素体，在欧美 BJDivas 长期稳居热销榜，关节顺滑度与特肌表现口碑出色。"
+  },
+  {
+    "id": "granado-titan-75",
+    "brand": "Granado",
+    "brand_cn": "Granado",
+    "country": "CN",
+    "name": "Granado Titan 75cm Muscular Male Body",
+    "name_cn": "Granado Titan 75cm 健美肌肉男体",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "75cm级",
+    "size_class": "叔叔体",
+    "height_cm": 75.0,
+    "gender": "male",
+    "styles": [
+      "成熟",
+      "肌肉",
+      "写实"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 67.5,
+      "neck_cm": 13.0,
+      "shoulder_cm": 19.5,
+      "chest_cm": 39.0,
+      "waist_cm": 28.0,
+      "hip_cm": 35.5,
+      "arm_cm": 23.5,
+      "leg_cm": 39.5,
+      "foot_cm": 9.8,
+      "head_fit_cm": "22-23",
+      "eye_mm": "12-14",
+      "joint": "超强健美体块解剖 · 双关节",
+      "skins": [
+        "Pink",
+        "New Normal",
+        "Sunshine",
+        "Bronze",
+        "Tan"
+      ]
+    },
+    "price_cny": 4500,
+    "price_usd": 629,
+    "availability": "限时受注",
+    "hybrid_notes": "胸围39cm、脖围13cm的超级壮汉体，需配大头围写实硬汉头雕及定制宽肩服饰。",
+    "views": [],
+    "source": {
+      "site": "Granado 官网",
+      "url": "https://www.doll-granado.com/"
+    },
+    "notes": "Granado 肌肉体系的极致形态（Titan），比 Embody 与 Lads 更加宽厚雄壮。"
+  },
+  {
+    "id": "myou-1-6-girl-27",
+    "brand": "MYOU Doll",
+    "brand_cn": "MYOU 偶遇",
+    "country": "CN",
+    "name": "MYOU 1/6 27cm Girl Body (Ver.2)",
+    "name_cn": "MYOU 六分 27cm 幼女体（二代）",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "1/6",
+    "size_class": "六分",
+    "height_cm": 27.0,
+    "gender": "female",
+    "styles": [
+      "幼体",
+      "少女"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 21.5,
+      "neck_cm": 6.0,
+      "shoulder_cm": 6.5,
+      "chest_cm": 13.0,
+      "waist_cm": 12.2,
+      "hip_cm": 14.5,
+      "arm_cm": 8.0,
+      "leg_cm": 11.8,
+      "foot_cm": 4.0,
+      "head_fit_cm": "16-17",
+      "eye_mm": "14",
+      "joint": "双关节 · 圆润幼童比例 · 三段躯干可选",
+      "skins": [
+        "白肌",
+        "粉肌",
+        "普肌",
+        "咖啡肌",
+        "浅烧"
+      ]
+    },
+    "price_cny": 820,
+    "price_usd": 135,
+    "availability": "常驻单售",
+    "hybrid_notes": "标准YoSD尺寸，新手入坑树脂六分的高性价比之选，与绝大多数六分洋装通用。",
+    "views": [],
+    "source": {
+      "site": "MYOU 官网",
+      "url": "https://www.myou-doll.com/"
+    },
+    "notes": "MYOU 极受好评的六分幼体，打磨细腻、站姿稳健，海内外代理常驻热卖。"
+  },
+  {
+    "id": "nympheas-1-6-chubby",
+    "brand": "Nympheas Dolls",
+    "brand_cn": "Nympheas Dolls",
+    "country": "FR",
+    "name": "Nympheas Dolls 27cm Fairy Chubby Body",
+    "name_cn": "Nympheas 27cm 法式精灵六分体",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "1/6",
+    "size_class": "六分",
+    "height_cm": 27.0,
+    "gender": "female",
+    "styles": [
+      "幼体",
+      "特殊体"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 21.8,
+      "neck_cm": 5.5,
+      "chest_cm": 13.0,
+      "waist_cm": 12.5,
+      "hip_cm": 17.5,
+      "foot_cm": 4.0,
+      "head_fit_cm": "16-17",
+      "eye_mm": "14",
+      "joint": "法式独立艺术雕塑 · 丰满圆润梨形幼体",
+      "skins": [
+        "Petal",
+        "Peach",
+        "Mint",
+        "Lavender",
+        "Choco"
+      ]
+    },
+    "price_cny": 2450,
+    "price_usd": 340,
+    "availability": "限时受注",
+    "hybrid_notes": "法系艺术幼体特色（臀围偏宽17.5cm、特调马卡龙幻彩树脂色），欧洲娃圈人气极高。",
+    "views": [],
+    "source": {
+      "site": "Nympheas Dolls 官网",
+      "url": "https://www.nympheasdolls.com/"
+    },
+    "notes": "法国独立工作室 Nympheas Dolls 招牌艺术精灵素体，常推出薄荷绿、丁香紫等梦幻限定肤色。"
+  },
+  {
+    "id": "dreamhigh-micro-14",
+    "brand": "DreamHigh Studio",
+    "brand_cn": "DreamHigh Studio",
+    "country": "ID",
+    "name": "DreamHigh Studio Micro Fairy Body (14cm)",
+    "name_cn": "DreamHigh 14cm 微缩精灵 BJD 体",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "1/12",
+    "size_class": "十二分",
+    "height_cm": 14.0,
+    "gender": "neutral",
+    "styles": [
+      "幼体",
+      "特殊体"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 10.5,
+      "neck_cm": 3.0,
+      "chest_cm": 6.8,
+      "waist_cm": 6.4,
+      "hip_cm": 7.6,
+      "foot_cm": 1.8,
+      "eye_mm": "6-8",
+      "joint": "高精密微型树脂拉筋球关节",
+      "skins": [
+        "Porcelain White",
+        "Natural",
+        "Fantasy Tint"
+      ]
+    },
+    "price_cny": 2200,
+    "price_usd": 310,
+    "availability": "限时受注",
+    "hybrid_notes": "收藏级微缩手工艺术树脂娃，Denver Doll 长期推出独家限定全套（如 LE10）。",
+    "views": [],
+    "source": {
+      "site": "Denver Doll Emporium",
+      "url": "https://www.denverdoll.com/"
+    },
+    "notes": "DreamHigh Studio 微缩艺术精灵体，以如瓷偶般的细腻手部雕塑与童话设定风靡欧美藏家。"
+  },
+  {
+    "id": "volks-sd-midi",
+    "brand": "Volks",
+    "brand_cn": "沃克斯",
+    "country": "JP",
+    "name": "Super Dollfie Midi (SDM 42.5cm)",
+    "name_cn": "Volks SDM 四分新世代素体（42.5cm）",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "1/4",
+    "size_class": "四分",
+    "height_cm": 42.5,
+    "gender": "neutral",
+    "styles": [
+      "少女",
+      "少年",
+      "写实"
+    ],
+    "bust_options": [
+      "坐姿体/常规体"
+    ],
+    "specs": {
+      "height_no_head_cm": 36.5,
+      "neck_cm": 7.8,
+      "shoulder_cm": 9.2,
+      "chest_cm": 18.2,
+      "waist_cm": 15.0,
+      "hip_cm": 20.4,
+      "arm_cm": 12.2,
+      "leg_cm": 20.5,
+      "foot_cm": 5.8,
+      "head_fit_cm": "18.5-19.5",
+      "eye_mm": "16",
+      "joint": "继承SDGr可动理念的新一代四分双关节",
+      "skins": [
+        "Fair",
+        "White",
+        "Sunlight"
+      ]
+    },
+    "price_cny": 2650,
+    "price_usd": 370,
+    "availability": "仅随全套",
+    "hybrid_notes": "接替老MSD的Volks现役四分主力（FCS全选定制常驻），脚长5.8cm略大于韩系纤细四分。",
+    "views": [],
+    "source": {
+      "site": "Volks Dollfie 官网",
+      "url": "https://dollfie.volks.co.jp/sd/about_bodysize/"
+    },
+    "notes": "Volks 用于接替老款 MSD 的新一代四分树脂素体，手脚与关节美观度全面升级。"
+  },
+  {
+    "id": "switch-hd70-attractive",
+    "brand": "Switch",
+    "brand_cn": "Switch",
+    "country": "KR",
+    "name": "Switch HD70Boy Attractive Body (70cm)",
+    "name_cn": "Switch HD70 美青年叔体（70cm）",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "70cm级",
+    "size_class": "叔叔体",
+    "height_cm": 70.0,
+    "gender": "male",
+    "styles": [
+      "青年",
+      "肌肉",
+      "写实"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 63.0,
+      "neck_cm": 11.2,
+      "shoulder_cm": 16.5,
+      "chest_cm": 31.8,
+      "waist_cm": 23.6,
+      "hip_cm": 30.8,
+      "arm_cm": 21.5,
+      "leg_cm": 36.8,
+      "foot_cm": 8.6,
+      "head_fit_cm": "21.5-22.5",
+      "eye_mm": "14-16",
+      "joint": "HD系列精雕锁骨与流畅双关节",
+      "skins": [
+        "Powder Beige",
+        "Rosy White",
+        "Milktea Rose",
+        "Mocha Brown"
+      ]
+    },
+    "price_cny": 4300,
+    "price_usd": 600,
+    "availability": "限时受注",
+    "hybrid_notes": "比HD65更挺拔（70cm、脖围11.2cm），与Switch人气大男头及多数韩系美少年头完美契合。",
+    "views": [],
+    "source": {
+      "site": "Switch 官网",
+      "url": "https://from-switch.com/"
+    },
+    "notes": "Switch 继 HD65 之后的 70cm 旗舰青年男体，保留品牌极具代表性的精致手脚与肩颈雕塑。"
+  },
+  {
+    "id": "soom-mega-gem-68",
+    "brand": "Soom",
+    "brand_cn": "Soom",
+    "country": "KR",
+    "name": "Soom Mega Gem Male Body (68cm)",
+    "name_cn": "Soom Mega Gem 68cm 强壮男体",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "70cm级",
+    "size_class": "叔叔体",
+    "height_cm": 68.0,
+    "gender": "male",
+    "styles": [
+      "成熟",
+      "肌肉",
+      "写实"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 60.5,
+      "neck_cm": 12.2,
+      "shoulder_cm": 18.0,
+      "chest_cm": 37.5,
+      "waist_cm": 26.8,
+      "hip_cm": 34.5,
+      "arm_cm": 21.0,
+      "leg_cm": 35.0,
+      "foot_cm": 8.9,
+      "head_fit_cm": "21.5-22.5",
+      "eye_mm": "14",
+      "joint": "高度健硕胸背块面 · 兼容部分Super Gem兽肢配件",
+      "skins": [
+        "Cream White",
+        "Normal",
+        "Tawny",
+        "Bronze"
+      ]
+    },
+    "price_cny": 4150,
+    "price_usd": 580,
+    "availability": "限时受注",
+    "hybrid_notes": "比Super Gem宽大一圈但矮于ID75，胸围高达37.5cm，呈现极强英雄肌肉量感。",
+    "views": [],
+    "source": {
+      "site": "SOOM The Gem 官网",
+      "url": "https://gem.dollsoom.com/en/"
+    },
+    "notes": "SOOM 介于 Super Gem 与 Idealian 之间的厚实肌肉男体线，常搭载重装幻想月娃。"
+  },
+  {
+    "id": "iplehouse-fid-woman-44",
+    "brand": "Iplehouse",
+    "brand_cn": "Iplehouse",
+    "country": "KR",
+    "name": "Iplehouse FID Fashion Woman Body (44cm)",
+    "name_cn": "Iplehouse FID 44cm 写实风尚女体",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "1/4",
+    "size_class": "四分",
+    "height_cm": 44.0,
+    "gender": "female",
+    "styles": [
+      "成熟",
+      "丰满",
+      "写实"
+    ],
+    "bust_options": [
+      "Small",
+      "Medium",
+      "Glamour",
+      "Model"
+    ],
+    "specs": {
+      "height_no_head_cm": 39.2,
+      "neck_cm": 6.4,
+      "shoulder_cm": 9.0,
+      "chest_cm": 19.5,
+      "waist_cm": 13.0,
+      "hip_cm": 20.8,
+      "foot_cm": 5.4,
+      "head_fit_cm": "14-15",
+      "eye_mm": "8",
+      "joint": "四分高度里的写实超模头身比 · 双关节",
+      "skins": [
+        "White",
+        "Normal",
+        "Peach Gold",
+        "Real",
+        "Ebony"
+      ]
+    },
+    "price_cny": 2400,
+    "price_usd": 335,
+    "availability": "停产预警",
+    "hybrid_notes": "开创四分小头写实风尚（FID）流派的里程碑素体，适配8mm小眼与时尚四分服饰（如Raccoon/SartoriaJ 48部分互通）。",
+    "views": [],
+    "source": {
+      "site": "Iplehouse 官网",
+      "url": "https://iplehouse.com/"
+    },
+    "notes": "Iplehouse 最受欢迎的写实四分风尚线（Fashion Iplehouse Doll），2026年底海外论坛传出品牌关停动向，二手极具参考价值。"
+  },
+  {
+    "id": "obitsu-48-girl",
+    "brand": "Obitsu",
+    "brand_cn": "奥比茨",
+    "country": "JP",
+    "name": "Obitsu 48cm Female Body (OB48)",
+    "name_cn": "Obitsu 48cm 软胶女体（OB48）",
+    "type": "MJD",
+    "material": "软胶+内部骨架",
+    "scale": "大四分",
+    "size_class": "大四分",
+    "height_cm": 48.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "动漫",
+      "纤细"
+    ],
+    "bust_options": [
+      "S胸",
+      "M胸",
+      "L胸"
+    ],
+    "specs": {
+      "height_no_head_cm": 41.0,
+      "neck_cm": 7.5,
+      "shoulder_cm": 9.5,
+      "chest_cm": 20.5,
+      "waist_cm": 14.5,
+      "hip_cm": 22.0,
+      "foot_cm": 6.0,
+      "head_fit_cm": "19-21",
+      "eye_mm": "20",
+      "joint": "与Obitsu 50共用骨架体系，缩短腿长呈现更娇小少女感",
+      "skins": [
+        "Whitey",
+        "Natural"
+      ]
+    },
+    "price_cny": 980,
+    "price_usd": 145,
+    "availability": "常驻单售",
+    "hybrid_notes": "Azone Iris Collect 45/48 体系的骨架母体，比DD/OB50更适合做1/4偏大少女比例，脚底内置磁铁可选。",
+    "views": [
+      {
+        "view": "正面",
+        "part": "全身",
+        "url": "images/obitsu-48-girl/01.webp"
+      },
+      {
+        "view": "细节",
+        "part": "全身",
+        "url": "images/obitsu-48-girl/02.webp"
+      },
+      {
+        "view": "细节",
+        "part": "全身",
+        "url": "images/obitsu-48-girl/03.webp"
+      }
+    ],
+    "source": {
+      "site": "Obitsu 官网",
+      "url": "https://obitsu.co.jp/doll-division/obitsu-body-and-parts/obitsu48/"
+    },
+    "notes": "Obitsu 48cm 大四分软胶女素体，兼顾可动稳定与亲民定价。"
+  },
+  {
+    "id": "obitsu-60-girl",
+    "brand": "Obitsu",
+    "brand_cn": "奥比茨",
+    "country": "JP",
+    "name": "Obitsu 60cm Female Body (OB60)",
+    "name_cn": "Obitsu 60cm 三分软胶女体（OB60）",
+    "type": "MJD",
+    "material": "软胶+内部骨架",
+    "scale": "1/3",
+    "size_class": "三分",
+    "height_cm": 60.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "动漫",
+      "丰满"
+    ],
+    "bust_options": [
+      "S胸",
+      "M胸",
+      "L胸"
+    ],
+    "specs": {
+      "height_no_head_cm": 53.0,
+      "neck_cm": 8.0,
+      "shoulder_cm": 11.2,
+      "chest_cm": 24.5,
+      "waist_cm": 16.5,
+      "hip_cm": 25.5,
+      "foot_cm": 6.8,
+      "head_fit_cm": "21-22.5",
+      "eye_mm": "22",
+      "joint": "全尺寸机械骨架 · 轻量化软胶",
+      "skins": [
+        "Whitey",
+        "Natural"
+      ]
+    },
+    "price_cny": 1150,
+    "price_usd": 170,
+    "availability": "常驻单售",
+    "hybrid_notes": "比Volks DD更平价的日产60cm软胶三分素体，DD/SD女装通穿，颈口兼容多数动漫软胶头。",
+    "views": [
+      {
+        "view": "正面",
+        "part": "全身",
+        "url": "images/obitsu-60-girl/01.webp"
+      },
+      {
+        "view": "细节",
+        "part": "全身",
+        "url": "images/obitsu-60-girl/02.webp"
+      },
+      {
+        "view": "细节",
+        "part": "全身",
+        "url": "images/obitsu-60-girl/03.webp"
+      }
+    ],
+    "source": {
+      "site": "Obitsu 官网",
+      "url": "https://obitsu.co.jp/doll-division/obitsu-body-and-parts/obitsu60/"
+    },
+    "notes": "Obitsu 最大号标准消费级软胶素体（60cm），是日系三分胶皮入门常青款。"
+  },
+  {
+    "id": "ufdoll-1-6-vinyl-girl",
+    "brand": "UFdoll",
+    "brand_cn": "UFdoll",
+    "country": "CN",
+    "name": "UFdoll 1/6 26cm Vinyl MJD Girl Body",
+    "name_cn": "UFdoll 六分 26cm 软胶少女/幼体",
+    "type": "MJD",
+    "material": "软胶+POM骨架",
+    "scale": "1/6",
+    "size_class": "六分",
+    "height_cm": 26.5,
+    "gender": "female",
+    "styles": [
+      "幼体",
+      "动漫"
+    ],
+    "bust_options": [
+      "平胸",
+      "微胸"
+    ],
+    "specs": {
+      "height_no_head_cm": 21.0,
+      "neck_cm": 5.5,
+      "shoulder_cm": 6.0,
+      "chest_cm": 12.5,
+      "waist_cm": 11.8,
+      "hip_cm": 15.0,
+      "foot_cm": 3.8,
+      "head_fit_cm": "15-17",
+      "eye_mm": "14-16",
+      "joint": "POM机械内骨架 · 防染软胶",
+      "skins": [
+        "白肌",
+        "普肌",
+        "粉肌",
+        "小麦肌"
+      ]
+    },
+    "price_cny": 168,
+    "price_usd": 32,
+    "availability": "常驻单售",
+    "hybrid_notes": "两百元内极具性价比的六分软胶素体，适配Imomo/TinyFox/YoSD六分头与服饰。",
+    "views": [],
+    "source": {
+      "site": "LegendDoll",
+      "url": "https://www.legenddoll.net/"
+    },
+    "notes": "UFdoll 1/6 软胶线主力，填补20cm迷你六分与38cm四分之间的主流YoSD高度。"
+  },
+  {
+    "id": "ufdoll-1-4-chubby-girl",
+    "brand": "UFdoll",
+    "brand_cn": "UFdoll",
+    "country": "CN",
+    "name": "UFdoll 1/4 Chubby / Plump Girl Body (40cm)",
+    "name_cn": "UFdoll 四分肉感胖胖女体（40cm）",
+    "type": "MJD",
+    "material": "软胶+POM骨架",
+    "scale": "1/4",
+    "size_class": "四分",
+    "height_cm": 40.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "动漫",
+      "丰满"
+    ],
+    "bust_options": [
+      "小胸",
+      "大胸"
+    ],
+    "specs": {
+      "height_no_head_cm": 33.8,
+      "neck_cm": 6.6,
+      "shoulder_cm": 8.0,
+      "chest_cm": 18.0,
+      "waist_cm": 15.2,
+      "hip_cm": 22.8,
+      "foot_cm": 5.3,
+      "head_fit_cm": "18-20",
+      "eye_mm": "16-18",
+      "joint": "POM骨架 · 肉感梨形软胶外皮",
+      "skins": [
+        "白肌",
+        "普肌",
+        "粉肌",
+        "小麦肌"
+      ]
+    },
+    "price_cny": 320,
+    "price_usd": 56,
+    "availability": "常驻单售",
+    "hybrid_notes": "主打类似Kumako/Mochi-ashi的肉感大腿与丰腴梨形下肢（臀围22.8cm），定价极其亲民。",
+    "views": [],
+    "source": {
+      "site": "LegendDoll",
+      "url": "https://www.legenddoll.net/"
+    },
+    "notes": "UFdoll 顺应四分肉感审美推出的高性价比胖胖体，与大号MDD/熊妹系裙装兼容度高。"
+  },
+  {
+    "id": "angellstudio-74-senior-boy",
+    "brand": "Angell Studio",
+    "brand_cn": "天使工房 AS",
+    "country": "CN",
+    "name": "Angell Studio 74cm Senior Male Body",
+    "name_cn": "天使工房 74cm 华丽叔体",
+    "type": "BJD",
+    "material": "环保树脂",
+    "scale": "75cm级",
+    "size_class": "叔叔体",
+    "height_cm": 74.0,
+    "gender": "male",
+    "styles": [
+      "成熟",
+      "肌肉",
+      "写实"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 67.0,
+      "neck_cm": 11.6,
+      "shoulder_cm": 17.5,
+      "chest_cm": 33.8,
+      "waist_cm": 24.8,
+      "hip_cm": 32.5,
+      "arm_cm": 22.5,
+      "leg_cm": 40.0,
+      "foot_cm": 9.0,
+      "head_fit_cm": "21.5-22.5",
+      "eye_mm": "14-16",
+      "joint": "抗黄化环保树脂 · 三段躯干 · 细腻肌理",
+      "skins": [
+        "实心牛奶白",
+        "实心白",
+        "实心粉普",
+        "实心黄普",
+        "透肌"
+      ]
+    },
+    "price_cny": 2780,
+    "price_usd": 459,
+    "availability": "常驻单售",
+    "hybrid_notes": "天使工房抗黄化环保树脂与透肌工艺极具辨识度，脖围11.6cm，适配该社全系列国风/欧式大男头。",
+    "views": [],
+    "source": {
+      "site": "Angell Studio 官网",
+      "url": "https://www.angell-studio.com/"
+    },
+    "notes": "天使工房旗舰 74cm 成年男素体，兼具力量感与华贵挺拔的礼服/汉服衣架比例。"
+  },
+  {
+    "id": "ringdoll-rteenager-60",
+    "brand": "Ringdoll",
+    "brand_cn": "戒之人形",
+    "country": "CN",
+    "name": "Ringdoll RTeenager RTbody-04 (60cm)",
+    "name_cn": "戒之人形 RTbody-04 少年三分体（60cm）",
+    "type": "BJD",
+    "material": "树脂",
+    "scale": "1/3",
+    "size_class": "三分",
+    "height_cm": 60.0,
+    "gender": "male",
+    "styles": [
+      "少年",
+      "纤细",
+      "写实"
+    ],
+    "bust_options": [],
+    "specs": {
+      "height_no_head_cm": 53.5,
+      "neck_cm": 9.6,
+      "shoulder_cm": 13.5,
+      "chest_cm": 25.0,
+      "waist_cm": 19.5,
+      "hip_cm": 25.5,
+      "arm_cm": 18.0,
+      "leg_cm": 32.5,
+      "foot_cm": 7.5,
+      "head_fit_cm": "20-21",
+      "eye_mm": "14",
+      "joint": "双关节 · 清瘦美少年体态",
+      "skins": [
+        "白肌",
+        "普肌",
+        "小麦肌"
+      ]
+    },
+    "price_cny": 2100,
+    "price_usd": 359,
+    "availability": "常驻单售",
+    "hybrid_notes": "Ringdoll Teenager 线核心少年体（脖围9.6cm），Denver Doll 等海外代理长期现货与预售。",
+    "views": [],
+    "source": {
+      "site": "Denver Doll Emporium",
+      "url": "https://www.denverdoll.com/"
+    },
+    "notes": "Ringdoll 青春少年线 60cm 素体，清瘦精致，承载 Omega Silver 等人气少年限定。"
+  },
+  {
+    "id": "loongsoul-b-g62-02",
+    "brand": "LoongSoul",
+    "brand_cn": "龙魂人形社",
+    "country": "CN",
+    "name": "LoongSoul B-G62-02 62cm Girl Body",
+    "name_cn": "龙魂 62cm 纤美三分女体（B-G62-02）",
+    "type": "BJD",
+    "material": "环保树脂",
+    "scale": "1/3",
+    "size_class": "三分",
+    "height_cm": 62.0,
+    "gender": "female",
+    "styles": [
+      "少女",
+      "成熟",
+      "纤细"
+    ],
+    "bust_options": [
+      "小胸",
+      "中胸",
+      "大胸"
+    ],
+    "specs": {
+      "height_no_head_cm": 55.5,
+      "neck_cm": 8.8,
+      "shoulder_cm": 12.0,
+      "chest_cm": 25.5,
+      "waist_cm": 17.0,
+      "hip_cm": 26.8,
+      "arm_cm": 18.8,
+      "leg_cm": 33.0,
+      "foot_cm": 7.1,
+      "head_fit_cm": "20-21",
+      "eye_mm": "14",
+      "joint": "三段躯干 · 纤美高挑三分女体 · 可换高跟脚",
+      "skins": [
+        "进口白",
+        "进口粉普",
+        "进口黄普"
+      ]
+    },
+    "price_cny": 2380,
+    "price_usd": 395,
+    "availability": "常驻单售",
+    "hybrid_notes": "比58女更高挑（62cm），线条修长柔和，适合搭配仙侠御姐与大气三分女头。",
+    "views": [],
+    "source": {
+      "site": "Alice's Collections (LoongSoul)",
+      "url": "https://www.acbjd.com/loongsoul-doll-c-174.html"
+    },
+    "notes": "龙魂主力 62cm 高挑三分女素体，兼顾古典温婉与现代高挑头身比。"
+  }
+]

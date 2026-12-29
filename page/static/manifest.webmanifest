@@ -1,0 +1,14 @@
+{
+  "name": "BJD 情报与素体图鉴",
+  "short_name": "BJD 图鉴",
+  "description": "每日追踪全球 BJD / MJD 新品发布、海外论坛深挖讨论、娃社折扣截单，并收录全维度可比对素体实测数据图鉴。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f3ee",
+  "theme_color": "#9b2c3d",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

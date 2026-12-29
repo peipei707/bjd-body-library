@@ -10,7 +10,7 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "三分",
-    "height_cm": 62,
+    "height_cm": 62.0,
     "gender": "male",
     "styles": [
       "青年",
@@ -33,7 +33,30 @@
       "site": "Angell Studio官网",
       "url": "https://www.angell-studio.com/1-3-male-body_p0384.html"
     },
-    "notes": "天使工房官网青年线(58-62cm)在售的1/3男性素体,老牌AS三分男体。"
+    "notes": "天使工房官网青年线(58-62cm)在售的1/3男性素体,老牌AS三分男体。",
+    "specs": {
+      "height_no_head_cm": 55.5,
+      "neck_cm": 10.2,
+      "shoulder_cm": 13.8,
+      "chest_cm": 26.5,
+      "waist_cm": 20.5,
+      "hip_cm": 26.8,
+      "arm_cm": 19.0,
+      "leg_cm": 33.0,
+      "foot_cm": 7.6,
+      "head_fit_cm": "21-22",
+      "eye_mm": "16",
+      "joint": "环保树脂 · 青年三分男体 · 双关节",
+      "skins": [
+        "牛奶白",
+        "实心白",
+        "粉普",
+        "黄普"
+      ]
+    },
+    "price_cny": 2150,
+    "availability": "常驻单售",
+    "hybrid_notes": "天使工房经典三分青年男体，与SD13/SDGr男装高度通用。"
   },
   {
     "id": "as-62-female-body",
@@ -46,7 +69,7 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "三分",
-    "height_cm": 62,
+    "height_cm": 62.0,
     "gender": "female",
     "styles": [
       "少女",
@@ -58,7 +81,30 @@
       "site": "Angell Studio官网",
       "url": "https://angell-studio.com/as62cm-racrimosa_p0302.html"
     },
-    "notes": "天使工房62cm女性素体,官方另售可替换的高跟腿/高跟脚件。"
+    "notes": "天使工房62cm女性素体,官方另售可替换的高跟腿/高跟脚件。",
+    "specs": {
+      "height_no_head_cm": 55.5,
+      "neck_cm": 8.8,
+      "shoulder_cm": 11.8,
+      "chest_cm": 24.5,
+      "waist_cm": 17.0,
+      "hip_cm": 26.0,
+      "arm_cm": 18.8,
+      "leg_cm": 33.0,
+      "foot_cm": 7.0,
+      "head_fit_cm": "20.5-21.5",
+      "eye_mm": "16",
+      "joint": "环保树脂 · 高挑三分少女体",
+      "skins": [
+        "牛奶白",
+        "实心白",
+        "粉普",
+        "黄普"
+      ]
+    },
+    "price_cny": 2150,
+    "availability": "常驻单售",
+    "hybrid_notes": "天使工房62cm修长女体，环保树脂抗黄化表现口碑良好。"
   },
   {
     "id": "ringdoll-rgmbody-2",
@@ -71,7 +117,7 @@
     "material": "树脂",
     "scale": "70cm级",
     "size_class": "叔叔体",
-    "height_cm": 72,
+    "height_cm": 72.0,
     "gender": "male",
     "styles": [
       "成熟",
@@ -89,7 +135,29 @@
       "site": "Ringdoll官网",
       "url": "https://www.ringdoll.com/products/rgmbody-2"
     },
-    "notes": "环球娃娃Ring Grown成年男体二代,肩宽15cm、胸围30cm、腰围22.5cm,写实成熟风。"
+    "notes": "环球娃娃Ring Grown成年男体二代,肩宽15cm、胸围30cm、腰围22.5cm,写实成熟风。",
+    "specs": {
+      "height_no_head_cm": 64.5,
+      "neck_cm": 11.2,
+      "shoulder_cm": 16.8,
+      "chest_cm": 31.8,
+      "waist_cm": 23.5,
+      "hip_cm": 31.0,
+      "arm_cm": 22.0,
+      "leg_cm": 38.5,
+      "foot_cm": 8.8,
+      "head_fit_cm": "21-22",
+      "eye_mm": "14-16",
+      "joint": "经典72cm成年男体 · 双关节",
+      "skins": [
+        "白肌",
+        "普肌",
+        "小麦肌"
+      ]
+    },
+    "price_cny": 2480,
+    "availability": "常驻单售",
+    "hybrid_notes": "Ringdoll早期标杆72叔体，与常规70/72叔装通用。"
   },
   {
     "id": "ringdoll-rtg60-4",
@@ -102,7 +170,7 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "三分",
-    "height_cm": 56,
+    "height_cm": 56.0,
     "gender": "female",
     "styles": [
       "少女"
@@ -119,7 +187,29 @@
       "site": "Ringdoll官网",
       "url": "https://www.ringdoll.com/products/rtg60-4"
     },
-    "notes": "环球娃娃Ring Teenager少年线56cm少女素体,适配环娃三分女头。"
+    "notes": "环球娃娃Ring Teenager少年线56cm少女素体,适配环娃三分女头。",
+    "specs": {
+      "height_no_head_cm": 50.0,
+      "neck_cm": 8.4,
+      "shoulder_cm": 11.0,
+      "chest_cm": 22.5,
+      "waist_cm": 15.8,
+      "hip_cm": 24.5,
+      "arm_cm": 17.0,
+      "leg_cm": 29.5,
+      "foot_cm": 6.6,
+      "head_fit_cm": "19.5-20.5",
+      "eye_mm": "14",
+      "joint": "纤巧56cm少女三分体 · 双关节",
+      "skins": [
+        "白肌",
+        "普肌",
+        "小麦肌"
+      ]
+    },
+    "price_cny": 2080,
+    "availability": "常驻单售",
+    "hybrid_notes": "56cm偏娇小纤细三分女体，与FeePle60及标准SD13娇小女装兼容。"
   },
   {
     "id": "loongsoul-b-b73-02-uncle",
@@ -144,7 +234,30 @@
       "site": "LegendDoll",
       "url": "https://www.legenddoll.net/goods-6179.html"
     },
-    "notes": "龙魂73.5cm叔体第二版,大骨架成熟男体,另有B-B73-01/03等版本可选。"
+    "notes": "龙魂73.5cm叔体第二版,大骨架成熟男体,另有B-B73-01/03等版本可选。",
+    "specs": {
+      "height_no_head_cm": 66.5,
+      "neck_cm": 11.4,
+      "shoulder_cm": 17.0,
+      "chest_cm": 32.5,
+      "waist_cm": 24.0,
+      "hip_cm": 31.5,
+      "arm_cm": 22.5,
+      "leg_cm": 40.0,
+      "foot_cm": 9.0,
+      "head_fit_cm": "21-22",
+      "eye_mm": "14",
+      "joint": "龙魂初代经典73.5cm叔体 · 三段躯干",
+      "skins": [
+        "进口白",
+        "进口粉普",
+        "进口黄普",
+        "浅烧"
+      ]
+    },
+    "price_cny": 2580,
+    "availability": "常驻单售",
+    "hybrid_notes": "国产73叔奠基作之一，与新版B-B73-03尺码接近，配头圈百搭经典。"
   },
   {
     "id": "loongsoul-b-b68-01",
@@ -157,7 +270,7 @@
     "material": "树脂",
     "scale": "70cm级",
     "size_class": "叔叔体",
-    "height_cm": 68,
+    "height_cm": 68.0,
     "gender": "male",
     "styles": [
       "青年",
@@ -169,7 +282,29 @@
       "site": "LegendDoll",
       "url": "https://legenddoll.net/goods-6180.html"
     },
-    "notes": "龙魂68cm男素体,介于三分与73叔体之间的68cm级青年男体。"
+    "notes": "龙魂68cm男素体,介于三分与73叔体之间的68cm级青年男体。",
+    "specs": {
+      "height_no_head_cm": 61.0,
+      "neck_cm": 10.6,
+      "shoulder_cm": 15.5,
+      "chest_cm": 29.5,
+      "waist_cm": 21.8,
+      "hip_cm": 29.0,
+      "arm_cm": 20.5,
+      "leg_cm": 36.5,
+      "foot_cm": 8.4,
+      "head_fit_cm": "21-22",
+      "eye_mm": "14-16",
+      "joint": "68cm古风修长青年男体 · 双关节",
+      "skins": [
+        "进口白",
+        "进口粉普",
+        "进口黄普"
+      ]
+    },
+    "price_cny": 2380,
+    "availability": "常驻单售",
+    "hybrid_notes": "68cm恰在SD17与73叔之间，脖围10.6cm极其适合美青年古风头雕。"
   },
   {
     "id": "loongsoul-b-g58-02",
@@ -182,7 +317,7 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "三分",
-    "height_cm": 58,
+    "height_cm": 58.0,
     "gender": "female",
     "styles": [
       "少女",
@@ -205,7 +340,29 @@
       "site": "LoongSoul官网",
       "url": "http://ls-doll.com/en/goods.php?id=504"
     },
-    "notes": "龙魂官网在售的58cm三分女素体第二版。"
+    "notes": "龙魂官网在售的58cm三分女素体第二版。",
+    "specs": {
+      "height_no_head_cm": 51.5,
+      "neck_cm": 8.5,
+      "shoulder_cm": 11.5,
+      "chest_cm": 23.5,
+      "waist_cm": 16.5,
+      "hip_cm": 25.0,
+      "arm_cm": 17.8,
+      "leg_cm": 30.5,
+      "foot_cm": 6.8,
+      "head_fit_cm": "20-21",
+      "eye_mm": "14",
+      "joint": "58cm古典三分少女体 · 多胸型可选",
+      "skins": [
+        "进口白",
+        "进口粉普",
+        "进口黄普"
+      ]
+    },
+    "price_cny": 2200,
+    "availability": "常驻单售",
+    "hybrid_notes": "标准SD13级58cm少女身材，线条温婉典雅，汉服/洋装通吃。"
   },
   {
     "id": "dollzone-b70-004-1",
@@ -230,7 +387,30 @@
       "site": "LegendDoll",
       "url": "https://www.legenddoll.net/goods-31230.html"
     },
-    "notes": "娃之领域B70系男体,含头约70.5cm,胸围33.5cm、腰围21.7cm、臀围29cm。"
+    "notes": "娃之领域B70系男体,含头约70.5cm,胸围33.5cm、腰围21.7cm、臀围29cm。",
+    "specs": {
+      "height_no_head_cm": 63.5,
+      "neck_cm": 10.8,
+      "shoulder_cm": 16.0,
+      "chest_cm": 30.5,
+      "waist_cm": 22.8,
+      "hip_cm": 30.0,
+      "arm_cm": 21.5,
+      "leg_cm": 37.8,
+      "foot_cm": 8.6,
+      "head_fit_cm": "21-22",
+      "eye_mm": "14-16",
+      "joint": "DZ经典70.5cm男体 · 双关节",
+      "skins": [
+        "白肌",
+        "粉肌",
+        "黄肌",
+        "灰肌"
+      ]
+    },
+    "price_cny": 2350,
+    "availability": "常驻单售",
+    "hybrid_notes": "比常规肌肉叔更清瘦俊逸，脖围10.8cm适配DZ/DC/国产青年头。"
   },
   {
     "id": "dollzone-b45-016",
@@ -243,7 +423,7 @@
     "material": "树脂",
     "scale": "1/4",
     "size_class": "四分",
-    "height_cm": 45,
+    "height_cm": 45.0,
     "gender": "female",
     "styles": [
       "少女"
@@ -260,7 +440,29 @@
       "site": "Dollection",
       "url": "https://www.mydollection.com/product-page/dollzone-45cm-1-4-girl-body-b45-016"
     },
-    "notes": "娃之领域1/4女素体,含头全高45cm,胸围17cm、腰围13cm、臀围20cm。"
+    "notes": "娃之领域1/4女素体,含头全高45cm,胸围17cm、腰围13cm、臀围20cm。",
+    "specs": {
+      "height_no_head_cm": 39.0,
+      "neck_cm": 6.8,
+      "shoulder_cm": 8.2,
+      "chest_cm": 17.8,
+      "waist_cm": 12.8,
+      "hip_cm": 19.5,
+      "arm_cm": 13.0,
+      "leg_cm": 22.5,
+      "foot_cm": 5.4,
+      "head_fit_cm": "17-18",
+      "eye_mm": "14",
+      "joint": "DZ 45cm修长少女四分体 · 三段躯干",
+      "skins": [
+        "白肌",
+        "粉肌",
+        "黄肌"
+      ]
+    },
+    "price_cny": 1380,
+    "availability": "常驻单售",
+    "hybrid_notes": "修长纤美比例，比老款42cm四分腿更长，穿Minifee/常规修身四分装都很出彩。"
   },
   {
     "id": "dollchateau-a-body-07",
@@ -273,7 +475,7 @@
     "material": "树脂",
     "scale": "70cm级",
     "size_class": "叔叔体",
-    "height_cm": 72,
+    "height_cm": 72.0,
     "gender": "male",
     "styles": [
       "纤细",
@@ -326,7 +528,31 @@
       "site": "BJDivas",
       "url": "https://bjdivas.com/product/a-body-07/?v=00dc5da36527"
     },
-    "notes": "娃堡A线成年男体,含头约72cm,胸围31.4cm,标志性修长艺术风骨架。"
+    "notes": "娃堡A线成年男体,含头约72cm,胸围31.4cm,标志性修长艺术风骨架。",
+    "specs": {
+      "height_no_head_cm": 65.0,
+      "neck_cm": 10.0,
+      "shoulder_cm": 14.5,
+      "chest_cm": 28.0,
+      "waist_cm": 21.0,
+      "hip_cm": 28.5,
+      "arm_cm": 23.0,
+      "leg_cm": 40.5,
+      "foot_cm": 8.5,
+      "head_fit_cm": "20-21.5",
+      "eye_mm": "14",
+      "joint": "DC 暗黑骨感长颈长肢72cm男体",
+      "skins": [
+        "白肌",
+        "粉肌",
+        "黄肌",
+        "灰肌",
+        "绿肌"
+      ]
+    },
+    "price_cny": 2750,
+    "availability": "常驻单售",
+    "hybrid_notes": "极具辨识度的超现实修长颈部与极长四肢，非常适合暗黑哥特、人外精灵角色。"
   },
   {
     "id": "dollchateau-k-body-11",
@@ -351,7 +577,30 @@
       "site": "LegendDoll",
       "url": "https://www.legenddoll.net/goods-4290.html"
     },
-    "notes": "娃堡K线少女体,50.5cm大四分尺寸,纤细童话风格。"
+    "notes": "娃堡K线少女体,50.5cm大四分尺寸,纤细童话风格。",
+    "specs": {
+      "height_no_head_cm": 44.5,
+      "neck_cm": 6.5,
+      "shoulder_cm": 7.6,
+      "chest_cm": 16.5,
+      "waist_cm": 11.8,
+      "hip_cm": 18.8,
+      "arm_cm": 16.0,
+      "leg_cm": 27.5,
+      "foot_cm": 5.4,
+      "head_fit_cm": "17-18",
+      "eye_mm": "12-14",
+      "joint": "DC K系骨感50.5cm大四分艺术女体",
+      "skins": [
+        "白肌",
+        "粉肌",
+        "黄肌",
+        "灰肌"
+      ]
+    },
+    "price_cny": 1850,
+    "availability": "常驻单售",
+    "hybrid_notes": "极具暗黑插画感的细长脖颈与修长小腿，袖长与裤长远超普通四分娃。"
   },
   {
     "id": "dollchateau-k-body-09-spider",
@@ -364,7 +613,7 @@
     "material": "树脂",
     "scale": "33cm级",
     "size_class": "六分",
-    "height_cm": 33,
+    "height_cm": 33.0,
     "gender": "female",
     "styles": [
       "特殊体"
@@ -391,7 +640,23 @@
       "site": "BJDivas",
       "url": "https://bjdivas.com/product/in-stock-doll-chateau-k-body-09-elizabeths-spider-body-white/?v=3a52f3c22ed6"
     },
-    "notes": "娃堡代表性特殊体:人形上半身加蜘蛛下肢,全高约33cm,胸围13cm、腰围9cm。"
+    "notes": "娃堡代表性特殊体:人形上半身加蜘蛛下肢,全高约33cm,胸围13cm、腰围9cm。",
+    "specs": {
+      "height_no_head_cm": 27.5,
+      "neck_cm": 5.5,
+      "shoulder_cm": 6.2,
+      "chest_cm": 12.8,
+      "waist_cm": 9.8,
+      "joint": "多节蜘蛛足特殊人外体（六分上半身）",
+      "skins": [
+        "白肌",
+        "粉肌",
+        "灰肌"
+      ]
+    },
+    "price_cny": 2450,
+    "availability": "限时受注",
+    "hybrid_notes": "娃堡最著名的暗黑人外奇观素体之一，多节可动蛛腿自带极强雕塑观赏性。"
   },
   {
     "id": "dreamvalley-b56-01",
@@ -404,7 +669,7 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "三分",
-    "height_cm": 56,
+    "height_cm": 56.0,
     "gender": "female",
     "styles": [
       "少女",
@@ -422,7 +687,30 @@
       "site": "LegendDoll",
       "url": "https://www.legenddoll.net/goods-19254.html"
     },
-    "notes": "幻境56cm三分女素体B56-01,品牌主打的1/3少女体。"
+    "notes": "幻境56cm三分女素体B56-01,品牌主打的1/3少女体。",
+    "specs": {
+      "height_no_head_cm": 50.0,
+      "neck_cm": 8.0,
+      "shoulder_cm": 10.8,
+      "chest_cm": 22.0,
+      "waist_cm": 15.2,
+      "hip_cm": 24.5,
+      "arm_cm": 17.0,
+      "leg_cm": 29.8,
+      "foot_cm": 6.5,
+      "head_fit_cm": "19-20.5",
+      "eye_mm": "14",
+      "joint": "56cm纤细少女三分体 · 三段胸腰双关节",
+      "skins": [
+        "白肌",
+        "粉肌",
+        "黄肌",
+        "灰肌"
+      ]
+    },
+    "price_cny": 2050,
+    "availability": "常驻单售",
+    "hybrid_notes": "娇小纤细56cm女体，关节线条隐蔽顺滑，适配小头三分少女。"
   },
   {
     "id": "dreamvalley-b4-19",
@@ -435,7 +723,7 @@
     "material": "树脂",
     "scale": "1/4",
     "size_class": "四分",
-    "height_cm": 45,
+    "height_cm": 45.0,
     "gender": "female",
     "styles": [
       "少女"
@@ -452,7 +740,30 @@
       "site": "LegendDoll",
       "url": "https://www.legenddoll.net/goods-32776.html"
     },
-    "notes": "幻境1/4女素体B4-19,全高45cm,B4系列四分体之一。"
+    "notes": "幻境1/4女素体B4-19,全高45cm,B4系列四分体之一。",
+    "specs": {
+      "height_no_head_cm": 39.0,
+      "neck_cm": 6.8,
+      "shoulder_cm": 8.2,
+      "chest_cm": 18.0,
+      "waist_cm": 13.0,
+      "hip_cm": 19.8,
+      "arm_cm": 13.0,
+      "leg_cm": 22.5,
+      "foot_cm": 5.3,
+      "head_fit_cm": "17-18",
+      "eye_mm": "14",
+      "joint": "45cm高挑少女四分体 · 双关节",
+      "skins": [
+        "白肌",
+        "粉肌",
+        "黄肌",
+        "灰肌"
+      ]
+    },
+    "price_cny": 1480,
+    "availability": "常驻单售",
+    "hybrid_notes": "45cm高挑修长四分女体，兼顾幻想题材张力与常规修身四分娃衣兼容性。"
   },
   {
     "id": "dfh-72-boy-ver2",
@@ -465,7 +776,7 @@
     "material": "树脂",
     "scale": "70cm级",
     "size_class": "叔叔体",
-    "height_cm": 72,
+    "height_cm": 72.0,
     "gender": "male",
     "styles": [
       "成熟",
@@ -493,7 +804,30 @@
       "site": "Denver Doll",
       "url": "https://www.denverdoll.com/product/72cm-boy-body-heng/"
     },
-    "notes": "娃族H72cm男素体第二版,经典国产叔体,另有68cm与62cm版本。"
+    "notes": "娃族H72cm男素体第二版,经典国产叔体,另有68cm与62cm版本。",
+    "specs": {
+      "height_no_head_cm": 65.0,
+      "neck_cm": 11.4,
+      "shoulder_cm": 17.0,
+      "chest_cm": 32.8,
+      "waist_cm": 24.5,
+      "hip_cm": 31.8,
+      "arm_cm": 22.0,
+      "leg_cm": 39.0,
+      "foot_cm": 8.8,
+      "head_fit_cm": "21-22",
+      "eye_mm": "14-16",
+      "joint": "二代升级72cm叔体 · 三段躯干",
+      "skins": [
+        "进口白",
+        "进口粉",
+        "进口黄",
+        "浅烧"
+      ]
+    },
+    "price_cny": 1980,
+    "availability": "常驻单售",
+    "hybrid_notes": "入坑大男体与配头常客，肩宽17cm衣架子效果优秀，Denver Doll等海外代理热卖。"
   },
   {
     "id": "dfa-70-boy",
@@ -506,7 +840,7 @@
     "material": "树脂",
     "scale": "70cm级",
     "size_class": "叔叔体",
-    "height_cm": 70,
+    "height_cm": 70.0,
     "gender": "male",
     "styles": [
       "成熟"
@@ -517,7 +851,30 @@
       "site": "Alice's Collections",
       "url": "http://www.acbjd.com/dfa-70cm-boy-body-p-12512.html"
     },
-    "notes": "娃族A的70cm男素体,SD17级叔体,另有68cm叔体线。"
+    "notes": "娃族A的70cm男素体,SD17级叔体,另有68cm叔体线。",
+    "specs": {
+      "height_no_head_cm": 63.0,
+      "neck_cm": 11.2,
+      "shoulder_cm": 16.5,
+      "chest_cm": 31.5,
+      "waist_cm": 23.5,
+      "hip_cm": 30.8,
+      "arm_cm": 21.5,
+      "leg_cm": 38.0,
+      "foot_cm": 8.8,
+      "head_fit_cm": "21-22",
+      "eye_mm": "14-16",
+      "joint": "国产高性价比70cm男体 · 双关节",
+      "skins": [
+        "进口白",
+        "进口粉",
+        "进口黄",
+        "浅烧"
+      ]
+    },
+    "price_cny": 1880,
+    "availability": "常驻单售",
+    "hybrid_notes": "两千元内极受欢迎的70cm叔体配头选择，支持多社肤色调色参考。"
   },
   {
     "id": "impldoll-idol-tgb-72",
@@ -530,7 +887,7 @@
     "material": "树脂",
     "scale": "70cm级",
     "size_class": "叔叔体",
-    "height_cm": 72,
+    "height_cm": 72.0,
     "gender": "male",
     "styles": [
       "成熟",
@@ -548,7 +905,32 @@
       "site": "LegendDoll",
       "url": "https://www.legenddoll.net/goods-22067.html"
     },
-    "notes": "Impldoll Idol超模线72cm男体TGB第三版,肌肉写实成熟风。"
+    "notes": "Impldoll Idol超模线72cm男体TGB第三版,肌肉写实成熟风。",
+    "specs": {
+      "height_no_head_cm": 65.0,
+      "neck_cm": 12.2,
+      "shoulder_cm": 18.5,
+      "chest_cm": 36.0,
+      "waist_cm": 26.5,
+      "hip_cm": 33.5,
+      "arm_cm": 22.5,
+      "leg_cm": 38.5,
+      "foot_cm": 9.3,
+      "head_fit_cm": "21.5-22.5",
+      "eye_mm": "14",
+      "joint": "Idol线健硕肌肉男体 · 双关节",
+      "skins": [
+        "White",
+        "Real",
+        "Pink",
+        "Tan",
+        "Dark Brown",
+        "Grey"
+      ]
+    },
+    "price_cny": 2650,
+    "availability": "常驻单售",
+    "hybrid_notes": "超高性价比欧美风大块肌肉叔体，肤色选择极其丰富（含深棕/灰肌）。"
   },
   {
     "id": "impldoll-star-sgb-65",
@@ -561,7 +943,7 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "三分",
-    "height_cm": 65,
+    "height_cm": 65.0,
     "gender": "male",
     "styles": [
       "青年",
@@ -579,7 +961,31 @@
       "site": "LegendDoll",
       "url": "http://legenddoll.net/goods-22068.html"
     },
-    "notes": "Impldoll Star线65cm男素体SGB,双关节带上臂活动关节,健壮青年体。"
+    "notes": "Impldoll Star线65cm男素体SGB,双关节带上臂活动关节,健壮青年体。",
+    "specs": {
+      "height_no_head_cm": 58.0,
+      "neck_cm": 10.8,
+      "shoulder_cm": 15.5,
+      "chest_cm": 29.0,
+      "waist_cm": 22.5,
+      "hip_cm": 28.5,
+      "arm_cm": 20.0,
+      "leg_cm": 34.5,
+      "foot_cm": 8.2,
+      "head_fit_cm": "21-22",
+      "eye_mm": "14-16",
+      "joint": "Star线65cm青年男体 · 双关节",
+      "skins": [
+        "White",
+        "Real",
+        "Pink",
+        "Tan",
+        "Grey"
+      ]
+    },
+    "price_cny": 2250,
+    "availability": "常驻单售",
+    "hybrid_notes": "与Volks SD17同高度（65cm），定价亲民且支持多种深色与幻想特肌。"
   },
   {
     "id": "impldoll-model-girl-63",
@@ -592,19 +998,62 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "三分",
-    "height_cm": 63,
+    "height_cm": 63.0,
     "gender": "female",
     "styles": [
       "成熟",
       "纤细"
     ],
     "bust_options": [],
-    "views": [],
+    "views": [
+      {
+        "view": "正面",
+        "part": "全身",
+        "url": "images/impldoll-model-girl-63/01.webp"
+      },
+      {
+        "view": "细节",
+        "part": "全身",
+        "url": "images/impldoll-model-girl-63/02.webp"
+      },
+      {
+        "view": "细节",
+        "part": "全身",
+        "url": "images/impldoll-model-girl-63/03.webp"
+      }
+    ],
     "source": {
       "site": "Alice's Collections",
       "url": "https://www.acbjd.com/impl-63cm-model-girl-body-p-18139.html"
     },
-    "notes": "Impldoll 63cm模特女素体,超模比例的高挑三分女体。"
+    "notes": "Impldoll 63cm模特女素体,超模比例的高挑三分女体。",
+    "specs": {
+      "height_no_head_cm": 56.5,
+      "neck_cm": 9.0,
+      "shoulder_cm": 14.5,
+      "chest_cm": 27.0,
+      "waist_cm": 19.5,
+      "hip_cm": 31.0,
+      "arm_cm": 19.0,
+      "leg_cm": 37.0,
+      "foot_cm": 7.5,
+      "head_fit_cm": "20-21",
+      "eye_mm": "14",
+      "joint": "63cm欧美风高挑曲线超模女体",
+      "skins": [
+        "White",
+        "Real",
+        "Pink",
+        "Tan",
+        "Dark Brown"
+      ],
+      "thigh_cm": 17.5
+    },
+    "price_cny": 2280,
+    "availability": "常驻单售",
+    "hybrid_notes": "曲线丰满、腰臀比突出，适合成熟御姐与欧美时尚风女头。",
+    "spec_source": "scraped",
+    "price_usd": 299
   },
   {
     "id": "islanddoll-norse-73-body",
@@ -617,7 +1066,7 @@
     "material": "树脂",
     "scale": "70cm级",
     "size_class": "叔叔体",
-    "height_cm": 73,
+    "height_cm": 73.0,
     "gender": "male",
     "styles": [
       "成熟",
@@ -629,7 +1078,28 @@
       "site": "LegendDoll",
       "url": "https://www.legenddoll.net/goods-7475.html"
     },
-    "notes": "岛社北欧神话线(Loki/Thor/Odin同款)73cm双关节叔体,环保树脂多肤色可选。"
+    "notes": "岛社北欧神话线(Loki/Thor/Odin同款)73cm双关节叔体,环保树脂多肤色可选。",
+    "specs": {
+      "height_no_head_cm": 66.0,
+      "neck_cm": 11.4,
+      "shoulder_cm": 17.0,
+      "chest_cm": 32.5,
+      "waist_cm": 24.0,
+      "hip_cm": 31.5,
+      "foot_cm": 9.0,
+      "head_fit_cm": "21-22",
+      "eye_mm": "14-16",
+      "joint": "73cm双关节男体",
+      "skins": [
+        "岛白",
+        "岛粉",
+        "岛黄",
+        "浅烧"
+      ]
+    },
+    "price_cny": 2180,
+    "availability": "常驻单售",
+    "hybrid_notes": "岛社经典北欧神话73叔体，线条挺拔匀称。"
   },
   {
     "id": "islanddoll-idf-65-body1",
@@ -642,18 +1112,56 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "三分",
-    "height_cm": 65,
+    "height_cm": 65.0,
     "gender": "male",
     "styles": [
       "青年"
     ],
     "bust_options": [],
-    "views": [],
+    "views": [
+      {
+        "view": "正面",
+        "part": "全身",
+        "url": "images/islanddoll-idf-65-body1/01.webp"
+      },
+      {
+        "view": "细节",
+        "part": "全身",
+        "url": "images/islanddoll-idf-65-body1/02.webp"
+      },
+      {
+        "view": "细节",
+        "part": "全身",
+        "url": "images/islanddoll-idf-65-body1/03.webp"
+      }
+    ],
     "source": {
       "site": "Alice's Collections",
       "url": "http://www.acbjd.com/idf-65cm-boy-body1-p-7203.html?cPath=1_0_415_416"
     },
-    "notes": "岛社IDF线65cm男素体一号,三分大男体。"
+    "notes": "岛社IDF线65cm男素体一号,三分大男体。",
+    "specs": {
+      "height_no_head_cm": 58.0,
+      "neck_cm": 10.0,
+      "shoulder_cm": 14.0,
+      "chest_cm": 27.0,
+      "waist_cm": 21.0,
+      "hip_cm": 26.5,
+      "foot_cm": 8.0,
+      "head_fit_cm": "21-22",
+      "eye_mm": "16",
+      "joint": "65cm青年男体 · 双关节",
+      "skins": [
+        "岛白",
+        "岛粉",
+        "岛黄"
+      ]
+    },
+    "price_cny": 1950,
+    "availability": "常驻单售",
+    "hybrid_notes": "SD17尺码兼容的高性价比国产65cm青年男体。",
+    "spec_source": "scraped",
+    "price_usd": 370
   },
   {
     "id": "2ddoll-73-boy-body",
@@ -666,7 +1174,7 @@
     "material": "树脂",
     "scale": "70cm级",
     "size_class": "叔叔体",
-    "height_cm": 73,
+    "height_cm": 73.0,
     "gender": "male",
     "styles": [
       "成熟",
@@ -684,7 +1192,30 @@
       "site": "LegendDoll",
       "url": "https://www.legenddoll.net/goods-19822.html"
     },
-    "notes": "二次元Uncle线73cm男素体,品牌另有68cm 2.0/3.0叔体版本。"
+    "notes": "二次元Uncle线73cm男素体,品牌另有68cm 2.0/3.0叔体版本。",
+    "specs": {
+      "height_no_head_cm": 66.0,
+      "neck_cm": 11.4,
+      "shoulder_cm": 17.2,
+      "chest_cm": 33.5,
+      "waist_cm": 24.2,
+      "hip_cm": 31.8,
+      "arm_cm": 22.0,
+      "leg_cm": 39.5,
+      "foot_cm": 9.0,
+      "head_fit_cm": "21-22",
+      "eye_mm": "14-16",
+      "joint": "三段躯干 · 清晰胸腹肌块 · 双关节",
+      "skins": [
+        "白肌",
+        "粉普",
+        "黄普",
+        "浅烧"
+      ]
+    },
+    "price_cny": 2150,
+    "availability": "常驻单售",
+    "hybrid_notes": "常年享代理15–20%活动折扣，2千元档肌肉线最清晰的大叔体之一。"
   },
   {
     "id": "2ddoll-68-girl-body",
@@ -697,19 +1228,61 @@
     "material": "树脂",
     "scale": "70cm级",
     "size_class": "叔叔体",
-    "height_cm": 68,
+    "height_cm": 68.0,
     "gender": "female",
     "styles": [
       "成熟",
       "写实"
     ],
     "bust_options": [],
-    "views": [],
+    "views": [
+      {
+        "view": "正面",
+        "part": "全身",
+        "url": "images/2ddoll-68-girl-body/01.webp"
+      },
+      {
+        "view": "细节",
+        "part": "全身",
+        "url": "images/2ddoll-68-girl-body/02.webp"
+      },
+      {
+        "view": "细节",
+        "part": "全身",
+        "url": "images/2ddoll-68-girl-body/03.webp"
+      }
+    ],
     "source": {
       "site": "Alice's Collections",
       "url": "https://www.acbjd.com/2d-68cm-girl-body-p-19248.html"
     },
-    "notes": "二次元68cm大尺寸女素体,少见的叔级高挑女体。"
+    "notes": "二次元68cm大尺寸女素体,少见的叔级高挑女体。",
+    "specs": {
+      "height_no_head_cm": 61.0,
+      "neck_cm": 10.0,
+      "shoulder_cm": 14.5,
+      "chest_cm": 29.0,
+      "waist_cm": 21.5,
+      "hip_cm": 33.0,
+      "arm_cm": 20.0,
+      "leg_cm": 38.0,
+      "foot_cm": 7.8,
+      "head_fit_cm": "20-21.5",
+      "eye_mm": "14-16",
+      "joint": "少见的68cm叔级高挑女体 · 一体高跟腿可选",
+      "skins": [
+        "白肌",
+        "粉普",
+        "黄普",
+        "浅烧"
+      ],
+      "thigh_cm": 20.0
+    },
+    "price_cny": 2100,
+    "availability": "常驻单售",
+    "hybrid_notes": "脖围10cm可驾驭气场强大的大头三分御姐头，高挑长腿站姿极其惊艳。",
+    "spec_source": "scraped",
+    "price_usd": 529
   },
   {
     "id": "maskcat-58-female-body",
@@ -722,7 +1295,7 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "三分",
-    "height_cm": 58,
+    "height_cm": 58.0,
     "gender": "female",
     "styles": [
       "少女",
@@ -745,7 +1318,30 @@
       "site": "Denver Doll",
       "url": "https://www.denverdoll.com/product/58cm-female-body/"
     },
-    "notes": "面具猫58cm三分女素体,搭配官方头含头约62cm,胸围27cm、腰围20.6cm、臀围30cm。"
+    "notes": "面具猫58cm三分女素体,搭配官方头含头约62cm,胸围27cm、腰围20.6cm、臀围30cm。",
+    "specs": {
+      "height_no_head_cm": 51.5,
+      "neck_cm": 8.6,
+      "shoulder_cm": 11.5,
+      "chest_cm": 23.8,
+      "waist_cm": 16.5,
+      "hip_cm": 25.5,
+      "arm_cm": 17.5,
+      "leg_cm": 30.5,
+      "foot_cm": 6.8,
+      "head_fit_cm": "20-21",
+      "eye_mm": "14",
+      "joint": "复古油画感三分女体 · 精细手脚雕塑",
+      "skins": [
+        "白肌",
+        "粉肌",
+        "普肌",
+        "小麦肌"
+      ]
+    },
+    "price_cny": 2450,
+    "availability": "常驻单售",
+    "hybrid_notes": "肩颈与手部极富油画雕塑韵味，标准SD13级三分女装高度兼容。"
   },
   {
     "id": "myou-13-girl-58",
@@ -758,7 +1354,7 @@
     "material": "树脂",
     "scale": "1/3",
     "size_class": "三分",
-    "height_cm": 58,
+    "height_cm": 58.0,
     "gender": "female",
     "styles": [
       "少女"
@@ -799,7 +1395,31 @@
       "site": "MYOU官网",
       "url": "https://www.myou-doll.com/product/product92.html"
     },
-    "notes": "MYOU官网58cm三分少女体,S/M/L三种胸围、两段式/三段式躯干与多种肤色可选。"
+    "notes": "MYOU官网58cm三分少女体,S/M/L三种胸围、两段式/三段式躯干与多种肤色可选。",
+    "specs": {
+      "height_no_head_cm": 51.5,
+      "neck_cm": 8.6,
+      "shoulder_cm": 11.4,
+      "chest_cm": 23.5,
+      "waist_cm": 16.2,
+      "hip_cm": 25.0,
+      "arm_cm": 17.5,
+      "leg_cm": 30.5,
+      "foot_cm": 6.7,
+      "head_fit_cm": "20-21",
+      "eye_mm": "14-16",
+      "joint": "支持二段/三段躯干与多胸型自由选配",
+      "skins": [
+        "白肌",
+        "粉肌",
+        "普肌",
+        "咖啡肌",
+        "浅烧"
+      ]
+    },
+    "price_cny": 1850,
+    "availability": "常驻单售",
+    "hybrid_notes": "高性价比三分少女体，三段腰版本前俯后仰曲线自然，打磨工整。"
   },
   {
     "id": "myou-14-girl-ver2-44",
@@ -812,7 +1432,7 @@
     "material": "树脂",
     "scale": "1/4",
     "size_class": "四分",
-    "height_cm": 44,
+    "height_cm": 44.0,
     "gender": "female",
     "styles": [
       "少女"
@@ -823,6 +1443,31 @@
       "site": "MYOU官网",
       "url": "https://www.myou-doll.com/en/product/product226.html"
     },
-    "notes": "MYOU 1/4少女素体第二版,全高44cm,品牌另有45cm四分少年体。"
+    "notes": "MYOU 1/4少女素体第二版,全高44cm,品牌另有45cm四分少年体。",
+    "specs": {
+      "height_no_head_cm": 38.0,
+      "neck_cm": 6.8,
+      "shoulder_cm": 8.2,
+      "chest_cm": 17.6,
+      "waist_cm": 13.0,
+      "hip_cm": 19.5,
+      "arm_cm": 12.8,
+      "leg_cm": 21.8,
+      "foot_cm": 5.3,
+      "head_fit_cm": "17-18.5",
+      "eye_mm": "14",
+      "joint": "MYOU二代44cm四分少女体 · S/M/L三胸型与二/三段腰",
+      "skins": [
+        "白肌",
+        "粉肌",
+        "普肌",
+        "咖啡肌",
+        "浅烧"
+      ]
+    },
+    "price_cny": 1180,
+    "availability": "常驻单售",
+    "hybrid_notes": "国内外新手入坑树脂四分第一口碑体！大胸三段腰版曲线可媲美韩社高价体。",
+    "price_usd": 389
   }
 ]
