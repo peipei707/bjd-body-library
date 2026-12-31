@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-31 09:12",
+  "time": "2026-12-31 10:44",
   "sources": {
     "HPOI": {
       "name": "HPOI 娃娃人偶",
@@ -22,7 +22,7 @@
     "LegendDoll": {
       "name": "LegendDoll",
       "status": "ok",
-      "new": 1,
+      "new": 4,
       "note": ""
     },
     "ACBJD": {
@@ -39,9 +39,9 @@
     },
     "DollyInsider": {
       "name": "DollyInsider",
-      "status": "error",
+      "status": "ok",
       "new": 0,
-      "note": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      "note": ""
     }
   }
 }

@@ -1,6 +1,30 @@
 {
   "day": "2026-12-31",
   "rows": {
+    "LegendDoll/161174": {
+      "price": "150",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": "2027-01-31"
+    },
+    "LegendDoll/161171": {
+      "price": "459",
+      "currency": "USD",
+      "status": "预订中",
+      "preorder_end": ""
+    },
+    "LegendDoll/161169": {
+      "price": "459",
+      "currency": "USD",
+      "status": "预订中",
+      "preorder_end": ""
+    },
+    "LegendDoll/161168": {
+      "price": "459",
+      "currency": "USD",
+      "status": "预订中",
+      "preorder_end": ""
+    },
     "LegendDoll/161164": {
       "price": "189",
       "currency": "USD",
