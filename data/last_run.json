@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-31 07:59",
+  "time": "2026-12-31 09:12",
   "sources": {
     "HPOI": {
       "name": "HPOI 娃娃人偶",
@@ -10,7 +10,7 @@
     "BJDivas": {
       "name": "BJDivas",
       "status": "ok",
-      "new": 11,
+      "new": 0,
       "note": ""
     },
     "DenverDoll": {
@@ -22,7 +22,7 @@
     "LegendDoll": {
       "name": "LegendDoll",
       "status": "ok",
-      "new": 8,
+      "new": 1,
       "note": ""
     },
     "ACBJD": {
@@ -34,7 +34,7 @@
     "BJDCollectasy": {
       "name": "BJD Collectasy",
       "status": "ok",
-      "new": 2,
+      "new": 0,
       "note": ""
     },
     "DollyInsider": {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 08:00",
+  "updated": "2026-12-31 09:13",
   "types": {
     "company_event": "娃社折扣",
     "closing_soon": "临期截单",
@@ -154,6 +154,20 @@
       "left": 3,
       "url": "https://bjdcollectasy.com/2026/12/23/huajing-winter-event/",
       "src": "BJDCollectasy"
+    },
+    {
+      "id": "c722ca6ccdda",
+      "day": "2026-12-31",
+      "type": "new_body",
+      "severity": "high",
+      "k": "LegendDoll/161164",
+      "name": "BJD 1/4 British Boy Body 48cm Ball-jointed Doll",
+      "maker": "",
+      "img": "thumbs/releases/LegendDoll/161164.webp",
+      "title": "全新单售素体上架（四分）",
+      "detail": "LegendDoll · 189 USD",
+      "url": "https://www.legenddoll.net/goods-161164.html",
+      "src": "LegendDoll"
     },
     {
       "id": "cb7b9e5c67cb",
