@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 00:16",
+  "updated": "2026-12-31 08:00",
   "cats": {
     "forum": "海外论坛",
     "official": "官方公告",
@@ -46,9 +46,9 @@
     "LegendDollNews": {
       "name": "LegendDoll 公告/活动",
       "cat": "dealer",
-      "status": "error",
-      "count": 0,
-      "note": "0 活动 · 0 公告"
+      "status": "ok",
+      "count": 12,
+      "note": "4 活动 · 8 公告"
     },
     "BJDivasBlog": {
       "name": "BJDivas 博客",
@@ -74,9 +74,9 @@
     "DollyInsider": {
       "name": "DollyInsider 速报",
       "cat": "media",
-      "status": "ok",
-      "count": 10,
-      "note": ""
+      "status": "error",
+      "count": 0,
+      "note": "ParseError"
     }
   },
   "items": [
@@ -92,7 +92,7 @@
       "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
       "replies": 0,
       "url": "https://www.materielceleste.com/t61758-iple-house-fermeture",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "娃社预警"
       ]
@@ -109,7 +109,7 @@
       "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
       "replies": 0,
       "url": "https://www.materielceleste.com/t69631-fermeture-de-den-of-angels",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "娃社预警"
       ]
@@ -126,7 +126,7 @@
       "summary": "俄语/独联体 BJD 论坛 · 新品预售与品牌预警",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=8&t=133269",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "娃社预警",
         "新品爆料"
@@ -144,7 +144,7 @@
       "summary": "俄语/独联体 BJD 论坛 · 新品预售与品牌预警",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=8&t=135513",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "娃社预警",
         "新品爆料"
@@ -162,7 +162,7 @@
       "summary": "俄语/独联体 BJD 论坛 · 新品预售与品牌预警",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=8&t=135917",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "娃社预警",
         "新品爆料"
@@ -180,7 +180,7 @@
       "summary": "俄语/独联体 BJD 论坛 · 新品预售与品牌预警",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=8&t=135603",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "娃社预警",
         "新品爆料"
@@ -198,7 +198,7 @@
       "summary": "俄语/独联体 BJD 论坛 · 新品预售与品牌预警",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=8&t=135563",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "娃社预警",
         "新品爆料"
@@ -216,7 +216,7 @@
       "summary": "俄语/独联体 BJD 论坛 · 新品预售与品牌预警",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=8&t=135448",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "娃社预警",
         "新品爆料"
@@ -234,10 +234,148 @@
       "summary": "俄语/独联体 BJD 论坛 · 新品预售与品牌预警",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=8&t=135054",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "娃社预警",
         "新品爆料"
+      ]
+    },
+    {
+      "id": "5c6473e8f944",
+      "src": "LegendDollNews",
+      "src_name": "LegendDoll 官方公告",
+      "board": "厂务与物流通知",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "📢 Important Update",
+      "zh": "",
+      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
+      "replies": 0,
+      "url": "https://www.legenddoll.net/blog-10056.html",
+      "day": "2026-12-31",
+      "tags": [
+        "娃社预警"
+      ]
+    },
+    {
+      "id": "e408129297a7",
+      "src": "LegendDollNews",
+      "src_name": "LegendDoll 官方公告",
+      "board": "厂务与物流通知",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "DollZone – Arriving in Batches",
+      "zh": "【出货动态】DollZone 娃之领域分批出货进度通知",
+      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
+      "replies": 0,
+      "url": "https://www.legenddoll.net/blog-10053.html",
+      "day": "2026-12-31",
+      "tags": [
+        "娃社预警"
+      ]
+    },
+    {
+      "id": "2622b2deb239",
+      "src": "LegendDollNews",
+      "src_name": "LegendDoll 官方公告",
+      "board": "厂务与物流通知",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "Notice: Changes to Body Blushing for AsleepEidolon Dolls",
+      "zh": "【官宣通知】睡神 Asleep Eidolon 素体体妆服务政策调整公告",
+      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
+      "replies": 0,
+      "url": "https://www.legenddoll.net/news-100087.html",
+      "day": "2026-12-31",
+      "tags": [
+        "娃社预警",
+        "素体与配头",
+        "肤色与树脂"
+      ]
+    },
+    {
+      "id": "ee28ee69cf0a",
+      "src": "LegendDollNews",
+      "src_name": "LegendDoll 官方公告",
+      "board": "厂务与物流通知",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "📢 Important Update",
+      "zh": "",
+      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
+      "replies": 0,
+      "url": "https://www.legenddoll.net/news-100081.html",
+      "day": "2026-12-31",
+      "tags": [
+        "娃社预警"
+      ]
+    },
+    {
+      "id": "a15d14db68cc",
+      "src": "LegendDollNews",
+      "src_name": "LegendDoll 官方公告",
+      "board": "厂务与物流通知",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "DollZone – Arriving in Batches",
+      "zh": "【出货动态】DollZone 娃之领域分批出货进度通知",
+      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
+      "replies": 0,
+      "url": "https://www.legenddoll.net/news-100079.html",
+      "day": "2026-12-31",
+      "tags": [
+        "娃社预警"
+      ]
+    },
+    {
+      "id": "8482dd2f1e54",
+      "src": "LegendDollNews",
+      "src_name": "LegendDoll 官方公告",
+      "board": "厂务与物流通知",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "Regarding U.S. CPSC Shipping Regulations",
+      "zh": "【物流政策】美国 CPSC 玩具进口合规与跨国邮寄规则说明",
+      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
+      "replies": 0,
+      "url": "https://www.legenddoll.net/news-100060.html",
+      "day": "2026-12-31",
+      "tags": [
+        "娃社预警"
+      ]
+    },
+    {
+      "id": "9c241c8f5489",
+      "src": "LegendDollNews",
+      "src_name": "LegendDoll 官方公告",
+      "board": "厂务与物流通知",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "Our Bestselling Doll Recently",
+      "zh": "",
+      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
+      "replies": 0,
+      "url": "https://www.legenddoll.net/news-100044.html",
+      "day": "2026-12-31",
+      "tags": [
+        "娃社预警"
+      ]
+    },
+    {
+      "id": "b7f7e304cd19",
+      "src": "LegendDollNews",
+      "src_name": "LegendDoll 官方公告",
+      "board": "厂务与物流通知",
+      "cat": "dealer",
+      "lang": "EN",
+      "title": "Beijing Doll Carnival 28th (BJDP28th)",
+      "zh": "",
+      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
+      "replies": 0,
+      "url": "https://www.legenddoll.net/news-100038.html",
+      "day": "2026-12-31",
+      "tags": [
+        "娃社预警"
       ]
     },
     {
@@ -252,7 +390,7 @@
       "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
       "replies": 0,
       "url": "https://www.materielceleste.com/t63425-in-memoriam-compagnies-fermees-ou-fusionnees-ebauche",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "新品爆料"
       ]
@@ -269,7 +407,7 @@
       "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
       "replies": 0,
       "url": "https://www.materielceleste.com/t3675-bambicrony-brava-bambi-heart-p41",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "新品爆料"
       ]
@@ -286,7 +424,7 @@
       "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
       "replies": 0,
       "url": "https://www.materielceleste.com/t66030-mister-minou-preorder-mina-transparente-p10",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "肤色与树脂",
         "新品爆料"
@@ -304,7 +442,7 @@
       "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
       "replies": 0,
       "url": "https://www.materielceleste.com/t27584-elfdoll-elfdoll_story-rainmanking",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "新品爆料"
       ]
@@ -321,7 +459,7 @@
       "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
       "replies": 0,
       "url": "https://www.materielceleste.com/t38253-dollstown-modula-girl-body-p26",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "素体与配头"
       ]
@@ -338,7 +476,7 @@
       "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
       "replies": 0,
       "url": "https://www.materielceleste.com/t68183-do-dolls-dream-preorder",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "新品爆料"
       ]
@@ -355,7 +493,7 @@
       "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
       "replies": 0,
       "url": "https://www.materielceleste.com/t29736-la-legende-de-temps-preorder-seraphiel-mattie-p22",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "新品爆料"
       ]
@@ -372,7 +510,7 @@
       "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
       "replies": 0,
       "url": "https://www.materielceleste.com/t58873-identification-bjd-quel-est-ce-modele",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "新品爆料"
       ]
@@ -389,7 +527,7 @@
       "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
       "replies": 0,
       "url": "https://www.materielceleste.com/t32017-liste-alphabetique-des-noms-de-bjd",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "新品爆料"
       ]
@@ -406,7 +544,7 @@
       "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
       "replies": 0,
       "url": "https://www.materielceleste.com/t65247-speculation-estimation-les-cotes-du-marche",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "新品爆料"
       ]
@@ -423,7 +561,7 @@
       "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
       "replies": 0,
       "url": "https://www.materielceleste.com/t69576-combien-avez-vous-de-bjd-version-2026",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "新品爆料"
       ]
@@ -440,7 +578,7 @@
       "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
       "replies": 0,
       "url": "https://www.materielceleste.com/t1192-d-ou-vient-le-nom-de-votre-bjd",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "新品爆料"
       ]
@@ -457,7 +595,7 @@
       "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
       "replies": 0,
       "url": "https://www.materielceleste.com/t69473-une-bjd-faite-en-impression-3d",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "新品爆料"
       ]
@@ -474,7 +612,7 @@
       "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
       "replies": 0,
       "url": "https://www.materielceleste.com/t69638-diversite-dans-votre-collection",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "新品爆料"
       ]
@@ -491,7 +629,7 @@
       "summary": "俄语/独联体 BJD 论坛 · Dollscar 国际娃展",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=127&t=135926",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "展会活动"
       ]
@@ -508,7 +646,7 @@
       "summary": "俄语/独联体 BJD 论坛 · Dollscar 国际娃展",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=127&t=135591",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "展会活动"
       ]
@@ -525,7 +663,7 @@
       "summary": "俄语/独联体 BJD 论坛 · Dollscar 国际娃展",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=127&t=133314",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "展会活动"
       ]
@@ -542,7 +680,7 @@
       "summary": "俄语/独联体 BJD 论坛 · Dollscar 国际娃展",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=127&t=135927",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "展会活动"
       ]
@@ -559,7 +697,7 @@
       "summary": "俄语/独联体 BJD 论坛 · Dollscar 国际娃展",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=127&t=134215",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "展会活动"
       ]
@@ -576,7 +714,7 @@
       "summary": "俄语/独联体 BJD 论坛 · Dollscar 国际娃展",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=127&t=135767",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "展会活动"
       ]
@@ -593,9 +731,49 @@
       "summary": "俄语/独联体 BJD 论坛 · Dollscar 国际娃展",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=127&t=134675",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "tags": [
         "展会活动"
+      ]
+    },
+    {
+      "id": "c39b3fa04c34",
+      "src": "BJDCollectasy",
+      "src_name": "BJD Collectasy 速报",
+      "board": "情报媒体",
+      "cat": "media",
+      "lang": "EN",
+      "title": "Little Monica Gloomy Yuria & Innocent Kliff",
+      "zh": "",
+      "summary": "Both dolls & heads, discount event, special snow purple resin option... Read more",
+      "replies": 0,
+      "url": "https://bjdcollectasy.com/2026/12/29/little-monica-gloomy-yuria-innocent-kliff/",
+      "day": "2026-12-30",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "肤色与树脂",
+        "展会活动"
+      ]
+    },
+    {
+      "id": "fa5558566f1c",
+      "src": "BJDCollectasy",
+      "src_name": "BJD Collectasy 速报",
+      "board": "情报媒体",
+      "cat": "media",
+      "lang": "EN",
+      "title": "CocoRiang Ornament Niya",
+      "zh": "",
+      "summary": "Limited edition in green resin, multiple painting options, accessories sold separately... Read more",
+      "replies": 0,
+      "url": "https://bjdcollectasy.com/2026/12/29/cocoriang-ornament-niya/",
+      "day": "2026-12-30",
+      "img": "",
+      "thumb": "",
+      "tags": [
+        "肤色与树脂",
+        "新品爆料"
       ]
     },
     {
@@ -615,144 +793,6 @@
         "胶皮与MJD",
         "新品爆料",
         "展会活动"
-      ]
-    },
-    {
-      "id": "5c6473e8f944",
-      "src": "LegendDollNews",
-      "src_name": "LegendDoll 官方公告",
-      "board": "厂务与物流通知",
-      "cat": "dealer",
-      "lang": "EN",
-      "title": "📢 Important Update",
-      "zh": "",
-      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
-      "replies": 0,
-      "url": "https://www.legenddoll.net/blog-10056.html",
-      "day": "2026-12-29",
-      "tags": [
-        "娃社预警"
-      ]
-    },
-    {
-      "id": "e408129297a7",
-      "src": "LegendDollNews",
-      "src_name": "LegendDoll 官方公告",
-      "board": "厂务与物流通知",
-      "cat": "dealer",
-      "lang": "EN",
-      "title": "DollZone – Arriving in Batches",
-      "zh": "【出货动态】DollZone 娃之领域分批出货进度通知",
-      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
-      "replies": 0,
-      "url": "https://www.legenddoll.net/blog-10053.html",
-      "day": "2026-12-29",
-      "tags": [
-        "娃社预警"
-      ]
-    },
-    {
-      "id": "2622b2deb239",
-      "src": "LegendDollNews",
-      "src_name": "LegendDoll 官方公告",
-      "board": "厂务与物流通知",
-      "cat": "dealer",
-      "lang": "EN",
-      "title": "Notice: Changes to Body Blushing for AsleepEidolon Dolls",
-      "zh": "【官宣通知】睡神 Asleep Eidolon 素体体妆服务政策调整公告",
-      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
-      "replies": 0,
-      "url": "https://www.legenddoll.net/news-100087.html",
-      "day": "2026-12-29",
-      "tags": [
-        "娃社预警",
-        "素体与配头",
-        "肤色与树脂"
-      ]
-    },
-    {
-      "id": "ee28ee69cf0a",
-      "src": "LegendDollNews",
-      "src_name": "LegendDoll 官方公告",
-      "board": "厂务与物流通知",
-      "cat": "dealer",
-      "lang": "EN",
-      "title": "📢 Important Update",
-      "zh": "",
-      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
-      "replies": 0,
-      "url": "https://www.legenddoll.net/news-100081.html",
-      "day": "2026-12-29",
-      "tags": [
-        "娃社预警"
-      ]
-    },
-    {
-      "id": "a15d14db68cc",
-      "src": "LegendDollNews",
-      "src_name": "LegendDoll 官方公告",
-      "board": "厂务与物流通知",
-      "cat": "dealer",
-      "lang": "EN",
-      "title": "DollZone – Arriving in Batches",
-      "zh": "【出货动态】DollZone 娃之领域分批出货进度通知",
-      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
-      "replies": 0,
-      "url": "https://www.legenddoll.net/news-100079.html",
-      "day": "2026-12-29",
-      "tags": [
-        "娃社预警"
-      ]
-    },
-    {
-      "id": "8482dd2f1e54",
-      "src": "LegendDollNews",
-      "src_name": "LegendDoll 官方公告",
-      "board": "厂务与物流通知",
-      "cat": "dealer",
-      "lang": "EN",
-      "title": "Regarding U.S. CPSC Shipping Regulations",
-      "zh": "【物流政策】美国 CPSC 玩具进口合规与跨国邮寄规则说明",
-      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
-      "replies": 0,
-      "url": "https://www.legenddoll.net/news-100060.html",
-      "day": "2026-12-29",
-      "tags": [
-        "娃社预警"
-      ]
-    },
-    {
-      "id": "9c241c8f5489",
-      "src": "LegendDollNews",
-      "src_name": "LegendDoll 官方公告",
-      "board": "厂务与物流通知",
-      "cat": "dealer",
-      "lang": "EN",
-      "title": "Our Bestselling Doll Recently",
-      "zh": "",
-      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
-      "replies": 0,
-      "url": "https://www.legenddoll.net/news-100044.html",
-      "day": "2026-12-29",
-      "tags": [
-        "娃社预警"
-      ]
-    },
-    {
-      "id": "b7f7e304cd19",
-      "src": "LegendDollNews",
-      "src_name": "LegendDoll 官方公告",
-      "board": "厂务与物流通知",
-      "cat": "dealer",
-      "lang": "EN",
-      "title": "Beijing Doll Carnival 28th (BJDP28th)",
-      "zh": "",
-      "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
-      "replies": 0,
-      "url": "https://www.legenddoll.net/news-100038.html",
-      "day": "2026-12-29",
-      "tags": [
-        "娃社预警"
       ]
     },
     {

@@ -1,6 +1,120 @@
 {
-  "day": "2026-12-30",
+  "day": "2026-12-31",
   "rows": {
+    "LegendDoll/161162": {
+      "price": "99",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": "2027-01-03"
+    },
+    "LegendDoll/161159": {
+      "price": "119",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": "2027-01-03"
+    },
+    "LegendDoll/161158": {
+      "price": "85",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": "2027-01-11"
+    },
+    "LegendDoll/161154": {
+      "price": "118",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": ""
+    },
+    "LegendDoll/161152": {
+      "price": "529",
+      "currency": "USD",
+      "status": "预订中",
+      "preorder_end": ""
+    },
+    "LegendDoll/161151": {
+      "price": "499",
+      "currency": "USD",
+      "status": "预订中",
+      "preorder_end": ""
+    },
+    "LegendDoll/161145": {
+      "price": "797",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": ""
+    },
+    "LegendDoll/161141": {
+      "price": "468",
+      "currency": "USD",
+      "status": "预订中",
+      "preorder_end": ""
+    },
+    "BJDivas/92764": {
+      "price": "252",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": ""
+    },
+    "BJDivas/92762": {
+      "price": "200",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": ""
+    },
+    "BJDivas/92760": {
+      "price": "170",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": ""
+    },
+    "BJDivas/92758": {
+      "price": "150",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": ""
+    },
+    "BJDivas/92756": {
+      "price": "250",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": ""
+    },
+    "BJDivas/92753": {
+      "price": "612",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": ""
+    },
+    "BJDivas/92750": {
+      "price": "170",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": ""
+    },
+    "BJDivas/92745": {
+      "price": "230",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": ""
+    },
+    "BJDivas/92743": {
+      "price": "170",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": ""
+    },
+    "BJDivas/92741": {
+      "price": "1350",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": ""
+    },
+    "BJDivas/92739": {
+      "price": "300",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": ""
+    },
     "BJDivas/92117": {
       "price": "130",
       "currency": "USD",
@@ -809,6 +923,18 @@
       "price": "170",
       "currency": "USD",
       "status": "预订已满 · 限定",
+      "preorder_end": ""
+    },
+    "BJDCollectasy/153581": {
+      "price": "",
+      "currency": "",
+      "status": "预订中",
+      "preorder_end": "2027-01-29"
+    },
+    "BJDCollectasy/153571": {
+      "price": "",
+      "currency": "",
+      "status": "预订中",
       "preorder_end": ""
     },
     "ACBJD/24279": {

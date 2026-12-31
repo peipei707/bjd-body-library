@@ -1,20 +1,24 @@
 {
   "mode": "rule",
-  "generated_at": "2026-12-30 00:16",
-  "range": "12-24 ~ 12-30",
-  "overview": "本期收录 143 条 BJD/MJD 近期新品（含 10 款单售素体动态），深挖全球 10 个 BJD 论坛与情报源共 120 篇社区热议，监测到 10 场活跃娃社折扣/临期截单及 19 条社区预警。素体图鉴库已扩充至 177 款实测身体档案，支持脖围速配与四体并排对比。",
+  "generated_at": "2026-12-31 08:00",
+  "range": "12-25 ~ 12-31",
+  "overview": "本期收录 162 条 BJD/MJD 近期新品（含 15 款单售素体动态），深挖全球 10 个 BJD 论坛与情报源共 122 篇社区热议，监测到 17 场活跃娃社折扣/临期截单及 19 条社区预警。素体图鉴库已扩充至 177 款实测身体档案，支持脖围速配与四体并排对比。",
   "stats": {
-    "releases_total": 173,
-    "releases_week": 143,
+    "releases_total": 194,
+    "releases_week": 162,
     "bodies_total": 177,
-    "forums_total": 120,
-    "events_active": 10,
+    "forums_total": 122,
+    "events_active": 17,
     "psa_count": 19
   },
   "top_brands": [
     [
       "Cocoriang",
-      21
+      22
+    ],
+    [
+      "SartoriaJ",
+      13
     ],
     [
       "Asleep Eidolon",
@@ -31,10 +35,6 @@
     [
       "DollZone",
       7
-    ],
-    [
-      "6/7 Wigs",
-      7
     ]
   ],
   "top_sizes": [
@@ -43,20 +43,20 @@
       23
     ],
     [
+      "三分",
+      17
+    ],
+    [
       "四分",
       16
     ],
     [
       "叔叔体",
-      9
-    ],
-    [
-      "三分",
-      9
+      15
     ],
     [
       "十二分",
-      6
+      7
     ]
   ],
   "highlights": [
@@ -91,6 +91,16 @@
       "price": ""
     },
     {
+      "k": "LegendDoll/161145",
+      "title": "PUYOO Dollymate BJD Qin Gu Meiling 54cm Girl Body Ball-jointed Doll",
+      "brand": "Puyoodoll",
+      "size": "大四分",
+      "day": "2026-12-31",
+      "badge": "新素体",
+      "tone": "due",
+      "price": "797 USD"
+    },
+    {
       "k": "LegendDoll/161125",
       "title": "Resale BJD 1/4 Song Rong 45cm Girl Body Ball Jointed Doll",
       "brand": "Asleep Eidolon",
@@ -99,96 +109,86 @@
       "badge": "新素体",
       "tone": "due",
       "price": "209 USD"
-    },
-    {
-      "k": "LegendDoll/161124",
-      "title": "Resale BJD Yue Ling Girl 62cm Body Ball Jointed Doll",
-      "brand": "Asleep Eidolon",
-      "size": "三分",
-      "day": "2026-12-29",
-      "badge": "新素体",
-      "tone": "due",
-      "price": "358 USD"
     }
   ],
   "alerts": [
     {
       "id": "d63500a5d8b7",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "type": "closing_soon",
       "severity": "high",
       "k": "LegendDoll/161136",
       "name": "BJD Clothes [Cross Hunter] Outfit Set for 1/4 68cm 75cm Size Ball-jointed Doll",
       "maker": "",
       "img": "thumbs/releases/LegendDoll/161136.webp",
-      "title": "明天截单（12-31）",
+      "title": "今天截单（12-31）",
       "detail": "LegendDoll · 预订中 · 限定",
       "end_date": "2026-12-31",
-      "left": 1,
+      "left": 0,
       "url": "https://www.legenddoll.net/goods-161136.html",
       "src": "LegendDoll"
     },
     {
       "id": "677fcd6578cc",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "type": "closing_soon",
       "severity": "high",
       "k": "BJDCollectasy/153489",
       "name": "iMda 2.6 – Your Choice",
       "maker": "Soom",
       "img": "thumbs/releases/BJDCollectasy/153489.webp",
-      "title": "明天截单（12-31）",
+      "title": "今天截单（12-31）",
       "detail": "Soom · 新品速报",
       "end_date": "2026-12-31",
-      "left": 1,
+      "left": 0,
       "url": "https://bjdcollectasy.com/2026/12/21/imda-2-6-your-choice-2/",
       "src": "BJDCollectasy"
     },
     {
       "id": "7ec84bfad973",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "type": "closing_soon",
       "severity": "high",
       "k": "BJDCollectasy/153443",
       "name": "Ring Grown Adrian",
       "maker": "Ringdoll",
       "img": "thumbs/releases/BJDCollectasy/153443.webp",
-      "title": "剩 2 天截单（01-01）",
+      "title": "明天截单（01-01）",
       "detail": "Ringdoll · 12% OFF",
       "end_date": "2027-01-01",
-      "left": 2,
+      "left": 1,
       "url": "https://bjdcollectasy.com/2026/12/17/ring-grown-adrian/",
       "src": "BJDCollectasy"
     },
     {
       "id": "6c4e6f3109d1",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "type": "closing_soon",
       "severity": "high",
       "k": "BJDCollectasy/153423",
       "name": "Legend Doll Christmas Lucky Bags",
       "maker": "",
       "img": "thumbs/releases/BJDCollectasy/153423.webp",
-      "title": "剩 2 天截单（01-01）",
+      "title": "明天截单（01-01）",
       "detail": "BJDCollectasy · 新品速报",
       "end_date": "2027-01-01",
-      "left": 2,
+      "left": 1,
       "url": "https://bjdcollectasy.com/2026/12/15/legend-doll-lucky-bags/",
       "src": "BJDCollectasy"
     },
     {
       "id": "2a766442fed1",
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "type": "closing_soon",
       "severity": "high",
       "k": "BJDCollectasy/153404",
       "name": "Ringdoll Christmas Event",
       "maker": "Ringdoll",
       "img": "thumbs/releases/BJDCollectasy/153404.webp",
-      "title": "剩 2 天截单（01-01）",
+      "title": "明天截单（01-01）",
       "detail": "Ringdoll · 娃社活动",
       "end_date": "2027-01-01",
-      "left": 2,
+      "left": 1,
       "url": "https://bjdcollectasy.com/2026/12/15/ringdoll-christmas-event-2/",
       "src": "BJDCollectasy"
     }
