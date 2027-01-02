@@ -1,28 +1,28 @@
 {
-  "time": "2027-01-01 07:53",
+  "time": "2027-01-02 08:04",
   "sources": {
     "HPOI": {
       "name": "HPOI 娃娃人偶",
       "status": "ok",
-      "new": 1,
+      "new": 0,
       "note": ""
     },
     "BJDivas": {
       "name": "BJDivas",
       "status": "ok",
-      "new": 5,
+      "new": 6,
       "note": ""
     },
     "DenverDoll": {
       "name": "Denver Doll",
       "status": "ok",
-      "new": 1,
+      "new": 2,
       "note": ""
     },
     "LegendDoll": {
       "name": "LegendDoll",
       "status": "ok",
-      "new": 1,
+      "new": 0,
       "note": ""
     },
     "ACBJD": {

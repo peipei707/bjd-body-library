@@ -1,24 +1,24 @@
 {
   "mode": "rule",
-  "generated_at": "2027-01-01 07:53",
-  "range": "12-26 ~ 01-01",
-  "overview": "本期收录 175 条 BJD/MJD 近期新品（含 17 款单售素体动态），深挖全球 10 个 BJD 论坛与情报源共 125 篇社区热议，监测到 17 场活跃娃社折扣/临期截单及 20 条社区预警。素体图鉴库已扩充至 177 款实测身体档案，支持脖围速配与四体并排对比。",
+  "generated_at": "2027-01-02 08:05",
+  "range": "12-27 ~ 01-02",
+  "overview": "本期收录 184 条 BJD/MJD 近期新品（含 19 款单售素体动态），深挖全球 9 个 BJD 论坛与情报源共 117 篇社区热议，监测到 15 场活跃娃社折扣/临期截单及 20 条社区预警。素体图鉴库已扩充至 177 款实测身体档案，支持脖围速配与四体并排对比。",
   "stats": {
-    "releases_total": 208,
-    "releases_week": 175,
+    "releases_total": 217,
+    "releases_week": 184,
     "bodies_total": 177,
-    "forums_total": 125,
-    "events_active": 17,
+    "forums_total": 117,
+    "events_active": 15,
     "psa_count": 20
   },
   "top_brands": [
     [
-      "Cocoriang",
-      22
+      "SartoriaJ",
+      23
     ],
     [
-      "SartoriaJ",
-      17
+      "Cocoriang",
+      22
     ],
     [
       "Asleep Eidolon",
@@ -39,16 +39,16 @@
   ],
   "top_sizes": [
     [
+      "三分",
+      24
+    ],
+    [
       "六分",
       23
     ],
     [
       "四分",
-      18
-    ],
-    [
-      "三分",
-      18
+      20
     ],
     [
       "叔叔体",
@@ -113,83 +113,82 @@
   ],
   "alerts": [
     {
-      "id": "7ec84bfad973",
-      "day": "2027-01-01",
-      "type": "closing_soon",
-      "severity": "high",
-      "k": "BJDCollectasy/153443",
-      "name": "Ring Grown Adrian",
-      "maker": "Ringdoll",
-      "img": "thumbs/releases/BJDCollectasy/153443.webp",
-      "title": "今天截单（01-01）",
-      "detail": "Ringdoll · 12% OFF",
-      "end_date": "2027-01-01",
-      "left": 0,
-      "url": "https://bjdcollectasy.com/2026/12/17/ring-grown-adrian/",
-      "src": "BJDCollectasy"
-    },
-    {
-      "id": "6c4e6f3109d1",
-      "day": "2027-01-01",
-      "type": "closing_soon",
-      "severity": "high",
-      "k": "BJDCollectasy/153423",
-      "name": "Legend Doll Christmas Lucky Bags",
-      "maker": "",
-      "img": "thumbs/releases/BJDCollectasy/153423.webp",
-      "title": "今天截单（01-01）",
-      "detail": "BJDCollectasy · 新品速报",
-      "end_date": "2027-01-01",
-      "left": 0,
-      "url": "https://bjdcollectasy.com/2026/12/15/legend-doll-lucky-bags/",
-      "src": "BJDCollectasy"
-    },
-    {
-      "id": "2a766442fed1",
-      "day": "2027-01-01",
-      "type": "closing_soon",
-      "severity": "high",
-      "k": "BJDCollectasy/153404",
-      "name": "Ringdoll Christmas Event",
-      "maker": "Ringdoll",
-      "img": "thumbs/releases/BJDCollectasy/153404.webp",
-      "title": "今天截单（01-01）",
-      "detail": "Ringdoll · 娃社活动",
-      "end_date": "2027-01-01",
-      "left": 0,
-      "url": "https://bjdcollectasy.com/2026/12/15/ringdoll-christmas-event-2/",
-      "src": "BJDCollectasy"
-    },
-    {
       "id": "e6e7cc2c23c3",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "type": "closing_soon",
       "severity": "high",
       "k": "LegendDoll/161162",
       "name": "SQL BJD Clothes [Wing] Set for MSD/SD/70/73/77cm Ball-jointed Doll",
       "maker": "",
       "img": "thumbs/releases/LegendDoll/161162.webp",
-      "title": "剩 2 天截单（01-03）",
+      "title": "明天截单（01-03）",
       "detail": "LegendDoll · 预订中 · 限定",
       "end_date": "2027-01-03",
-      "left": 2,
+      "left": 1,
       "url": "https://www.legenddoll.net/goods-161162.html",
       "src": "LegendDoll"
     },
     {
       "id": "e7bf2879cc9f",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "type": "closing_soon",
       "severity": "high",
       "k": "LegendDoll/161159",
       "name": "SQL BJD Clothes [Vein Poem] Set for 70/73/75/77cm Ball-jointed Doll",
       "maker": "",
       "img": "thumbs/releases/LegendDoll/161159.webp",
-      "title": "剩 2 天截单（01-03）",
+      "title": "明天截单（01-03）",
       "detail": "LegendDoll · 预订中 · 限定",
       "end_date": "2027-01-03",
-      "left": 2,
+      "left": 1,
       "url": "https://www.legenddoll.net/goods-161159.html",
+      "src": "LegendDoll"
+    },
+    {
+      "id": "41707497f76d",
+      "day": "2027-01-02",
+      "type": "closing_soon",
+      "severity": "high",
+      "k": "BJDCollectasy/153548",
+      "name": "Huajing Qing He",
+      "maker": "Huajing Doll",
+      "img": "thumbs/releases/BJDCollectasy/153548.webp",
+      "title": "明天截单（01-03）",
+      "detail": "Huajing Doll · 12% OFF",
+      "end_date": "2027-01-03",
+      "left": 1,
+      "url": "https://bjdcollectasy.com/2026/12/24/huajing-qing-he/",
+      "src": "BJDCollectasy"
+    },
+    {
+      "id": "773764dacc34",
+      "day": "2027-01-02",
+      "type": "closing_soon",
+      "severity": "high",
+      "k": "BJDCollectasy/153528",
+      "name": "Huajing Winter Event",
+      "maker": "Huajing Doll",
+      "img": "thumbs/releases/BJDCollectasy/153528.webp",
+      "title": "明天截单（01-03）",
+      "detail": "Huajing Doll · 12% OFF",
+      "end_date": "2027-01-03",
+      "left": 1,
+      "url": "https://bjdcollectasy.com/2026/12/23/huajing-winter-event/",
+      "src": "BJDCollectasy"
+    },
+    {
+      "id": "4074fd5ff26f",
+      "day": "2027-01-02",
+      "type": "company_event",
+      "severity": "high",
+      "k": "",
+      "name": "Huajing Happy New Year Event 12% OFF - Doll and Body",
+      "maker": "Huajing Happy New Year",
+      "title": "剩 2 天截单 · 12% OFF",
+      "detail": "Huajing Happy New Year Event 12% OFF - Doll and Body December 21, 2026 at 10:49 ~ January 4 at 10:49",
+      "end_date": "2027-01-04",
+      "left": 2,
+      "url": "https://www.legenddoll.net/activity-100983.html",
       "src": "LegendDoll"
     }
   ],
@@ -224,7 +223,7 @@
       ],
       "url": "https://www.dolldreaming.com/topic/23449-no-more-dhl-for-shipping-to-anywhere-else-than-the-usa/",
       "thumb": "",
-      "replies": 6
+      "replies": 7
     },
     {
       "id": "8e1b1da97e74",

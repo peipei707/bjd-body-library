@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 07:53",
+  "updated": "2027-01-02 08:05",
   "cats": {
     "forum": "海外论坛",
     "official": "官方公告",
@@ -32,9 +32,9 @@
     "DoAWiki": {
       "name": "DoA BJD Wiki",
       "cat": "wiki",
-      "status": "ok",
-      "count": 9,
-      "note": ""
+      "status": "error",
+      "count": 0,
+      "note": "ReadTimeout"
     },
     "VolksBlog": {
       "name": "Volks 官博",
@@ -92,7 +92,7 @@
       "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
       "replies": 0,
       "url": "https://www.materielceleste.com/t61758-iple-house-fermeture",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "娃社预警"
       ]
@@ -109,7 +109,7 @@
       "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
       "replies": 0,
       "url": "https://www.materielceleste.com/t69631-fermeture-de-den-of-angels",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "娃社预警"
       ]
@@ -126,7 +126,7 @@
       "summary": "俄语/独联体 BJD 论坛 · 新品预售与品牌预警",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=8&t=133269",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "娃社预警",
         "新品爆料"
@@ -144,7 +144,7 @@
       "summary": "俄语/独联体 BJD 论坛 · 新品预售与品牌预警",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=8&t=135513",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "娃社预警",
         "新品爆料"
@@ -162,7 +162,7 @@
       "summary": "俄语/独联体 BJD 论坛 · 新品预售与品牌预警",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=8&t=135917",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "娃社预警",
         "新品爆料"
@@ -180,7 +180,7 @@
       "summary": "俄语/独联体 BJD 论坛 · 新品预售与品牌预警",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=8&t=135603",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "娃社预警",
         "新品爆料"
@@ -198,7 +198,7 @@
       "summary": "俄语/独联体 BJD 论坛 · 新品预售与品牌预警",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=8&t=135563",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "娃社预警",
         "新品爆料"
@@ -216,7 +216,7 @@
       "summary": "俄语/独联体 BJD 论坛 · 新品预售与品牌预警",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=8&t=135448",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "娃社预警",
         "新品爆料"
@@ -234,7 +234,7 @@
       "summary": "俄语/独联体 BJD 论坛 · 新品预售与品牌预警",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=8&t=135054",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "娃社预警",
         "新品爆料"
@@ -252,7 +252,7 @@
       "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
       "replies": 0,
       "url": "https://www.legenddoll.net/blog-10056.html",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "娃社预警"
       ]
@@ -269,7 +269,7 @@
       "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
       "replies": 0,
       "url": "https://www.legenddoll.net/blog-10053.html",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "娃社预警"
       ]
@@ -286,7 +286,7 @@
       "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
       "replies": 0,
       "url": "https://www.legenddoll.net/news-100087.html",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "娃社预警",
         "素体与配头",
@@ -305,7 +305,7 @@
       "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
       "replies": 0,
       "url": "https://www.legenddoll.net/news-100081.html",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "娃社预警"
       ]
@@ -322,7 +322,7 @@
       "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
       "replies": 0,
       "url": "https://www.legenddoll.net/news-100079.html",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "娃社预警"
       ]
@@ -339,7 +339,7 @@
       "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
       "replies": 0,
       "url": "https://www.legenddoll.net/news-100060.html",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "娃社预警"
       ]
@@ -356,7 +356,7 @@
       "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
       "replies": 0,
       "url": "https://www.legenddoll.net/news-100044.html",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "娃社预警"
       ]
@@ -373,7 +373,7 @@
       "summary": "大型综合 BJD 代理厂务/出货/体妆变动通知",
       "replies": 0,
       "url": "https://www.legenddoll.net/news-100038.html",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "娃社预警"
       ]
@@ -390,7 +390,7 @@
       "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
       "replies": 0,
       "url": "https://www.materielceleste.com/t63425-in-memoriam-compagnies-fermees-ou-fusionnees-ebauche",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "新品爆料"
       ]
@@ -407,7 +407,7 @@
       "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
       "replies": 0,
       "url": "https://www.materielceleste.com/t3675-bambicrony-brava-bambi-heart-p41",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "新品爆料"
       ]
@@ -424,7 +424,7 @@
       "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
       "replies": 0,
       "url": "https://www.materielceleste.com/t66030-mister-minou-preorder-mina-transparente-p10",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "肤色与树脂",
         "新品爆料"
@@ -442,7 +442,7 @@
       "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
       "replies": 0,
       "url": "https://www.materielceleste.com/t27584-elfdoll-elfdoll_story-rainmanking",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "新品爆料"
       ]
@@ -459,7 +459,7 @@
       "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
       "replies": 0,
       "url": "https://www.materielceleste.com/t38253-dollstown-modula-girl-body-p26",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "素体与配头"
       ]
@@ -476,7 +476,7 @@
       "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
       "replies": 0,
       "url": "https://www.materielceleste.com/t68183-do-dolls-dream-preorder",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "新品爆料"
       ]
@@ -493,7 +493,7 @@
       "summary": "欧洲法语 BJD 论坛 · 娃社动态与新品",
       "replies": 0,
       "url": "https://www.materielceleste.com/t29736-la-legende-de-temps-preorder-seraphiel-mattie-p22",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "新品爆料"
       ]
@@ -510,7 +510,7 @@
       "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
       "replies": 0,
       "url": "https://www.materielceleste.com/t58873-identification-bjd-quel-est-ce-modele",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "新品爆料"
       ]
@@ -527,7 +527,7 @@
       "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
       "replies": 0,
       "url": "https://www.materielceleste.com/t32017-liste-alphabetique-des-noms-de-bjd",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "新品爆料"
       ]
@@ -544,7 +544,7 @@
       "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
       "replies": 0,
       "url": "https://www.materielceleste.com/t65247-speculation-estimation-les-cotes-du-marche",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "新品爆料"
       ]
@@ -561,7 +561,7 @@
       "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
       "replies": 0,
       "url": "https://www.materielceleste.com/t69576-combien-avez-vous-de-bjd-version-2026",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "新品爆料"
       ]
@@ -578,7 +578,7 @@
       "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
       "replies": 0,
       "url": "https://www.materielceleste.com/t1192-d-ou-vient-le-nom-de-votre-bjd",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "新品爆料"
       ]
@@ -595,7 +595,7 @@
       "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
       "replies": 0,
       "url": "https://www.materielceleste.com/t69473-une-bjd-faite-en-impression-3d",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "新品爆料"
       ]
@@ -612,7 +612,7 @@
       "summary": "欧洲法语 BJD 论坛 · 综合讨论与行业大事",
       "replies": 0,
       "url": "https://www.materielceleste.com/t69638-diversite-dans-votre-collection",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "新品爆料"
       ]
@@ -629,7 +629,7 @@
       "summary": "俄语/独联体 BJD 论坛 · Dollscar 国际娃展",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=127&t=135926",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "展会活动"
       ]
@@ -646,7 +646,7 @@
       "summary": "俄语/独联体 BJD 论坛 · Dollscar 国际娃展",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=127&t=135591",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "展会活动"
       ]
@@ -663,7 +663,7 @@
       "summary": "俄语/独联体 BJD 论坛 · Dollscar 国际娃展",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=127&t=133314",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "展会活动"
       ]
@@ -680,7 +680,7 @@
       "summary": "俄语/独联体 BJD 论坛 · Dollscar 国际娃展",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=127&t=135927",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "展会活动"
       ]
@@ -697,7 +697,7 @@
       "summary": "俄语/独联体 BJD 论坛 · Dollscar 国际娃展",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=127&t=134215",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "展会活动"
       ]
@@ -714,7 +714,7 @@
       "summary": "俄语/独联体 BJD 论坛 · Dollscar 国际娃展",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=127&t=135767",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "展会活动"
       ]
@@ -731,9 +731,64 @@
       "summary": "俄语/独联体 BJD 论坛 · Dollscar 国际娃展",
       "replies": 0,
       "url": "https://bjdclub.ru/viewtopic.php?f=127&t=134675",
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "tags": [
         "展会活动"
+      ]
+    },
+    {
+      "id": "ce0e4b28d10f",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "Imomo / TinyFox / 其他胶皮",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "TinyFox Dolls!",
+      "zh": "",
+      "summary": "板块：Imomo / TinyFox / 其他胶皮 · 2188 条回复讨论",
+      "replies": 2188,
+      "url": "https://www.dolldreaming.com/topic/18211-tinyfox-dolls/",
+      "day": "2027-01-01",
+      "tags": [
+        "胶皮与MJD",
+        "素体与配头"
+      ]
+    },
+    {
+      "id": "5efe4cacfe77",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "树脂 BJD 讨论区",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "Anime BJDs",
+      "zh": "【深度专题】二次元动漫风树脂 BJD 与软胶娃长青综合讨论帖",
+      "summary": "板块：树脂 BJD 讨论区 · 101 条回复讨论",
+      "replies": 101,
+      "url": "https://www.dolldreaming.com/topic/16883-anime-bjds/",
+      "day": "2027-01-01",
+      "tags": [
+        "素体与配头",
+        "肤色与树脂"
+      ]
+    },
+    {
+      "id": "19a899db4986",
+      "src": "DollDreaming",
+      "src_name": "DollDreaming 论坛",
+      "board": "DD 新品与展会",
+      "cat": "forum",
+      "lang": "EN",
+      "title": "No more DHL for shipping to anywhere else than the USA",
+      "zh": "【物流预警】部分日系/海外渠道停用 DHL 国际直邮讨论",
+      "summary": "板块：DD 新品与展会 · 7 条回复讨论",
+      "replies": 7,
+      "url": "https://www.dolldreaming.com/topic/23449-no-more-dhl-for-shipping-to-anywhere-else-than-the-usa/",
+      "day": "2027-01-01",
+      "tags": [
+        "胶皮与MJD",
+        "新品爆料",
+        "娃社预警"
       ]
     },
     {
@@ -776,20 +831,40 @@
       ]
     },
     {
-      "id": "5efe4cacfe77",
+      "id": "8802990a85eb",
       "src": "DollDreaming",
       "src_name": "DollDreaming 论坛",
       "board": "树脂 BJD 讨论区",
       "cat": "forum",
       "lang": "EN",
-      "title": "Anime BJDs",
-      "zh": "【深度专题】二次元动漫风树脂 BJD 与软胶娃长青综合讨论帖",
-      "summary": "板块：树脂 BJD 讨论区 · 99 条回复讨论",
-      "replies": 99,
-      "url": "https://www.dolldreaming.com/topic/16883-anime-bjds/",
-      "day": "2026-12-31",
+      "title": "Maggie and Harace - Our Christmas Time Date",
+      "zh": "",
+      "summary": "板块：树脂 BJD 讨论区 · 0 条回复讨论",
+      "replies": 0,
+      "url": "https://www.dolldreaming.com/topic/23558-maggie-and-harace-our-christmas-time-date/",
+      "day": "2027-01-01",
       "tags": [
         "素体与配头",
+        "肤色与树脂",
+        "展会活动"
+      ]
+    },
+    {
+      "id": "5d3bb0036f16",
+      "src": "BJDCollectasy",
+      "src_name": "BJD Collectasy 速报",
+      "board": "情报媒体",
+      "cat": "media",
+      "lang": "EN",
+      "title": "Linda Macario: Rosemary Dimples",
+      "zh": "",
+      "summary": "1/8 size doll, 2 resin colors, layaway... Read more",
+      "replies": 0,
+      "url": "https://bjdcollectasy.com/2027/01/01/linda-macario-rosemary-dimples/",
+      "day": "2027-01-01",
+      "img": "",
+      "thumb": "",
+      "tags": [
         "肤色与树脂"
       ]
     },
@@ -1432,25 +1507,6 @@
       ]
     },
     {
-      "id": "19a899db4986",
-      "src": "DollDreaming",
-      "src_name": "DollDreaming 论坛",
-      "board": "DD 新品与展会",
-      "cat": "forum",
-      "lang": "EN",
-      "title": "No more DHL for shipping to anywhere else than the USA",
-      "zh": "【物流预警】部分日系/海外渠道停用 DHL 国际直邮讨论",
-      "summary": "板块：DD 新品与展会 · 6 条回复讨论",
-      "replies": 6,
-      "url": "https://www.dolldreaming.com/topic/23449-no-more-dhl-for-shipping-to-anywhere-else-than-the-usa/",
-      "day": "2026-12-08",
-      "tags": [
-        "胶皮与MJD",
-        "新品爆料",
-        "娃社预警"
-      ]
-    },
-    {
       "id": "7723d36260b6",
       "src": "VolksBlog",
       "src_name": "Volks Dollfie 官博",
@@ -1738,24 +1794,6 @@
         "胶皮与MJD",
         "新品爆料",
         "展会活动"
-      ]
-    },
-    {
-      "id": "ce0e4b28d10f",
-      "src": "DollDreaming",
-      "src_name": "DollDreaming 论坛",
-      "board": "Imomo / TinyFox / 其他胶皮",
-      "cat": "forum",
-      "lang": "EN",
-      "title": "TinyFox Dolls!",
-      "zh": "",
-      "summary": "板块：Imomo / TinyFox / 其他胶皮 · 2187 条回复讨论",
-      "replies": 2187,
-      "url": "https://www.dolldreaming.com/topic/18211-tinyfox-dolls/",
-      "day": "2026-11-24",
-      "tags": [
-        "胶皮与MJD",
-        "素体与配头"
       ]
     },
     {
@@ -2157,24 +2195,6 @@
       ]
     },
     {
-      "id": "ace682d8afcb",
-      "src": "DollDreaming",
-      "src_name": "DollDreaming 论坛",
-      "board": "树脂 BJD 讨论区",
-      "cat": "forum",
-      "lang": "EN",
-      "title": "Harace - A Sexy Sweetness (One photo has nudity)",
-      "zh": "",
-      "summary": "板块：树脂 BJD 讨论区 · 0 条回复讨论",
-      "replies": 0,
-      "url": "https://www.dolldreaming.com/topic/23456-harace-a-sexy-sweetness-one-photo-has-nudity/",
-      "day": "2026-10-11",
-      "tags": [
-        "素体与配头",
-        "肤色与树脂"
-      ]
-    },
-    {
       "id": "00e84f65be67",
       "src": "VolksBlog",
       "src_name": "Volks Dollfie 官博",
@@ -2208,161 +2228,6 @@
       "day": "2026-08-16",
       "tags": [
         "胶皮与MJD",
-        "素体与配头"
-      ]
-    },
-    {
-      "id": "692c2e29c161",
-      "src": "DoAWiki",
-      "src_name": "DoA BJD Wiki",
-      "board": "社区百科修订",
-      "cat": "wiki",
-      "lang": "EN",
-      "title": "Facebook",
-      "zh": "",
-      "summary": "/* Den of Angels members on Facebook */",
-      "replies": 0,
-      "url": "https://denofangels.com/doawiki/index.php?title=Facebook",
-      "day": "2026-08-14",
-      "tags": [
-        "素体与配头"
-      ]
-    },
-    {
-      "id": "3afa74fdd469",
-      "src": "DoAWiki",
-      "src_name": "DoA BJD Wiki",
-      "board": "社区百科修订",
-      "cat": "wiki",
-      "lang": "EN",
-      "title": "Ringdoll Waitlist",
-      "zh": "",
-      "summary": "Den of Angels 社区维基词条更新（娃社档案/素体测量/树脂配对）",
-      "replies": 0,
-      "url": "https://denofangels.com/doawiki/index.php?title=Ringdoll_Waitlist",
-      "day": "2026-08-14",
-      "tags": [
-        "素体与配头"
-      ]
-    },
-    {
-      "id": "2e5cc3c78336",
-      "src": "DoAWiki",
-      "src_name": "DoA BJD Wiki",
-      "board": "社区百科修订",
-      "cat": "wiki",
-      "lang": "EN",
-      "title": "Elfdoll Rainy Doll Sooah",
-      "zh": "",
-      "summary": "Created page with \"'''Elfdoll Rainy Doll Sooah'' Sooah was created as a sort of \"big sister\" to Soah. Her head sculpt was based on the Soah ",
-      "replies": 0,
-      "url": "https://denofangels.com/doawiki/index.php?title=Elfdoll_Rainy_Doll_Sooah",
-      "day": "2026-08-11",
-      "tags": [
-        "素体与配头"
-      ]
-    },
-    {
-      "id": "17a72f7a3a01",
-      "src": "DoAWiki",
-      "src_name": "DoA BJD Wiki",
-      "board": "社区百科修订",
-      "cat": "wiki",
-      "lang": "EN",
-      "title": "Elfdoll Lovely Doll",
-      "zh": "",
-      "summary": "/* Sculpts */",
-      "replies": 0,
-      "url": "https://denofangels.com/doawiki/index.php?title=Elfdoll_Lovely_Doll",
-      "day": "2026-08-11",
-      "tags": [
-        "素体与配头"
-      ]
-    },
-    {
-      "id": "ca853b084264",
-      "src": "DoAWiki",
-      "src_name": "DoA BJD Wiki",
-      "board": "社区百科修订",
-      "cat": "wiki",
-      "lang": "EN",
-      "title": "Elfdoll Lovely Doll Yumi",
-      "zh": "",
-      "summary": "Den of Angels 社区维基词条更新（娃社档案/素体测量/树脂配对）",
-      "replies": 0,
-      "url": "https://denofangels.com/doawiki/index.php?title=Elfdoll_Lovely_Doll_Yumi",
-      "day": "2026-08-11",
-      "tags": [
-        "素体与配头"
-      ]
-    },
-    {
-      "id": "df0b2db0fd06",
-      "src": "DoAWiki",
-      "src_name": "DoA BJD Wiki",
-      "board": "社区百科修订",
-      "cat": "wiki",
-      "lang": "EN",
-      "title": "Elfdoll Lovely Doll Dami",
-      "zh": "",
-      "summary": "Created page with \"Dami and Yumi were issued at the same time, intended to be a good girl/naughty girl pairing. Dami was first available as ",
-      "replies": 0,
-      "url": "https://denofangels.com/doawiki/index.php?title=Elfdoll_Lovely_Doll_Dami",
-      "day": "2026-08-11",
-      "tags": [
-        "素体与配头",
-        "新品爆料"
-      ]
-    },
-    {
-      "id": "184af1de7009",
-      "src": "DoAWiki",
-      "src_name": "DoA BJD Wiki",
-      "board": "社区百科修订",
-      "cat": "wiki",
-      "lang": "EN",
-      "title": "Elfdoll Lovely Doll Amy",
-      "zh": "",
-      "summary": "Created page with \"Amy was issued at the same time as Anthony, in normal skin, with open eye faceplate, regular hands and fist hands. Her ha",
-      "replies": 0,
-      "url": "https://denofangels.com/doawiki/index.php?title=Elfdoll_Lovely_Doll_Amy",
-      "day": "2026-08-11",
-      "tags": [
-        "素体与配头"
-      ]
-    },
-    {
-      "id": "81fbe56cf9d3",
-      "src": "DoAWiki",
-      "src_name": "DoA BJD Wiki",
-      "board": "社区百科修订",
-      "cat": "wiki",
-      "lang": "EN",
-      "title": "Elfdoll Lovely Doll Anthony",
-      "zh": "",
-      "summary": "Created page with \"Anthony was the only male Lovely. He was issued as a fullset in Homme skin, with open eye and sleeping faceplates, regula",
-      "replies": 0,
-      "url": "https://denofangels.com/doawiki/index.php?title=Elfdoll_Lovely_Doll_Anthony",
-      "day": "2026-08-11",
-      "tags": [
-        "素体与配头",
-        "新品爆料"
-      ]
-    },
-    {
-      "id": "371463a211c0",
-      "src": "DoAWiki",
-      "src_name": "DoA BJD Wiki",
-      "board": "社区百科修订",
-      "cat": "wiki",
-      "lang": "EN",
-      "title": "Elfdoll",
-      "zh": "",
-      "summary": "Den of Angels 社区维基词条更新（娃社档案/素体测量/树脂配对）",
-      "replies": 0,
-      "url": "https://denofangels.com/doawiki/index.php?title=Elfdoll",
-      "day": "2026-08-11",
-      "tags": [
         "素体与配头"
       ]
     },

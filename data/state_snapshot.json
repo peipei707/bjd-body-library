@@ -1,6 +1,54 @@
 {
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "rows": {
+    "DenverDoll/273604": {
+      "price": "340",
+      "currency": "USD",
+      "status": "现货",
+      "preorder_end": ""
+    },
+    "DenverDoll/273603": {
+      "price": "340",
+      "currency": "USD",
+      "status": "现货",
+      "preorder_end": ""
+    },
+    "BJDivas/92789": {
+      "price": "600",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": ""
+    },
+    "BJDivas/92786": {
+      "price": "530",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": ""
+    },
+    "BJDivas/92784": {
+      "price": "600",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": ""
+    },
+    "BJDivas/92782": {
+      "price": "530",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": ""
+    },
+    "BJDivas/92779": {
+      "price": "600",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": ""
+    },
+    "BJDivas/92777": {
+      "price": "530",
+      "currency": "USD",
+      "status": "预订中 · 限定",
+      "preorder_end": ""
+    },
     "LegendDoll/161176": {
       "price": "170",
       "currency": "USD",
@@ -48,6 +96,12 @@
       "currency": "USD",
       "status": "预订中 · 限定",
       "preorder_end": ""
+    },
+    "BJDCollectasy/153600": {
+      "price": "",
+      "currency": "",
+      "status": "预订中",
+      "preorder_end": "2027-01-15"
     },
     "LegendDoll/161174": {
       "price": "150",
